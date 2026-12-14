@@ -1,15 +1,26 @@
 # Changelog
 
-## Unreleased (main)
+## v1.1.0 (2026-12-14)
 
-### 升级 GTLiteCore 至上游 Nightly `086be96` / `7b9bb5e` 并同步任务描述
-- **上游核心升级**：升级 `mods/gtlitecore-1.0.0.jar` 至上游 `GregTech-Lite-Modpack` Nightly `086be96`（`gtlitecore` `7b9bb5e`，14.60 MB / 15,305,556 B，SHA256 `36460437b6e10bd6708c010e69a707dd3f43f125e9d39d257d9e846b0df6b9f8`），并通过 `AppliedCompatibility` 离线回归与 `verifyProductionBootstrap` 验证。
+### 升级 AE2 Supergiant Forge 版至 `v1.1.7-forge.1.0.0+02979b24b`
+- **合入上游 v1.1.4..v1.1.7 (`da78ceb8b`)**：升级 `mods/AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+02979b24b-all.jar`（30.68 MB / 32,166,279 B，SHA256 `5CEDF934860DB1D207F1AD17EE92F089F42974DC10FDF61B9921C278599F0448`）。
+- **核心改进与修复**：
+  - 修复共享合成输入计算与不可用配方路径恢复（`da78ceb8b`）；
+  - 优化运行时热路径并支持扩展世界高度（`003e5ab9d`）；
+  - 修复 AE 界面中 HEI 客户端功能失效（`#142`）、返回上一级 UI 异常（`#141`）及无线通用终端（WUT）界面更新问题（`ff4422e1c`）；
+  - 保留 Forge 版 `Blitter.beginBatch()` GL 状态恢复、GTCEu EU P2P（5% 固定损耗）、GT 样板仓名称/图标解析与 `enableVanillaAeRecipes` 隔离开关，并保持 Java 21 兼容。
+
+### 集成 Applied-Additions-Forge (`v1.0.2-forge.1.0.1+9f8dfcb`)
+- **新增模组集成**：集成 `cy-aqua/Applied-Additions-Forge`（`mods/ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`，528.8 KB / 541,445 B，SHA256 `7500B935EAF24E88BD8AD8AD2498E4D6B1EF27DCDA0ED4709E29B3E85DCC7A9D`），完成 fastutil 全量重定位至 `ae2.shadow.fastutil.*`、`WindowsShellNotifier` LWJGL3/SDL 反射适配及无线通用终端全页签工具栏补全，并与现有 `YM-Additions` 共存。
+- **GT 递进配方与配置**：新增 `groovy/loader/recipe/AppliedAdditions.groovy`（GTCEu 分阶配方）、同步 `config/ae2additions.cfg` 与 `config/ae2.cfg`（`wirelessTerminalSelectorExpanded`），并完善 `docs/applied-additions-evaluation.md`。
+
+### 升级 GTLiteCore 至上游 Nightly `086be96` / `7b9bb5e` 并同步 21 个 BQ 任务描述
+- **上游核心升级**：升级 `mods/gtlitecore-1.0.0.jar` 至上游 `GregTech-Lite-Modpack` Nightly `086be96`（`gtlitecore` `7b9bb5e`，14.60 MB / 15,305,556 B，SHA256 `36460437B6E10BD6708C010E69A707DD3F43F125E9D39D257D9E846B0DF6B9F8`），并通过 `AppliedCompatibility` 离线回归与 `verifyProductionBootstrap` 验证。
 - **BetterQuesting 任务描述同步**：精准合入上游 `c056017..086be96` 中更新的 21 个 BetterQuesting 任务描述 JSON（`config/betterquesting/DefaultQuests/Quests/...`），严格保留全部自改配置与 Groovy 脚本。
-- **清单文档更新**：同步更新 `MOD-INVENTORY-1.0.0.md` 中的 `gtlitecore-1.0.0.jar` 大小、SHA256 与上游基线记录。
 
-### 集成 Applied-Additions-Forge (`v1.0.2-forge.1.0.1`)
-- **新增模组集成**：集成 `cy-aqua/Applied-Additions-Forge`（`v1.0.2-forge.1.0.1+9f8dfcb`，含 fastutil 重定位），并与现有 `YM-Additions` 共存。
-- **GT 递进配方与评估文档**：新增 `groovy/loader/recipe/AppliedAdditions.groovy`（GTCEu 分阶配方）、更新 `MOD-INVENTORY-1.0.0.md` 与 `docs/applied-additions-evaluation.md`。
+### 打包、文档与合规整理
+- **打包脚本与清单更新**：`build-modpack-a.ps1` 升级至 `1.1.0`（输出至 `dist/release-1.1.0/`，产出 `GTLite-AE2S-1.1.0-HMCL-PCL2.zip` 与 `GTLite-AE2S-1.1.0-Prism-MultiMC.zip`），新增 `MOD-INVENTORY-1.1.0.md` 精确记录全部 91 个顶层 Jar + 1 个子目录 Jar（总计 92 个 Jar）的大小与 SHA256。
+- **文档清理**：移除历史冗余表述，更新 `README.md`、`README-玩家测试指南.md` 与 `README-启动说明.txt`。
 
 ---
 

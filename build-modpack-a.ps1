@@ -1,15 +1,15 @@
 ﻿<#
 .SYNOPSIS
-    GTLite-AE2S 1.0.0 一键可复现打包与校验脚本（含完整 RFB + LWJGL 3.4.3 + ASM 9.9.1 + forgePatches 启动底座）。
+    GTLite-AE2S 1.1.0 一键可复现打包与校验脚本（含完整 RFB + LWJGL 3.4.3 + ASM 9.9.1 + forgePatches 启动底座）。
 
 .DESCRIPTION
     只读读取 stage5\full 与 stage5\libraries（及 gtlite-minimal-test\libraries 下的 Windows natives），
     一次运行同时生成两套可直接启动的 Java 21 + RFB 直装整合包：
-      1. GTLite-AE2S-1.0.0-HMCL-PCL2.zip
-         标准便携 .minecraft/ 结构（.minecraft/versions/GTLite-AE2S-1.0.0/GTLite-AE2S-1.0.0.json + .jar + PCL/Setup.ini + hmclversion.cfg + .minecraft/libraries/）。
+      1. GTLite-AE2S-1.1.0-HMCL-PCL2.zip
+         标准便携 .minecraft/ 结构（.minecraft/versions/GTLite-AE2S-1.1.0/GTLite-AE2S-1.1.0.json + .jar + PCL/Setup.ini + hmclversion.cfg + .minecraft/libraries/）。
          - PCL2：直接拖入窗口，PCL2 按标准客户端压缩包（InstallPackCompress）识别解压并保留完整自定义 RFB version.json 与全部本地 libraries，不覆写为原版 Forge/LaunchWrapper！
          - HMCL：解压后「版本列表 -> 添加游戏目录」选择 .minecraft 即可；或直接拖入下方的 Prism-MultiMC.zip（HMCL 原生支持 MultiMC patches/ + local libraries）。
-      2. GTLite-AE2S-1.0.0-Prism-MultiMC.zip
+      2. GTLite-AE2S-1.1.0-Prism-MultiMC.zip
          完整 MultiMC / Prism / HMCL 兼容实例（instance.cfg + mmc-pack.json + patches/*.json + libraries/ + .minecraft/）。
          包含本地补丁：net.morphismmc.gamefixerupper（ASM 9.9.1/9.8 + forgePatches.jar + MainStartOnFirstThread + 36 项 JVM 参数）、org.lwjgl3（3.4.3）、net.minecraft（1.12.2，剔除 LWJGL2/Gson2.8）、net.minecraftforge（14.23.5.2860，剔除 ASM 5.2）。
       3. README-启动说明.txt
@@ -22,8 +22,8 @@ param(
     [string]$Stage5LibDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\stage5\libraries',
     [string]$BaseLibDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\libraries',
     [string]$OverridesDir = '',
-    [string]$OutDir = $PSScriptRoot,
-    [string]$PackVersion = '1.0.0'
+    [string]$OutDir = 'D:\project\Applied-Rediscovered-Work\dist\release-1.1.0',
+    [string]$PackVersion = '1.1.0'
 )
 
 Set-StrictMode -Version Latest
@@ -46,7 +46,13 @@ if ([string]::IsNullOrWhiteSpace($OutDir)) {
 New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 $OutDir = (Get-Item -LiteralPath $OutDir).FullName
 if ([string]::IsNullOrWhiteSpace($OverridesDir)) {
-    $OverridesDir = Join-Path $OutDir 'overrides'
+    $candidateOutOverrides = Join-Path $OutDir 'overrides'
+    $candidateScriptOverrides = Join-Path $PSScriptRoot 'overrides'
+    if (Test-Path -LiteralPath $candidateOutOverrides -PathType Container) {
+        $OverridesDir = $candidateOutOverrides
+    } else {
+        $OverridesDir = $candidateScriptOverrides
+    }
 }
 $overrideMap = @{}
 if (Test-Path -LiteralPath $OverridesDir -PathType Container) {
@@ -336,8 +342,8 @@ $readmeLines = @(
     '【重要分发声明】',
     '1. 本整合包已完整内含第三方 Mod Jar 及 RFB/LWJGL3/ASM9 运行库。',
     '2. 仅限本地自用与亲友内部分享，严禁公开上传至 CurseForge、Modrinth、MCBBS 或任何公开网盘！',
-    '3. 我方维护/自研模组（Supergiant-Forge、AppliedCompatibility）遵循 LGPL-3.0 协议；',
-    '   完整 Mod 列表、来源、版本、许可证与 SHA256 见同目录 MOD-INVENTORY-1.0.0.md。',
+    '3. 我方维护/自研模组（Supergiant-Forge、AppliedCompatibility、Applied-Additions-Forge）遵循 LGPL-3.0 协议；',
+    ('   完整 Mod 列表、来源、版本、许可证与 SHA256 见同目录 MOD-INVENTORY-{0}.md。' -f $PackVersion),
     '',
     '【运行环境要求（已完整内置 GameFixerUpper / RetroFuturaBootstrap 底座）】',
     '- Minecraft 版本：1.12.2',
@@ -722,7 +728,7 @@ $instanceCfgLines = @(
     'OverrideJavaArgs=true',
     'IgnoreJavaCompatibility=true',
     ('JvmArgs={0}' -f $jvmArgsJoined),
-    ('notes=GTLite-AE2S {0} (Form A: Local/Friends Direct-Install). MC 1.12.2 + Forge 14.23.5.2860 + Java 21 (GameFixerUpper/RFB). Do not redistribute publicly.' -f $PackVersion)
+    ('notes=GTLite-AE2S {0} (Local/Friends Direct-Install). MC 1.12.2 + Forge 14.23.5.2860 + Java 21 (GameFixerUpper/RFB). Do not redistribute publicly.' -f $PackVersion)
 )
 $instanceCfgText = ($instanceCfgLines -join "`n") + "`n"
 
@@ -774,7 +780,10 @@ function Build-HmclPcl2Zip {
             Add-TextEntry -Archive $archive -EntryName 'README-启动说明.txt' -Content $readmeContent
             Add-TextEntry -Archive $archive -EntryName ($verPrefix + 'README-启动说明.txt') -Content $readmeContent
             $playerGuidePath = Join-Path $OutDir 'README-玩家测试指南.md'
-            if (Test-Path -LiteralPath $playerGuidePath) {
+            if (-not (Test-Path -LiteralPath $playerGuidePath -PathType Leaf)) {
+                $playerGuidePath = Join-Path $PSScriptRoot 'README-玩家测试指南.md'
+            }
+            if (Test-Path -LiteralPath $playerGuidePath -PathType Leaf) {
                 Add-FileEntry -Archive $archive -SourceFile $playerGuidePath -EntryName 'README-玩家测试指南.md'
             }
 
@@ -828,7 +837,10 @@ function Build-PrismMultiMcZip {
             Add-TextEntry -Archive $archive -EntryName 'README-启动说明.txt' -Content $readmeContent
             Add-TextEntry -Archive $archive -EntryName ($gamePrefix + 'README-启动说明.txt') -Content $readmeContent
             $playerGuidePath = Join-Path $OutDir 'README-玩家测试指南.md'
-            if (Test-Path -LiteralPath $playerGuidePath) {
+            if (-not (Test-Path -LiteralPath $playerGuidePath -PathType Leaf)) {
+                $playerGuidePath = Join-Path $PSScriptRoot 'README-玩家测试指南.md'
+            }
+            if (Test-Path -LiteralPath $playerGuidePath -PathType Leaf) {
                 Add-FileEntry -Archive $archive -SourceFile $playerGuidePath -EntryName 'README-玩家测试指南.md'
             }
 
@@ -870,7 +882,7 @@ $hmclHash = (Get-FileHash -LiteralPath $hmclZipPath -Algorithm SHA256).Hash
 $prismHash = (Get-FileHash -LiteralPath $prismZipPath -Algorithm SHA256).Hash
 
 $shaLines = New-Object System.Collections.Generic.List[string]
-$shaLines.Add(('# GTLite-AE2S {0} (Form A · RFB/Java 21) SHA256SUMS' -f $PackVersion))
+$shaLines.Add(('# GTLite-AE2S {0} (RFB/Java 21) SHA256SUMS' -f $PackVersion))
 $shaLines.Add(('{0}  {1}' -f $hmclHash, $hmclZipName))
 $shaLines.Add(('{0}  {1}' -f $prismHash, $prismZipName))
 foreach ($mf in $packagedModFiles) {

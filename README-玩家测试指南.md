@@ -17,14 +17,14 @@
 
 ### 1. 必须使用 Java 21（64 位）
 
-- **请不要使用 Java 8。** 本魔改版的核心模组（`Supergiant`、`AppliedCompatibility`、`ae2gtaddon`）都是 Java 21 字节码，用 Java 8 启动会直接报错闪退。
+- **请不要使用 Java 8。** 本魔改版的核心模组（`Supergiant`、`AppliedCompatibility`、`Applied-Additions-Forge`、`ae2gtaddon`）都是 Java 21 字节码，用 Java 8 启动会直接报错闪退。
 - 推荐安装 **Eclipse Adoptium Temurin 21（JDK 21，64 位）**。
 
 ### 2. 导入启动器后的 3 个步骤
 
 1. **拖入整合包**
-   - **PCL2 / HMCL**：把 `GTLite-AE2S-1.0.0-HMCL-PCL2.zip` 直接拖进启动器导入。
-   - **Prism / MultiMC**：导入 `GTLite-AE2S-1.0.0-Prism-MultiMC.zip`。
+   - **PCL2 / HMCL**：把 `GTLite-AE2S-1.1.0-HMCL-PCL2.zip` 直接拖进启动器导入。
+   - **Prism / MultiMC**：导入 `GTLite-AE2S-1.1.0-Prism-MultiMC.zip`。
 2. **手动指定 Java 21**
    - PCL2 等启动器遇到 1.12.2 会默认选 Java 8。**请进入「版本设置 → 游戏 Java」，手动选择电脑上的 Java 21（`javaw.exe`）。**
 3. **检查内存**
@@ -43,15 +43,16 @@
 
 ---
 
-## 三、新增 / 替换的 5 个核心模组
+## 三、新增 / 替换的 6 个核心模组
 
 | # | 模组 | 作用 |
 |---|---|---|
-| 1 | **AE2 Supergiant**（`ae2`，Forge 魔改版） | 取代原版 AE2。带来高版本样式的**样板供应器**、扩展界面和更强的自动合成规划（合成计划界面、样板选择弹窗等），默认开启**无限频道**。 |
+| 1 | **AE2 Supergiant**（`ae2`，Forge 魔改版 `v1.1.7`） | 取代原版 AE2。带来高版本样式的**样板供应器**、扩展界面、更强的自动合成规划（合成计划界面、样板选择弹窗等）与运行时性能优化，默认开启**无限频道**。 |
 | 2 | **AppliedCompatibility**（`appliedenergistics2` 兼容增强层） | 整个整合包的「粘合剂」：在不改其他模组原包的前提下，打通 GTCEu、GTLiteCore 和各附属模组之间的接口，并内置大量为 GTLite 定制的新界面和性能优化。 |
-| 3 | **AE2-GTIntegration**（`ae2gtaddon`） | 提供 **32 进 8 出 / 8 进 32 出扩展样板编码终端**，以及核心道具 **「电路卡」**（配合我们的加固补丁，可以自动切换 GT 机器的编程电路）。 |
-| 4 | **YM-Additions**（`ymadditions`） | 提供 **ME 无线收发器**：一对多、跨维度、免拉线组网，HV 阶段在组装机解锁；已由兼容层桥接到当前的 Java 21 环境。 |
-| 5 | **GameFixerUpper**（`gamefixerupper`） | 现代运行时底座，让 1.12.2 能稳定运行在 Java 21 + LWJGL 3 上。 |
+| 3 | **Applied-Additions-Forge**（`ae2additions`，`v1.0.2-forge.1.0.1`） | 提供装配矩阵、量子计算机、无线连接器与无线通用终端扩展等高阶 AE 扩展设备，配套 GTCEu 电压阶梯配方并与 `YM-Additions` 共存。 |
+| 4 | **AE2-GTIntegration**（`ae2gtaddon`） | 提供 **32 进 8 出 / 8 进 32 出扩展样板编码终端**，以及核心道具 **「电路卡」**（配合我们的加固补丁，可以自动切换 GT 机器的编程电路）。 |
+| 5 | **YM-Additions**（`ymadditions`） | 提供 **ME 无线收发器**：一对多、跨维度、免拉线组网，HV 阶段在组装机解锁；已由兼容层桥接到当前的 Java 21 环境。 |
+| 6 | **GameFixerUpper**（`gamefixerupper`） | 现代运行时底座，让 1.12.2 能稳定运行在 Java 21 + LWJGL 3 上。 |
 
 ---
 
