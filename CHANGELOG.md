@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased (main)
+
+### 集成 Applied-Additions-Forge (`v1.0.2-forge.1.0.1`)
+- **新增模组集成**：集成 `cy-aqua/Applied-Additions-Forge`（`v1.0.2-forge.1.0.1+9f8dfcb`，含 fastutil 重定位），并与现有 `YM-Additions` 共存。
+- **GT 递进配方与评估文档**：新增 `groovy/loader/recipe/AppliedAdditions.groovy`（GTCEu 分阶配方）、更新 `MOD-INVENTORY-1.0.0.md` 与 `docs/applied-additions-evaluation.md`。
+
+---
+
 ## v1.0.0 (2026-12-14)
 
 ### 初始发布

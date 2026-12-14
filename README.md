@@ -25,6 +25,7 @@
 
 - **[cy-aqua/Applied-Energistics-2-Supergiant-Forge](https://github.com/cy-aqua/Applied-Energistics-2-Supergiant-Forge)** — AE2 Supergiant 1.12.2 Forge + GameFixerUpper (Java 21) 适配分支
 - **[cy-aqua/AppliedCompatibility-Forge](https://github.com/cy-aqua/AppliedCompatibility-Forge)** — GTCEu / GTLiteCore / AE2GTAddon / YM-Additions 兼容与增强桥接模组
+- **[cy-aqua/Applied-Additions-Forge](https://github.com/cy-aqua/Applied-Additions-Forge)** — Applied Additions Forge 适配版（`v1.0.2-forge.1.0.1`，提供流体/通用 ME 扩展设备与 GT 递进配方）
 
 ---
 
