@@ -1,0 +1,12 @@
+*.jar
+*.zip
+saves/
+logs/
+crash-reports/
+libraries/
+.gradle/
+*.class
+*.tmp
+*.lock
+.DS_Store
+Thumbs.db

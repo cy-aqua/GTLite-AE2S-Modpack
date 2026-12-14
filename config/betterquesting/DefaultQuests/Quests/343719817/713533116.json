@@ -1,0 +1,71 @@
+{
+  "preRequisites:11": [
+    1176017256
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "No Description\n\n§3它并不需要使用微型处理器来进行合成，任务书这里的连线只是为了告诉你它们是一个系列的电路。",
+      "frame:8": "DIAMOND_ON_CIRCLE",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 628,
+        "id:8": "gregtech:meta_item_1"
+      },
+      "name:8": "§b集成处理器"
+    }
+  },
+  "questID:3": 713533116,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 403,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 591,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "2:10": {
+          "Count:3": 4,
+          "Damage:2": 519,
+          "OreDict:8": "componentResistor",
+          "id:8": "gregtech:meta_item_1"
+        },
+        "3:10": {
+          "Count:3": 4,
+          "Damage:2": 520,
+          "OreDict:8": "componentCapacitor",
+          "id:8": "gregtech:meta_item_1"
+        },
+        "4:10": {
+          "Count:3": 4,
+          "Damage:2": 518,
+          "OreDict:8": "componentTransistor",
+          "id:8": "gregtech:meta_item_1"
+        },
+        "5:10": {
+          "Count:3": 4,
+          "Damage:2": 2517,
+          "id:8": "gregtech:meta_wire_fine"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 4,
+          "Damage:2": 628,
+          "id:8": "gregtech:meta_item_1"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

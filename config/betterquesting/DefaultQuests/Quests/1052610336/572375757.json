@@ -1,0 +1,68 @@
+{
+  "preRequisites:11": [
+    1940363270
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "使用§2硫粉§r加入§b氧§r与§9水§r可以分步制作出§6硫酸§r，如果你已经有了石油化工的副产物§e硫化氢§r也可以用其来合成。\n\n§3在HV阶段会解锁硫酸的大型化学反应釜中的高级配方。",
+      "frame:8": "DIAMOND",
+      "icon:10": {
+        "Count:3": 1,
+        "id:8": "forge:bucketfilled",
+        "tag:10": {
+          "Amount:3": 1000,
+          "FluidName:8": "sulfuric_acid"
+        }
+      },
+      "name:8": "§6硫酸"
+    }
+  },
+  "questID:3": 572375757,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 64,
+          "Damage:2": 103,
+          "id:8": "gregtech:meta_dust"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "optional:1": 1,
+      "requiredFluids:9": {
+        "0:10": {
+          "Amount:3": 16000,
+          "FluidName:8": "sulfur_dioxide"
+        }
+      },
+      "taskID:8": "bq_standard:fluid"
+    },
+    "1:10": {
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredFluids:9": {
+        "0:10": {
+          "Amount:3": 16000,
+          "FluidName:8": "sulfur_trioxide"
+        }
+      },
+      "taskID:8": "bq_standard:fluid"
+    },
+    "2:10": {
+      "index:3": 2,
+      "requiredFluids:9": {
+        "0:10": {
+          "Amount:3": 16000,
+          "FluidName:8": "sulfuric_acid"
+        }
+      },
+      "taskID:8": "bq_standard:fluid"
+    }
+  }
+}

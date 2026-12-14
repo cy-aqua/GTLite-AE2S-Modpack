@@ -1,0 +1,19 @@
+{
+  "ATTENTION": "This file is auto generated. Manual editing is not advised.",
+  "common": {},
+  "client": {
+    "net.minecraftforge.common.config.Configuration": [
+      "setCategoryConfigEntryClass()"
+    ]
+  },
+  "server": {
+    "com.cleanroommc.groovyscript.compat.mods.appliedenergistics2.Inscriber": [
+      "recipeBuilder()",
+      "onReload()",
+      "add()",
+      "remove()",
+      "removeByOutput()",
+      "removeAll()"
+    ]
+  }
+}

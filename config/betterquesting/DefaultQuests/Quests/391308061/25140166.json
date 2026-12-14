@@ -1,0 +1,63 @@
+{
+  "preRequisiteTypes:7": [
+    0,
+    2
+  ],
+  "preRequisites:11": [
+    1352424308,
+    857979572
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "如果你需要更多的圆石，看看它。\n\n§3在你进入LV阶段后，使用电力的碎岩机不需要电路板就可以制作，它可能不是个好选择。",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 20,
+        "id:8": "gregtech:mte"
+      },
+      "name:8": "§3你在拿圆石做建筑材料？"
+    }
+  },
+  "questID:3": 25140166,
+  "rewards:9": {
+    "0:10": {
+      "choices:9": {
+        "0:10": {
+          "Count:3": 16,
+          "id:8": "minecraft:stone"
+        },
+        "1:10": {
+          "Count:3": 16,
+          "Damage:2": 1,
+          "id:8": "minecraft:stone"
+        },
+        "2:10": {
+          "Count:3": 16,
+          "Damage:2": 3,
+          "id:8": "minecraft:stone"
+        },
+        "3:10": {
+          "Count:3": 16,
+          "Damage:2": 5,
+          "id:8": "minecraft:stone"
+        }
+      },
+      "index:3": 0,
+      "rewardID:8": "bq_standard:choice"
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 20,
+          "id:8": "gregtech:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

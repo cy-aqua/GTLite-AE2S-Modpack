@@ -1,0 +1,55 @@
+{
+  "preRequisites:11": [
+    1417240230
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "焙烧§e四氧化钌§r即可得到我们需要的§3钌粉§r，仅需要付出一些§8碳粉§r。烧制钌只需要§7坎塔尔合金线圈§r，以及§5EV§r级的电压，毕竟它用来制作本阶段的线圈。",
+      "frame:8": "GEAR",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 93,
+        "id:8": "gregtech:meta_ingot"
+      },
+      "name:8": "§b§l钌"
+    }
+  },
+  "questID:3": 1601597336,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 93,
+          "id:8": "gregtech:meta_dust"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 93,
+          "id:8": "gregtech:meta_ingot_hot"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "index:3": 2,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 93,
+          "id:8": "gregtech:meta_ingot"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

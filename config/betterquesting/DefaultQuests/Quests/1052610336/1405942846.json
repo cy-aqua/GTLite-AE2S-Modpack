@@ -1,0 +1,44 @@
+{
+  "preRequisites:11": [
+    168999159,
+    313715849
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "将云母和石棉放入冲压机床中加工，你就能得到云母矿棉片。",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 5002,
+        "id:8": "gtlitecore:gtlite_meta_item_1"
+      },
+      "name:8": "§e云母矿棉板"
+    }
+  },
+  "questID:3": 1405942846,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 32,
+          "Damage:2": 5001,
+          "id:8": "gtlitecore:gtlite_meta_item_1"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 32,
+          "Damage:2": 5002,
+          "id:8": "gtlitecore:gtlite_meta_item_1"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

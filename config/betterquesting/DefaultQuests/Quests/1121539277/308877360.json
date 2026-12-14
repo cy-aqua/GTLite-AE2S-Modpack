@@ -1,0 +1,44 @@
+{
+  "preRequisites:11": [
+    1917552849
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "得益于§6流体固化机§r，§b转子§r的制作变得轻松的同时电动泵也变轻松了。",
+      "frame:8": "SQUARE",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 143,
+        "id:8": "gregtech:meta_item_1"
+      },
+      "name:8": "§6§l电动泵 #2"
+    }
+  },
+  "questID:3": 308877360,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 16,
+          "Damage:2": 324,
+          "id:8": "gregtech:fluid_pipe_normal"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 143,
+          "id:8": "gregtech:meta_item_1"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

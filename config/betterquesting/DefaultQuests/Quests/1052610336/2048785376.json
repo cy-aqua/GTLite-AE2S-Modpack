@@ -1,0 +1,98 @@
+{
+  "preRequisiteTypes:7": [
+    0,
+    2
+  ],
+  "preRequisites:11": [
+    534261927,
+    1903987527
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "制作电池首先要用§a电池合金§r来制造外壳，当前阶段可选的电池有§l3§r种，它们的容量各自不同。电池合金所需的§7锑§r可以通过矿物处理来获得，例如§4赤铜矿§r，§8辉锑矿§r与§c黝铜矿§r等。",
+      "frame:8": "DIAMOND",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 717,
+        "id:8": "gregtech:meta_item_1"
+      },
+      "name:8": "§e电池"
+    }
+  },
+  "questID:3": 2048785376,
+  "rewards:9": {
+    "0:10": {
+      "choices:9": {
+        "0:10": {
+          "Count:3": 16,
+          "Damage:2": 4,
+          "id:8": "gregtech:meta_dust"
+        },
+        "1:10": {
+          "Count:3": 64,
+          "Damage:2": 55,
+          "id:8": "gregtech:meta_dust"
+        }
+      },
+      "index:3": 0,
+      "rewardID:8": "bq_standard:choice"
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 5,
+          "Damage:2": 256,
+          "id:8": "gregtech:meta_dust"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 717,
+          "id:8": "gregtech:meta_item_1"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 735,
+          "id:8": "gregtech:meta_item_1",
+          "tag:10": {
+            "Charge:4": 0
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 732,
+          "id:8": "gregtech:meta_item_1",
+          "tag:10": {
+            "Charge:4": 0
+          }
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 738,
+          "id:8": "gregtech:meta_item_1",
+          "tag:10": {
+            "Charge:4": 0
+          }
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

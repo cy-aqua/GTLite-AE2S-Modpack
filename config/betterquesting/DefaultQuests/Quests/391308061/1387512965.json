@@ -1,0 +1,46 @@
+{
+  "preRequisiteTypes:7": [
+    2
+  ],
+  "preRequisites:11": [
+    1738168220
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "小幅提高你的板材产量。\n\n§3还可以用于进行简易矿物处理，至少它比起蒸汽研磨机足够快。",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 13,
+        "id:8": "gregtech:mte"
+      },
+      "name:8": "§b辊压机 or 卷板机"
+    }
+  },
+  "questID:3": 1387512965,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "minecraft:anvil"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 13,
+          "id:8": "gregtech:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "preRequisites:11": [
+    1193316526,
+    960756305
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "你梦寐以求的多方块研磨机现已解锁！除此以外还有几种常用加工机器的大型版本，它们也很有用。\n\n随着常见的生产机器越来越多，是时候介绍§a总线隔离§r与§b染色隔离§r两种常见的隔离手段了。你或许已经使用过§2输入总成§r并体验了这种仓室独立的隔离情况，这会帮助你自动化诸如§6流体固化器§r这样的配方。\n\n§a总线隔离§r则是将机器中的所有§2输入总线§r都作为独立的输入空间的手段，只有在配合§2输入总成§r时才能隔离流体，否则总会仅隔离物品；这有助于自动化§6压模器§r这类需要大量物品标记的配方。\n\n§b染色隔离§r则是另一种独立的隔离手段，它可以将多个喷涂§d相同颜色§r的仓室，无论是物品还是流体，视作一个独立的输入空间。同个机器中的不同仓室可以§2使用不同的颜色来进行区分§r，所有§7未被染色§r的仓室将视作一个独立的输入空间。\n\n§3染色隔离目前仅支持使用格雷科技自己的喷漆罐。",
+      "frame:8": "DIAMOND_ON_CROSS",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 989,
+        "id:8": "gregtech:mte"
+      },
+      "name:8": "§5§l超高压阶段的大型机器"
+    }
+  },
+  "questID:3": 514601571,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:motor_casing"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:piston_casing"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:pump_casing"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:conveyor_casing"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:robot_arm_casing"
+        },
+        "5:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:emitter_casing"
+        },
+        "6:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:sensor_casing"
+        },
+        "7:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:field_gen_casing"
+        },
+        "8:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:processor_casing"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "preRequisites:11": [
+    960756305
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "你可能已经注意到了§2某些岩石里有些不错的资源产出§r，而§6大型碎岩机§r可以帮助你将它们全部提取出来。\n\n这台机器仅需要一些稳定的§8黑钢§r来作为外壳，想必在制作§6HV§r级的§a切割机§r所需的§4红钢§r时就已经获取了一些。",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 10124,
+        "id:8": "gtlitecore:mte"
+      },
+      "name:8": "§5大型碎岩机"
+    }
+  },
+  "questID:3": 1530782806,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 10124,
+          "id:8": "gtlitecore:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "OreDict:8": "casingConveyor",
+          "id:8": "gtlitecore:conveyor_casing"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "OreDict:8": "casingPiston",
+          "id:8": "gtlitecore:piston_casing"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

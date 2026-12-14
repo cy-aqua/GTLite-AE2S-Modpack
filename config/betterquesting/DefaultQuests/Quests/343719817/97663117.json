@@ -1,0 +1,47 @@
+{
+  "preRequisiteTypes:7": [
+    2
+  ],
+  "preRequisites:11": [
+    1153240589
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "多方块版本的§6变压器§r，其的结构非常简单，只需要在控制器两端安装§e能源仓§r与§b动力仓§r即可，而使用它的好处也是显然的：因为仓室可以§2自由旋转§r，所以你有更灵活的布线空间。\n\n§3或许你以为这是真空冷冻机？",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 10140,
+        "id:8": "gtlitecore:mte"
+      },
+      "name:8": "§e大型变压器"
+    }
+  },
+  "questID:3": 97663117,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 2,
+          "Damage:2": 289,
+          "id:8": "gtlitecore:gtlite_meta_item_1"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 10140,
+          "id:8": "gtlitecore:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

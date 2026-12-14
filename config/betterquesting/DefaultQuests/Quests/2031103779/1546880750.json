@@ -1,0 +1,44 @@
+{
+  "preRequisites:11": [
+    1454474719
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "你已经遇到过无数种电路板了，而这台专门用于印制电路板的机器将会把你从繁杂的化学蚀刻中解放。正如其名，§6PCB工厂§r是一个巨大的电路板生产机器，这台机器允许你使用§a任意等级§r的塑料与金属箔来制作电路板。\n\n§6PCB工厂§r可以通过为其附加§a附属模块§r来增强性能，所有附属模块都是正常的多方块机器，但它们§2不需要耗电，也没有额外的维护问题§r，手持§6闪存§r左击§3附属模块的控制器§r后左击§3PCB工厂的控制器§r即可链接两者。附属模块之间的§b距离与位置没有限制§r，仅需要进行链接操作即可。\n\n§3去看看同一章的“PCB工厂智者手册”任务！",
+      "frame:8": "DIAMOND_ON_CROSS",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 10025,
+        "id:8": "gtlitecore:mte"
+      },
+      "name:8": "§b§lPCB工厂"
+    }
+  },
+  "questID:3": 1546880750,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 261,
+          "id:8": "gregtech:meta_item_1"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 10025,
+          "id:8": "gtlitecore:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

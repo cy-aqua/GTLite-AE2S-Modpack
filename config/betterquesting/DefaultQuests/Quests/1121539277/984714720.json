@@ -1,0 +1,87 @@
+{
+  "preRequisites:11": [
+    436003492,
+    923318677
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "将传统电子电路的技术改进，将其集成化后得到的最新电路。\n\n§3你现在已经有多种电路系列可选了，在自动化中可能遇到需要来回更换样板中的电路的问题，此时不妨试试使用通用电路。",
+      "frame:8": "STAR4_ON_CROSS",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 623,
+        "id:8": "gregtech:meta_item_1"
+      },
+      "name:8": "§e集成逻辑电路"
+    }
+  },
+  "questID:3": 984714720,
+  "rewards:9": {
+    "0:10": {
+      "choices:9": {
+        "0:10": {
+          "Count:3": 4,
+          "Damage:2": 521,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "1:10": {
+          "Count:3": 16,
+          "Damage:2": 519,
+          "id:8": "gregtech:meta_item_1"
+        }
+      },
+      "index:3": 0,
+      "rewardID:8": "bq_standard:choice"
+    }
+  },
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 401,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 593,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "2:10": {
+          "Count:3": 2,
+          "Damage:2": 519,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "3:10": {
+          "Count:3": 2,
+          "Damage:2": 521,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "4:10": {
+          "Count:3": 2,
+          "Damage:2": 25,
+          "id:8": "gregtech:meta_wire_fine"
+        },
+        "5:10": {
+          "Count:3": 2,
+          "Damage:2": 112,
+          "id:8": "gregtech:meta_bolt"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 4,
+          "Damage:2": 623,
+          "id:8": "gregtech:meta_item_1"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "preRequisites:11": [
+    907088952
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "更环保的§6聚爆压缩机§r！这台机器允许输入额外的流体，同时§a不需要任何爆炸物§r，现在机器可以电动点火来完成这个过程。\n\n由于电动点火需要极其耐用的材料来维持结构，因此需要§b耐热铬铁合金-MA956§r作为外壳材料，这需要§1IV§r搅拌机，§e钇§r与§2高速钢-G线圈§r，除此以外，控制器需要一些§9锇§r，这意味着你需要先完成§2铂族金属处理§r。",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 10127,
+        "id:8": "gtlitecore:mte"
+      },
+      "name:8": "§5电动聚爆压缩机"
+    }
+  },
+  "questID:3": 495102496,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 10127,
+          "id:8": "gtlitecore:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "OreDict:8": "casingEmitter",
+          "id:8": "gtlitecore:emitter_casing"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "OreDict:8": "casingPiston",
+          "id:8": "gtlitecore:piston_casing"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}
