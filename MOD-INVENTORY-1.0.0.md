@@ -1,27 +1,30 @@
 # GTLite-AE2S 1.0.0 全量 Mod 清单
 
-> **重要分发声明**：本清单对应直装整合包，包含第三方原版 Mod Jar，**仅限本地自用与亲友内部分享，严禁公开发布或上传至 CurseForge / Modrinth / 公开网盘**。我方 Fork / 自研模组（`Supergiant-Forge`、`AppliedCompatibility`）遵循 **LGPL-3.0** 协议。
+> **重要分发声明**：本清单对应直装整合包，包含第三方原版 Mod Jar，**仅限本地自用与亲友内部分享，严禁公开发布或上传至 CurseForge / Modrinth / 公开网盘**。我方 Fork / 自研模组（`Supergiant-Forge`、`AppliedCompatibility`、`Applied-Additions-Forge`）遵循 **LGPL-3.0** 协议。
 
 ## 总体统计
 
 - **数据来源**：只读扫描 `stage5\full\mods\*.jar`（外加 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`）
 - **运行环境**：Minecraft `1.12.2` + Forge `14.23.5.2860` + Java `21`（RFB / GameFixerUpper）
-- **顶层 `mods/*.jar` 总数**：**90** 个（总计 **167.81 MB** / 175,961,519 Bytes），全部 90 个均检出 `mcmod.info`
-- **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **91** 个 jar）
-- **分类汇总**：A 类 **2** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 = **90** 个（与 `stage5\full\mods\*.jar` 严格一致，零遗漏）
+- **顶层 `mods/*.jar` 总数**：**91** 个（测试分支新增 `ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`）
+- **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **92** 个 jar）
+- **分类汇总**：A 类 **3** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 = **91** 个（与 `stage5\full\mods\*.jar` 严格一致，零遗漏）
 - **许可证说明**：优先读取 `mcmod.info` 中的 `license` 字段；若 `mcmod.info` 未填写且 jar 根目录/`META-INF` 含标准许可证文件则附注 `(from LICENSE)`，均未提供则如实标为 `未标注`。
 
-## A. 我方维护 / Fork 修改的 Mod（2 个）
+## A. 我方维护 / Fork 修改的 Mod（3 个）
 
 | 文件名 | 大小 | SHA256 | modid | 名称 | 版本 | 作者 | 许可证 |
 |---|---:|---|---|---|---|---|---|
-| `AppliedEnergistics2-Supergiant-1.1.3+eb31631d2-all.jar` | 30.64 MB (32,130,835 B) | `F0DA327B53990D4D77970501213182BAD9167D02037A80553943C9B7662769F5` | `ae2` | Applied Energistics 2 - Supergiant | 1.1.3+eb31631d2 | 未标注 | LGPL-3.0 |
-| `AppliedCompatibility.jar` | 616.1 KB (630,878 B) | `377ACCB400553DB718C77F1F75129082661F46F88F220AF289BEE2F38F7A89AC` | `appcompat` | AppliedCompatibility | 0.0.0+b6c87c0 | 未标注 | 未标注（仓库 LICENSE 为 LGPL-3.0） |
+| `AppliedEnergistics2-Supergiant-1.1.3-forge.1.0.0+982812333-all.jar` | 30.64 MB (32,131,096 B) | `92CB76680A2F73826EBA362795CB29064F42335D7E2614F2FCD19338548AF14D` | `ae2` | Applied Energistics 2 Supergiant (Forge Edition) | 1.1.3-forge.1.0.0+982812333 | AlgorithmX2, FormlessDragon, cy-aqua | LGPL-3.0 |
+| `AppliedCompatibility.jar` | 616.3 KB (631,055 B) | `9E0490A60D0C15EEC29CE571A161358D0D54ED2596C689886D957A2CC3E70531` | `appliedenergistics2` | AppliedCompatibility (Forge Edition) | 1.0.0+1f5d089 | FormlessDragon, cy-aqua | LGPL-3.0 |
+| `ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar` | 528.8 KB (541,445 B) | `7500B935EAF24E88BD8AD8AD2498E4D6B1EF27DCDA0ED4709E29B3E85DCC7A9D` | `ae2additions` | Applied Additions (Forge Edition) | 1.0.2-forge.1.0.1+9f8dfcb | FormlessDragon, cy-aqua | LGPL-3.0 |
 
 ### A 类维护与改动要点
 
 - **`AppliedEnergistics2-Supergiant-1.1.3+eb31631d2-all.jar`**：Fork 维护（commit `eb31631d2`，**LGPL-3.0**）。核心改动：1) GTCEu EU P2P 隧道重做（保留 5% 固定整体损耗、按隧道去重防重入、动态电压/安培与双向能量网兼容）；2) 供应器选择弹窗 Z-level 渲染穿模修复、GT/样板仓名称与图标解析、石英切割刀改名与全终端中文 UTF-8 显示；3) 新增 `AEConfig.GENERAL.enableVanillaAeRecipes` 原版 AE 配方 A/B 隔离开关（默认 `true`，整合包 `config/ae2.cfg` 设为 `false` 走 GT 科技树，不取消注册物品防坏档）。
 - **`AppliedCompatibility.jar`**：我方自研桥接与无侵入增强模组（commit `b6c87c0`，仓库 `LICENSE` 为 **LGPL-3.0**；`mcmod.info` 未填 `license` 字段）。核心功能：1) 旧版 AE2 API (`appeng.api.*`) 到 Supergiant (`ae2.*`) 兼容层与 GTCEu/GTLiteCore 样板输入仓/镜像仓桥接（含多机共用保护、MUI2 退回按钮 + 双 5×4 滞留材料浮窗、镜像只读遮罩与 9 秒穿透红框定位）；2) GTLiteCore 大型量子存储阵列 Phase 1–3 接入（4 态读写权限、粘性模式、Priority Tuner、10,000+ 品种 O(1) 增量同步与超 `Long.MAX_VALUE` 支持）；3) 可选 Mixin 模块 `appcompat.ymadditions.mixin.json`（YMA 跨维防崩守卫与 FML/JDK21 类加载桥接）；4) 可选 Mixin 模块 `appcompat.circuit-card.mixin.json`（`ae2gtaddon` Supergiant ABI/fastutil 适配、编码页红绿编程电路开关持久化、探测零副作用/投料失败回滚/无电路重置为 `NO_CONFIG(-1)`、3→2 越界修复，以及 `PendingSend / sendStacksOut` 补推严格先设电路再进料守卫）。
+
+- **`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`**：独立 Fork 仓库 `https://github.com/cy-aqua/Applied-Additions-Forge`（commit `9f8dfcb`，tag `v1.0.2-forge.1.0.1`，**LGPL-3.0**）。核心改动：1) Java 21（major 65.0）重编与 `ModType: FML`；2) 全部 `it.unimi.dsi.fastutil.*` 字节码引用统一重定位到 `ae2.shadow.fastutil.*`（与 `Supergiant-Forge` 共享 8.5.18 ABI，彻底根治装配矩阵 `collectRemainders` / 量子计算机 `breakCluster` / 输出卡 `findFuzzy` 的 `ClassCastException`）；3) `WindowsShellNotifier` 反射化兼容 LWJGL3/SDL；4) 补全 `Supergiant-Forge` 无线通用终端及全部无线终端的输入/输出卡插槽与全页签工具栏支持；5) 配套 `groovy/loader/recipe/AppliedAdditions.groovy` 补全 GTCEu 电压阶梯配方（保留无线连接器/集线器与 `YM-Additions` 共存）。
 
 ## B. 原包零改动，由我方做外部桥接 / Mixin 增强 / Groovy 配方的 Mod（4 个）
 
