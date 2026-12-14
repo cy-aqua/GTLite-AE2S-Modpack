@@ -32,14 +32,14 @@
 
 | 文件名 | 大小 | SHA256 | modid | 名称 | 版本 | 作者 | 许可证 |
 |---|---:|---|---|---|---|---|---|
-| `gtlitecore-1.0.0.jar` | 14.65 MB (15,361,250 B) | `F96A91C26BCE685644CC7068FA8AAE77ECBB16B8CE48CFAF3BBF1D5B621B8FBA` | `gtlitecore` | GregTech Lite Core | 1.0.0 | Magic_Sweepy, GateGuardian, RainyYC, hirrao, Oganesson897, LoseUFaith, llama_wei | 未标注 |
+| `gtlitecore-1.0.0.jar` | 14.60 MB (15,305,556 B) | `36460437B6E10BD6708C010E69A707DD3F43F125E9D39D257D9E846B0DF6B9F8` | `gtlitecore` | GregTech Lite Core | 1.0.0 | Magic_Sweepy, GateGuardian, RainyYC, hirrao, Oganesson897, LoseUFaith, llama_wei | 未标注 |
 | `gregtech-1.12.2-master-#2901.jar` | 13.40 MB (14,054,011 B) | `B9FEA8AC4599F04348C12611E515D43DC15819A9B11DF9BFBC1495E7E123B317` | `gregtech` | GregTech | 2.8.7-beta | serenibyss, TechLord22, KilaBash, Archengius, Exidex, BloodAsp, Muramasa, GregoriusT | 未标注 |
 | `ae2gtaddon-1.1.0-java21.jar` | 162.5 KB (166,377 B) | `0CF2431E1C1D39CCCE4CC72D62C02D475974C6790DE75A8A26164E8BD198F3E7` | `ae2gtaddon` | AE2-GTIntegration | 1.1.0 | FormlessDragon | LGPL-3.0 |
 | `ymadditions-0.0.0+61f6c5b.jar` | 204.0 KB (208,922 B) | `EC50F9F9F9DC492D36CBC818F555EC2885EC8DD1EB152D7D3A8FC74CC92F788B` | `ymadditions` | YM-Additions | 0.0.0+61f6c5b | xinyihl | 未标注 |
 
 ### B 类外部增强说明（原包未改）
 
-- **`gtlitecore-1.0.0.jar`**：**原包零改动**。外部增强落点：1) `AppliedCompatibility`（样板输入仓/镜像仓桥接、共享控制器守卫、MUI2 退回与滞留材料浮窗、镜像只读与定位红框、大型量子存储阵列 O(1) 存储适配与 4 态权限 UI）；2) `groovy/loader/recipe/GregTechLiteCore.groovy` 与 `AppliedEnergistics2.groovy`（GT 科技树 AE 递进配方）。
+- **`gtlitecore-1.0.0.jar`**：**原包零改动**（上游基线 `GregTech-Lite-Modpack` Nightly `086be96` / `gtlitecore` `7b9bb5e`）。外部增强落点：1) `AppliedCompatibility`（样板输入仓/镜像仓桥接、共享控制器守卫、MUI2 退回与滞留材料浮窗、镜像只读与定位红框、大型量子存储阵列 O(1) 存储适配与 4 态权限 UI）；2) `groovy/loader/recipe/GregTechLiteCore.groovy` 与 `AppliedEnergistics2.groovy`（GT 科技树 AE 递进配方）。
 - **`gregtech-1.12.2-master-#2901.jar`**：**原包零改动**。外部增强落点：1) `Supergiant-Forge`（原生 GTCEu EU P2P 隧道、供应器选择列表识别 GT 机器/仓室本地化名称与图标）；2) `AppliedCompatibility`（旧版 `appeng.api.*` ME 仓室/总线桥接、`SerializableFluidList`/`SerializableItemList` 兼容、共享控制器配方缓存刷新、`IGhostSlotConfigurable` 幽灵电路槽时序适配）；3) `groovy/loader/recipe/GregTech.groovy`、`AppliedEnergistics2.groovy`、`JustEnoughItems.groovy`。
 - **`ae2gtaddon-1.1.0-java21.jar`**：**原包零改动**（**LGPL-3.0**）。外部增强落点：1) `AppliedCompatibility` 可选模块 `appcompat.circuit-card.mixin.json`（修复 `DimensionalBlockPos.getPos()` 等 Supergiant ABI 差异与 fastutil 重定位、对齐编码页红绿「写入编程电路」开关并持久化、修复探测误改电路/投料失败未回滚/无电路重置为 `NO_CONFIG(-1)`/3→2 数组越界）；2) `groovy/loader/recipe/AppliedEnergistics2.groovy`（`ae2gtaddon:circuit_card` 生存配方）。
 - **`ymadditions-0.0.0+61f6c5b.jar`**：**原包零改动**（CI 原包直装）。外部增强落点：1) `AppliedCompatibility` 可选模块 `appcompat.ymadditions.mixin.json` 及 `AppCompatYmAdditionsMixinLoader`（解决 FML 扫描识别与 JDK 21 类文件兼容，补齐 `TileNetworkHub` 跨维断连空指针/维度判定/区块卸载/高频 sync 守卫，修正 `GuiNetworkHubCore` 单位为 `AE/t`）；2) `groovy/loader/recipe/AppliedEnergistics2.groovy`（`ymadditions:network_hub` 生存配方）。
