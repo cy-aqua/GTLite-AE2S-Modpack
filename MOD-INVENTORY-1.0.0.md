@@ -1,6 +1,6 @@
-# GTLite-AE2S 1.0.0 全量 Mod 清单（形态 A：本地/亲友直装完全体）
+# GTLite-AE2S 1.0.0 全量 Mod 清单
 
-> **重要分发声明**：本清单对应「形态 A：本地/亲友直装完全体整合包」，包含第三方原版 Mod Jar，**仅限本地自用与亲友内部分享，严禁公开发布或上传至 CurseForge / Modrinth / 公开网盘**。我方 Fork / 自研模组（`Supergiant-Forge`、`AppliedCompatibility`）遵循 **LGPL-3.0** 协议。
+> **重要分发声明**：本清单对应直装整合包，包含第三方原版 Mod Jar，**仅限本地自用与亲友内部分享，严禁公开发布或上传至 CurseForge / Modrinth / 公开网盘**。我方 Fork / 自研模组（`Supergiant-Forge`、`AppliedCompatibility`）遵循 **LGPL-3.0** 协议。
 
 ## 总体统计
 

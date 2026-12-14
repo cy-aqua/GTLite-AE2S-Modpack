@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    GTLite-AE2S 1.0.0 形态 A（本地/亲友直装完全体）一键可复现打包与校验脚本（含完整 RFB + LWJGL 3.4.3 + ASM 9.9.1 + forgePatches 启动底座）。
+    GTLite-AE2S 1.0.0 一键可复现打包与校验脚本（含完整 RFB + LWJGL 3.4.3 + ASM 9.9.1 + forgePatches 启动底座）。
 
 .DESCRIPTION
     只读读取 stage5\full 与 stage5\libraries（及 gtlite-minimal-test\libraries 下的 Windows natives），
@@ -330,11 +330,11 @@ function ConvertTo-MojangLibEntry {
 # ---------------------------------------------------------------------------
 $readmeLines = @(
     '========================================================================',
-    ('GTLite-AE2S {0} 整合包启动说明（形态 A：本地/亲友直装完全体 · 内置 RFB/Java 21 底座）' -f $PackVersion),
+    ('GTLite-AE2S {0} 整合包启动说明（内置 RFB/Java 21 底座）' -f $PackVersion),
     '========================================================================',
     '',
     '【重要分发声明】',
-    '1. 本整合包为「形态 A：本地/亲友直装完全体」，已完整内含第三方 Mod Jar 及 RFB/LWJGL3/ASM9 运行库。',
+    '1. 本整合包已完整内含第三方 Mod Jar 及 RFB/LWJGL3/ASM9 运行库。',
     '2. 仅限本地自用与亲友内部分享，严禁公开上传至 CurseForge、Modrinth、MCBBS 或任何公开网盘！',
     '3. 我方维护/自研模组（Supergiant-Forge、AppliedCompatibility）遵循 LGPL-3.0 协议；',
     '   完整 Mod 列表、来源、版本、许可证与 SHA256 见同目录 MOD-INVENTORY-1.0.0.md。',
