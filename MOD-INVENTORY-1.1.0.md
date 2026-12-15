@@ -150,7 +150,7 @@
 | # | 文件名 | 大小 | SHA256 | modid | 名称 | 版本 | 作者 | 许可证 | 说明 |
 |---:|---|---:|---|---|---|---|---|---|---|
 | 1 | `!Red-Core-MC-1.8-1.12-0.6.jar` | 147.6 KB (151,154 B) | `698A0E74F50E6FA44A34026D95894C2B6608998521BBCEE2A83447C5D208FDE4` | `redcore` | Red Core | 0.6 | Red Studio (credits: Desoroxxx) | 未标注 | 性能优化基础框架（向量、日志与开发工具；Manifest `ModSide: BOTH`，服务端可保留） |
-| 2 | `Alfheim-1.6.jar` | 68.9 KB (70,512 B) | `730BB0425C97D394C86712E27F71C93069D5B95877BD54F70FC56235EEEF33EF` | `alfheim` | Alfheim | 1.6 | Red Studio (credits: Desoroxxx, kappa-maintainer, embeddedt, Angeline (@jellysquid)) | 未标注 | 光照引擎替换与性能优化（客户端渲染/光照侧，专用服按排除清单移除） |
+| 2 | `Alfheim-1.6.jar` | 68.9 KB (70,512 B) | `730BB0425C97D394C86712E27F71C93069D5B95877BD54F70FC56235EEEF33EF` | `alfheim` | Alfheim | 1.6 | Red Studio (credits: Desoroxxx, kappa-maintainer, embeddedt, Angeline (@jellysquid)) | 未标注 | 光照引擎替换与性能优化（Manifest `ModSide: BOTH`，双端可用，专用服可保留或按需评估） |
 | 3 | `Nothirium-1.12.2-0.4.9-beta.jar` | 203.4 KB (208,286 B) | `A86E5AA4FD09B6FD782DA9D797CA9E4AB32DE4453CF762E1AA3212DFB9E27D12` | `nothirium` | Nothirium | 0.4.9-beta | Meldexun | 未标注 | 区块渲染性能优化（Manifest `ModSide: CLIENT`） |
 | 4 | `RenderLib-1.12.2-1.4.5.jar` | 283.5 KB (290,334 B) | `EECA6DC4EF5ACF3069E4B8747E4DBFA253323CC44CD90C8DDB6D70587FE0D35F` | `renderlib` | RenderLib | 1.4.5 | Meldexun | 未标注 | Nothirium 渲染库前置（Manifest `ModSide: CLIENT`） |
 | 5 | `OreExcavation-1.4.150.jar` | 180.4 KB (184,743 B) | `535C5A8E2D708FA810687698425F982F16C326C0CC91FA5EEC08194D65EF2C28` | `oreexcavation` | OreExcavation | 1.4.150 | Funwayguy, Darkosto | 未标注 | 连锁挖矿/砍树功能（配合 `config/oreexcavation.cfg` 与 `groovy/loader/GtOreExcavation.groovy`） |

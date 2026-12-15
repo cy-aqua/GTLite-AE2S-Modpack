@@ -14,6 +14,9 @@
          包含本地补丁：net.morphismmc.gamefixerupper（ASM 9.9.1/9.8 + forgePatches.jar + MainStartOnFirstThread + 36 项 JVM 参数）、org.lwjgl3（3.4.3）、net.minecraft（1.12.2，剔除 LWJGL2/Gson2.8）、net.minecraftforge（14.23.5.2860，剔除 ASM 5.2）。
       3. README-启动说明.txt
       4. SHA256SUMS.txt（覆盖两个 zip、全部打包 mod jar 及核心 RFB/ASM/LWJGL 运行库）
+      5. 发布文档随包附带：RELEASE-NOTES-<版本>.md、MOD-INVENTORY-<版本>.md、SERVER-MOD-EXCLUSIONS.md
+      6. 严格排除运行期脏文件（config/splash.properties、config/customloadingscreen_timings.nbt、
+         config/gregtech/persistent_data.dat）及备份/JDK/rollback/candidate-mods 等非发布内容
 
     严禁修改源目录；严禁将本直装整合包公开发布或上传至公开平台。
 #>
@@ -65,6 +68,29 @@ if (Test-Path -LiteralPath $OverridesDir -PathType Container) {
 
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 $versionId = ('GTLite-AE2S-{0}' -f $PackVersion)
+
+# ---------------------------------------------------------------------------
+# 0. Release documents bundled with both distribution zips
+# ---------------------------------------------------------------------------
+$releaseNotesName = ('RELEASE-NOTES-{0}.md' -f $PackVersion)
+$modInventoryName = ('MOD-INVENTORY-{0}.md' -f $PackVersion)
+$serverExclusionsName = 'SERVER-MOD-EXCLUSIONS.md'
+$companionDocs = New-Object System.Collections.Generic.List[object]
+foreach ($docName in @($releaseNotesName, $modInventoryName, $serverExclusionsName)) {
+    $candidateRepo = Join-Path $PSScriptRoot $docName
+    $candidateOut = Join-Path $OutDir $docName
+    if (Test-Path -LiteralPath $candidateRepo -PathType Leaf) {
+        $docPath = (Get-Item -LiteralPath $candidateRepo).FullName
+    } elseif (Test-Path -LiteralPath $candidateOut -PathType Leaf) {
+        $docPath = (Get-Item -LiteralPath $candidateOut).FullName
+    } else {
+        throw ('Required release document not found: {0}' -f $docName)
+    }
+    if (-not [string]::Equals($docPath, $candidateOut, [System.StringComparison]::OrdinalIgnoreCase)) {
+        Copy-Item -LiteralPath $docPath -Destination $candidateOut -Force
+    }
+    $companionDocs.Add([pscustomobject]@{ Name = $docName; SourcePath = $docPath })
+}
 
 # ---------------------------------------------------------------------------
 # 1. Verified GameFixerUpper / RFB Java 21 JVM flags
@@ -344,6 +370,7 @@ $readmeLines = @(
     '2. 仅限本地自用与亲友内部分享，严禁公开上传至 CurseForge、Modrinth、MCBBS 或任何公开网盘！',
     '3. 我方维护/自研模组（Supergiant-Forge、AppliedCompatibility、Applied-Additions-Forge）遵循 LGPL-3.0 协议；',
     ('   完整 Mod 列表、来源、版本、许可证与 SHA256 见同目录 MOD-INVENTORY-{0}.md。' -f $PackVersion),
+    ('   本次更新内容详见同目录 {0}；专用服部署请参阅同目录 SERVER-MOD-EXCLUSIONS.md。' -f $releaseNotesName),
     '',
     '【运行环境要求（已完整内置 GameFixerUpper / RetroFuturaBootstrap 底座）】',
     '- Minecraft 版本：1.12.2',
@@ -409,6 +436,17 @@ $emptyDirsToInclude = New-Object System.Collections.Generic.List[string]
 $includedWhitelistDirs = New-Object System.Collections.Generic.List[string]
 $packagedModFiles = New-Object System.Collections.Generic.List[object]
 
+# Runtime-generated dirty files must never be shipped in release zips.
+$runtimeExcludedRelPaths = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::OrdinalIgnoreCase)
+foreach ($excludedRel in @(
+    'config/splash.properties',
+    'config/customloadingscreen_timings.nbt',
+    'config/gregtech/persistent_data.dat',
+    'mods/bridge-placement.txt'
+)) {
+    [void]$runtimeExcludedRelPaths.Add($excludedRel)
+}
+
 foreach ($dirName in $whitelistDirs) {
     $dirFull = Join-Path $SourceDir $dirName
     if (-not (Test-Path -LiteralPath $dirFull -PathType Container)) {
@@ -444,6 +482,9 @@ foreach ($dirName in $whitelistDirs) {
         }
         $relFromSource = $f.FullName.Substring($SourceDir.Length).TrimStart('\', '/') -replace '\\', '/'
         if ($dirName -eq 'groovy' -and ($relFromSource -like 'groovy/disabled-old-ae/*')) {
+            continue
+        }
+        if ($runtimeExcludedRelPaths.Contains($relFromSource)) {
             continue
         }
         $effectivePath = if ($overrideMap.ContainsKey($relFromSource)) { $overrideMap[$relFromSource] } else { $f.FullName }
@@ -786,6 +827,10 @@ function Build-HmclPcl2Zip {
             if (Test-Path -LiteralPath $playerGuidePath -PathType Leaf) {
                 Add-FileEntry -Archive $archive -SourceFile $playerGuidePath -EntryName 'README-玩家测试指南.md'
             }
+            foreach ($doc in $companionDocs) {
+                Add-FileEntry -Archive $archive -SourceFile $doc.SourcePath -EntryName $doc.Name
+                Add-FileEntry -Archive $archive -SourceFile $doc.SourcePath -EntryName ($verPrefix + $doc.Name)
+            }
 
             # Custom RFB version.json + client jar + PCL/HMCL per-version isolation config
             Add-TextEntry -Archive $archive -EntryName ($verPrefix + $versionId + '.json') -Content $versionJsonText
@@ -842,6 +887,10 @@ function Build-PrismMultiMcZip {
             }
             if (Test-Path -LiteralPath $playerGuidePath -PathType Leaf) {
                 Add-FileEntry -Archive $archive -SourceFile $playerGuidePath -EntryName 'README-玩家测试指南.md'
+            }
+            foreach ($doc in $companionDocs) {
+                Add-FileEntry -Archive $archive -SourceFile $doc.SourcePath -EntryName $doc.Name
+                Add-FileEntry -Archive $archive -SourceFile $doc.SourcePath -EntryName ($gamePrefix + $doc.Name)
             }
 
             # Local MMC libraries (ASM 9.9.1/9.8 + forgePatches.jar) under libraries/<FileName>
@@ -942,7 +991,9 @@ function Verify-PackZip {
             }
             $blackExact = @(
                 'options.txt', 'hei_bookmarks.ini', 'usercache.json',
-                'usernamecache.json', 'mods/bridge-placement.txt'
+                'usernamecache.json', 'mods/bridge-placement.txt',
+                'config/splash.properties', 'config/customloadingscreen_timings.nbt',
+                'config/gregtech/persistent_data.dat'
             )
             if (-not $isBlacklisted) {
                 foreach ($be in $blackExact) {
@@ -1047,7 +1098,13 @@ $vHmcl = Verify-PackZip -ZipPath $hmclZipPath -GameRootPrefix $hmclVerPrefix `
     -RequiredEntries @(
         'README-启动说明.txt',
         'README-玩家测试指南.md',
+        $releaseNotesName,
+        $modInventoryName,
+        $serverExclusionsName,
         ($hmclVerPrefix + 'README-启动说明.txt'),
+        ($hmclVerPrefix + $releaseNotesName),
+        ($hmclVerPrefix + $modInventoryName),
+        ($hmclVerPrefix + $serverExclusionsName),
         ($hmclVerPrefix + $versionId + '.json'),
         ($hmclVerPrefix + $versionId + '.jar'),
         ($hmclVerPrefix + 'PCL/Setup.ini'),
@@ -1071,7 +1128,13 @@ $vPrism = Verify-PackZip -ZipPath $prismZipPath -GameRootPrefix '.minecraft/' `
         'libraries/asm-9.9.1.jar',
         'README-启动说明.txt',
         'README-玩家测试指南.md',
-        '.minecraft/README-启动说明.txt'
+        $releaseNotesName,
+        $modInventoryName,
+        $serverExclusionsName,
+        '.minecraft/README-启动说明.txt',
+        ('.minecraft/' + $releaseNotesName),
+        ('.minecraft/' + $modInventoryName),
+        ('.minecraft/' + $serverExclusionsName)
     ) `
     -ForbiddenRootEntries @('mcbbs.packmeta')
 

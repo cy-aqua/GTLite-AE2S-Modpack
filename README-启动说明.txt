@@ -7,6 +7,7 @@ GTLite-AE2S 1.1.0 整合包启动说明（内置 RFB/Java 21 底座）
 2. 仅限本地自用与亲友内部分享，严禁公开上传至 CurseForge、Modrinth、MCBBS 或任何公开网盘！
 3. 我方维护/自研模组（Supergiant-Forge、AppliedCompatibility、Applied-Additions-Forge）遵循 LGPL-3.0 协议；
    完整 Mod 列表、来源、版本、许可证与 SHA256 见同目录 MOD-INVENTORY-1.1.0.md。
+   本次更新内容详见同目录 RELEASE-NOTES-1.1.0.md；专用服部署请参阅同目录 SERVER-MOD-EXCLUSIONS.md。
 
 【运行环境要求（已完整内置 GameFixerUpper / RetroFuturaBootstrap 底座）】
 - Minecraft 版本：1.12.2
