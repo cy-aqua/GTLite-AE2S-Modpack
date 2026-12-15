@@ -18,6 +18,7 @@
 param(
     [string]$SourceDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\stage5\full',
     [string]$Stage5LibDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\stage5\libraries',
+    [string]$ServerExtrasDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\server-extras',
     [string]$ServerWorkDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\server-test-1.2.0',
     [string]$OutDir = 'D:\project\Applied-Rediscovered-Work\dist\release-1.2.0',
     [string]$PackVersion = '1.2.0',
@@ -307,9 +308,10 @@ foreach ($sub in @('mods', 'config', 'groovy', 'resources')) {
     New-Item -ItemType Directory -Force -Path $dstSub | Out-Null
 }
 
-# Copy mods/*.jar and mods/1.12.2/*.jar
+# Copy mods/*.jar and mods/1.12.2/*.jar from stage5/full (read-only) + server-extras/mods/*.jar (server-only ops mods)
 $keptMods = New-Object System.Collections.Generic.List[string]
 $skippedMods = New-Object System.Collections.Generic.List[string]
+$serverExtraMods = New-Object System.Collections.Generic.List[string]
 $srcModsDir = Join-Path $SourceDir 'mods'
 foreach ($jar in (Get-ChildItem -LiteralPath $srcModsDir -File | Where-Object { $_.Extension -ieq '.jar' } | Sort-Object Name)) {
     if ($excludedMods.Contains($jar.Name)) {
@@ -330,6 +332,21 @@ if (Test-Path -LiteralPath $srcMods1122 -PathType Container) {
         }
         Copy-Item -LiteralPath $jar.FullName -Destination (Join-Path $dstMods1122 $jar.Name) -Force
         $keptMods.Add('mods/1.12.2/' + $jar.Name)
+    }
+}
+if ($ServerExtrasDir) {
+    $serverExtraModsDir = Join-Path $ServerExtrasDir 'mods'
+    if (-not (Test-Path -LiteralPath $serverExtraModsDir -PathType Container)) {
+        throw ('Required server-extras mods directory not found: {0}' -f $serverExtraModsDir)
+    }
+    $extraJars = @(Get-ChildItem -LiteralPath $serverExtraModsDir -File | Where-Object { $_.Extension -ieq '.jar' } | Sort-Object Name)
+    if ($extraJars.Count -eq 0) {
+        throw ('No server-only extra mod jars found in: {0}' -f $serverExtraModsDir)
+    }
+    foreach ($jar in $extraJars) {
+        Copy-Item -LiteralPath $jar.FullName -Destination (Join-Path $ServerWorkDir ('mods\' + $jar.Name)) -Force
+        $keptMods.Add('mods/' + $jar.Name)
+        $serverExtraMods.Add($jar.Name)
     }
 }
 
@@ -513,7 +530,8 @@ $serverReadme = @(
     '- 命令行已附带 nogui，完全支持无桌面环境/SSH/Docker 容器运行。',
     '',
     '【服务端 Mod 与脚本说明】',
-    ('- 本包包含 {0} 个服务端/双端 Mod Jar（含 mods/1.12.2/ChickenASM），保留 HEI 以确保 GroovyScript JEI 兼容脚本无报错。' -f $keptMods.Count),
+    ('- 本包包含 {0} 个服务端/双端 Mod Jar（含 mods/1.12.2/ChickenASM 与 {1} 个仅服务端附加运维 Mod：{2}），保留 HEI 以确保 GroovyScript JEI 兼容脚本无报错。' -f $keptMods.Count, $serverExtraMods.Count, ($serverExtraMods -join ', ')),
+    '- 仅服务端性能诊断 Mod：已内置官方 Spark（acceptableRemoteVersions=*，客户端无需安装），可在控制台或 OP 聊天执行 spark tps / spark health / spark profiler 等命令排查卡顿。',
     '- 已排除全部仅客户端渲染/界面/按键 Mod（含 29 项仅客户端 Mod、Key Binding Patch、Alfheim/Red-Core 与 5 项客户端辅助 Mod）。',
     '- 已排除仅客户端的 groovy/event/TooltipEventHandler.groovy（引用客户端 ITooltipFlag），其余全部配方与矿辞 Groovy 脚本完整保留。',
     '- 原版 AE2 配方开关位于 config/ae2.cfg（默认 B:enableVanillaAeRecipes=false，与客户端整合包保持一致）。',
@@ -521,7 +539,7 @@ $serverReadme = @(
 ) -join "`r`n"
 [System.IO.File]::WriteAllText((Join-Path $ServerWorkDir 'README-开服说明.txt'), $serverReadme, $utf8NoBom)
 
-Write-Host ('Assembled dedicated server in {0}: kept {1} mods, excluded {2} mods, {3} classpath entries (eula={4}).' -f $ServerWorkDir, $keptMods.Count, $skippedMods.Count, $classpathEntries.Count, $eulaVal)
+Write-Host ('Assembled dedicated server in {0}: kept {1} mods (incl. {2} server-only extras: {3}), excluded {4} mods, {5} classpath entries (eula={6}).' -f $ServerWorkDir, $keptMods.Count, $serverExtraMods.Count, ($serverExtraMods -join ', '), $skippedMods.Count, $classpathEntries.Count, $eulaVal)
 
 if ($SkipZip) {
     Write-Host 'SkipZip specified; stopping after assembly.'

@@ -46,7 +46,7 @@
 ### 1.1 必须从专用服排除的仅客户端 GroovyScript 脚本（实机开服验证）
 
 - `groovy/event/TooltipEventHandler.groovy`：监听 Forge `ItemTooltipEvent` 并引用客户端专用类 `net.minecraft.client.util.ITooltipFlag`，在无头专用服 `preInit` 阶段会触发 `java.lang.NoClassDefFoundError: net/minecraft/client/util/ITooltipFlag`。搭建专用服时必须从服务端 `groovy/` 目录中移除该文件（客户端整合包保留不变）；其余 `groovy/event/MaterialEventHandler.groovy`、`groovy/loader/` 配方与矿辞脚本在专用服均 0 报错通过。
-- 本仓库已提供一键可复现服务端打包脚本 [`build-server-pack.ps1`](build-server-pack.ps1)，会自动应用上述全部仅客户端 Mod、配置与脚本排除规则。
+- 本仓库已提供一键可复现服务端打包脚本 [`build-server-pack.ps1`](build-server-pack.ps1)，会自动应用上述全部仅客户端 Mod、配置与脚本排除规则，并将 `server-extras\mods\` 中的仅服务端运维 Mod（见第 3.1 节）一并打包。
 
 ## 2. 可选排除的客户端辅助 Mod（不影响服务端玩法）
 
@@ -66,6 +66,14 @@
 - 玩法与核心前置：`AppliedEnergistics2-Supergiant-*.jar`、`AppliedCompatibility.jar`、`ae2additions-*.jar`、`ae2gtaddon-*.jar`、`gtlitecore-*.jar`、`gregtech-*.jar`、`ymadditions-*.jar`、`gamefixerupper-*.jar`、`!mixinbooter-*.jar`、`!configanytime-*.jar`、`Forgelin-Continuous-*.jar`、`modularui-*.jar`、`groovyscript-*.jar`、`loliasm-*.jar`、`CodeChickenLib-*.jar` 以及 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`。
 - 玩法内容 Mod（GT/EIO/ProjectRed/任务/实用设备等）需按服务端玩法完整保留；`config\betterquesting\`、`config\gregtech\`、`config\ae2.cfg`、`groovy\`、`resources\` 等服务端/整合包玩法数据也不能因为“客户端清理”而删除。
 - 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 2 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
+
+### 3.1 仅服务端运维 Mod（不放入 `stage5\full\mods` 与客户端整合包）
+
+以下 Mod 仅面向专用服运维与卡顿诊断，由 `build-server-pack.ps1` 从 `gtlite-minimal-test\server-extras\mods\` 自动并入 `GTLite-AE2S-1.2.0-Server.zip` 的 `mods\` 目录，**不放入 `stage5\full\mods` 或任何客户端发布包**：
+
+| Jar 文件名 | modid | 版本 | 官方来源 / 服务端兼容性说明 |
+|---|---|---|---|
+| `spark-1.5.2-forge-1.12.2.jar` | `spark` | `1.5.2` | 官方 lucko/spark 1.12.2 Forge 版（CurseForge Project `361579` / File `3245793`，原名 `spark-forge1122.jar`，SHA256: `0454AA68C94B097EF218CE79A65438FD10F5D1F756F86BAD015A78DD4BBD6776`）；选择 `1.5.2` 以严格匹配 `loliasm-5.33.jar` 声明的 `after:spark@[1.5.2]` 依赖约束（使用 `1.6.3` 会触发 FML `MissingModsException`）；`@Mod(acceptableRemoteVersions="*")`，支持**仅服务端安装**（客户端无需安装），提供 `spark tps`、`spark health`、`spark profiler` 等性能分析命令。 |
 
 ## 4. Stage3b 说明（重要）
 
