@@ -12,10 +12,10 @@
 - `mods/AppliedCompatibility.jar`（765,001 B，SHA256 `30901AAADF8FB901043D22836A1F3DAC5C3D8258D45EFE752E142599B0BF93D4`）：修复 F9 区块边界按键双触发；适配 EnderIO 普通/致密 ME 导管；完成 IngameIME 1.0.2 适配（SDL3 HWND 桥接、MainThreadExec 主线程派发、GameFixerUpper textBuffer 吞字修复）；兼容 RenderLib 1.4.5 启动崩溃；修复专用服 ME 组装机 I18n 崩溃并隔离清理跨会话 IME 回调。
 
 ### 优化 Mod 与连锁挖矿
-- 新增 `Nothirium 0.4.9-beta` + `RenderLib 1.4.5`（仅客户端）、`Alfheim 1.6` + `Red Core 0.6`（双端 `ModSide: BOTH`）与 `OreExcavation 1.4.150`（配合 `GtOreExcavation.groovy` 实现 GT 混合矿脉整脉连锁）；关闭 RenderLib OpenGL 调试输出（`crashOnError=false`）并清理测试期脏配置、解除三个运行时文件跟踪。
+- 新增 `Nothirium 0.4.9-beta` + `RenderLib 1.4.5`（仅客户端）与 `OreExcavation 1.4.150`（配合 `GtOreExcavation.groovy` 实现 GT 混合矿脉整脉连锁）；关闭 RenderLib OpenGL 调试输出（`crashOnError=false`）并清理测试期脏配置、解除三个运行时文件跟踪。
 
 ### 任务书、配方与发布文档
-- BetterQuesting AE 章节（49 页 / 全量 669 JSON）按 AE2 Supergiant 物品与命名空间重构，同步 `ACMEAssemblyRecipes.groovy` 与 `AppliedAdditions.groovy` 等 Groovy 配方；新增 `SERVER-MOD-EXCLUSIONS.md` 专用服客户端排除清单，新增 `MOD-INVENTORY-1.2.0.md`（96 顶层 + 1 子目录 = 97 个 Jar）并全量刷新 `SHA256SUMS.txt`。
+- BetterQuesting AE 章节（49 页 / 全量 669 JSON）按 AE2 Supergiant 物品与命名空间重构，同步 `ACMEAssemblyRecipes.groovy` 与 `AppliedAdditions.groovy` 等 Groovy 配方；新增 `SERVER-MOD-EXCLUSIONS.md` 专用服客户端排除清单，新增 `MOD-INVENTORY-1.2.0.md`（94 顶层 + 1 子目录 = 95 个 Jar）并全量刷新 `SHA256SUMS.txt`。
 - `build-modpack-a.ps1` 升级至 `1.2.0`（输出至 `dist/release-1.2.0/`，产出 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip` 与 `GTLite-AE2S-1.2.0-Prism-MultiMC.zip`），发布包附带 `RELEASE-NOTES-1.2.0.md`、`MOD-INVENTORY-1.2.0.md`、`SERVER-MOD-EXCLUSIONS.md` 并排除运行时脏文件；同步更新 `README.md`、`README-玩家测试指南.md` 与 `README-启动说明.txt`。
 
 ---

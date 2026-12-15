@@ -6,10 +6,10 @@
 
 - **数据来源**：只读扫描 `stage5\full\mods\*.jar`（外加 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`；按打包规范排除 `mods\memory_repo\` 内部缓存目录）
 - **运行环境**：Minecraft `1.12.2` + Forge `14.23.5.2860` + Java `21`（RFB / GameFixerUpper）
-- **顶层 `mods/*.jar` 总数**：**96** 个（含 `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar`、`AppliedCompatibility.jar`（`1.0.0+3660610`）、`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`、`gtlitecore-1.0.0.jar` Nightly `086be96`，以及新增的 Red Core / Alfheim / Nothirium / RenderLib / OreExcavation 5 个优化/连锁 Mod）
-- **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **97** 个 jar）
-- **分类汇总**：A 类 **3** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 + E 类 **5** 个 = **96** 个顶层 Jar（另加子目录 1 个，共 **97** 个；与 `stage5\full\mods` 严格一致，零遗漏）
-- **相对上一版清单**：90 个 Jar（含子目录 `ChickenASM`）SHA256 完全一致；2 个替换更新（AE2S、AppliedCompatibility）；新增 5 个（Red Core、Alfheim、Nothirium、RenderLib、OreExcavation）
+- **顶层 `mods/*.jar` 总数**：**94** 个（含 `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar`、`AppliedCompatibility.jar`（`1.0.0+3660610`）、`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`、`gtlitecore-1.0.0.jar` Nightly `086be96`，以及新增的 Nothirium / RenderLib / OreExcavation 3 个优化/连锁 Mod）
+- **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **95** 个 jar）
+- **分类汇总**：A 类 **3** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 + E 类 **3** 个 = **94** 个顶层 Jar（另加子目录 1 个，共 **95** 个；与 `stage5\full\mods` 严格一致，零遗漏）
+- **相对上一版清单**：90 个 Jar（含子目录 `ChickenASM`）SHA256 完全一致；2 个替换更新（AE2S、AppliedCompatibility）；新增 3 个（Nothirium、RenderLib、OreExcavation）
 - **许可证说明**：优先读取 `mcmod.info` 中的 `license` 字段；若 `mcmod.info` 未填写且 jar 根目录/`META-INF` 含标准许可证文件则附注 `(from LICENSE)`，均未提供则如实标为 `未标注`。
 
 ## A. 我方维护 / Fork 修改的 Mod（3 个）
@@ -145,17 +145,15 @@
 | 75 | `trashcans-1.0.18-forge-mc1.12.jar` | 147.9 KB (151,409 B) | `776671B7E75EBB7B88E8E6B0B1540918B2F8624A7D4A12F37A3ED1A3B4AC47D5` | `trashcans` | Trash Cans | 1.0.18 | SuperMartijn642 | 未标注 |
 | 76 | `UniversalTweaks-1.12.2-1.21.0.jar` | 1.93 MB (2,021,938 B) | `9386ED5A00CC8B86AE5369A8C0D71AE8FA12711AD419767C2A7DA1977C7F7870` | `universaltweaks` | Universal Tweaks | 1.21.0 | ACGaming | 未标注 |
 
-## E. 新增优化 / 连锁功能 Mod（5 个）
+## E. 新增优化 / 连锁功能 Mod（3 个）
 
 | # | 文件名 | 大小 | SHA256 | modid | 名称 | 版本 | 作者 | 许可证 | 说明 |
 |---:|---|---:|---|---|---|---|---|---|---|
-| 1 | `!Red-Core-MC-1.8-1.12-0.6.jar` | 147.6 KB (151,154 B) | `698A0E74F50E6FA44A34026D95894C2B6608998521BBCEE2A83447C5D208FDE4` | `redcore` | Red Core | 0.6 | Red Studio (credits: Desoroxxx) | 未标注 | 性能优化基础框架（向量、日志与开发工具；Manifest `ModSide: BOTH`，服务端可保留） |
-| 2 | `Alfheim-1.6.jar` | 68.9 KB (70,512 B) | `730BB0425C97D394C86712E27F71C93069D5B95877BD54F70FC56235EEEF33EF` | `alfheim` | Alfheim | 1.6 | Red Studio (credits: Desoroxxx, kappa-maintainer, embeddedt, Angeline (@jellysquid)) | 未标注 | 光照引擎替换与性能优化（Manifest `ModSide: BOTH`，双端可用，专用服可保留或按需评估） |
-| 3 | `Nothirium-1.12.2-0.4.9-beta.jar` | 203.4 KB (208,286 B) | `A86E5AA4FD09B6FD782DA9D797CA9E4AB32DE4453CF762E1AA3212DFB9E27D12` | `nothirium` | Nothirium | 0.4.9-beta | Meldexun | 未标注 | 区块渲染性能优化（Manifest `ModSide: CLIENT`） |
-| 4 | `RenderLib-1.12.2-1.4.5.jar` | 283.5 KB (290,334 B) | `EECA6DC4EF5ACF3069E4B8747E4DBFA253323CC44CD90C8DDB6D70587FE0D35F` | `renderlib` | RenderLib | 1.4.5 | Meldexun | 未标注 | Nothirium 渲染库前置（Manifest `ModSide: CLIENT`） |
-| 5 | `OreExcavation-1.4.150.jar` | 180.4 KB (184,743 B) | `535C5A8E2D708FA810687698425F982F16C326C0CC91FA5EEC08194D65EF2C28` | `oreexcavation` | OreExcavation | 1.4.150 | Funwayguy, Darkosto | 未标注 | 连锁挖矿/砍树功能（配合 `config/oreexcavation.cfg` 与 `groovy/loader/GtOreExcavation.groovy`） |
+| 1 | `Nothirium-1.12.2-0.4.9-beta.jar` | 203.4 KB (208,286 B) | `A86E5AA4FD09B6FD782DA9D797CA9E4AB32DE4453CF762E1AA3212DFB9E27D12` | `nothirium` | Nothirium | 0.4.9-beta | Meldexun | 未标注 | 区块渲染性能优化（Manifest `ModSide: CLIENT`） |
+| 2 | `RenderLib-1.12.2-1.4.5.jar` | 283.5 KB (290,334 B) | `EECA6DC4EF5ACF3069E4B8747E4DBFA253323CC44CD90C8DDB6D70587FE0D35F` | `renderlib` | RenderLib | 1.4.5 | Meldexun | 未标注 | Nothirium 渲染库前置（Manifest `ModSide: CLIENT`） |
+| 3 | `OreExcavation-1.4.150.jar` | 180.4 KB (184,743 B) | `535C5A8E2D708FA810687698425F982F16C326C0CC91FA5EEC08194D65EF2C28` | `oreexcavation` | OreExcavation | 1.4.150 | Funwayguy, Darkosto | 未标注 | 连锁挖矿/砍树功能（配合 `config/oreexcavation.cfg` 与 `groovy/loader/GtOreExcavation.groovy`） |
 
 ---
 
-- 核对公式：`A(3) + B(4) + C(8) + D(76) + E(5) = 96` 个顶层 `mods/*.jar`（另附 1 个 `mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，总计 **97** 个 Jar）。
+- 核对公式：`A(3) + B(4) + C(8) + D(76) + E(3) = 94` 个顶层 `mods/*.jar`（另附 1 个 `mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，总计 **95** 个 Jar）。
 - 校验说明：本清单所有文件名、字节数与 SHA256 均由 `stage5\full\mods` 实际扫描生成；`mods/memory_repo/` 为 EnderIO 内部 memory repo，不纳入 Mod 清单与打包校验。

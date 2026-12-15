@@ -15,10 +15,10 @@
 |---|---|---|
 | **AE2 Supergiant Forge（AE2S）** | `1.1.7-forge.1.0.0+2ba264551` | 全终端拼音搜索及快路径优化；P1 修复（样板终端高亮、模糊输出总线 0 搬运不扣额度、NetworkAmount 精确查询与去 NBT 缓存分离、PatternContainerGroup GT 机器图标 NPE 修复） |
 | **AppliedCompatibility（AC）** | `1.0.0+3660610` | F9 区块边界按键双触发修复；EnderIO 普通/致密 ME 导管适配；IngameIME 1.0.2 适配（SDL3 HWND 桥接、主线程派发、textBuffer 吞字修复）；RenderLib 1.4.5 启动崩溃兼容；专服 ME 组装机 I18n 崩溃修复与 IME 回调隔离清理 |
-| **优化 Mod 与连锁挖矿** | Nothirium `0.4.9-beta` + RenderLib `1.4.5`、Alfheim `1.6` + Red Core `0.6`、OreExcavation `1.4.150` | 新增区块渲染/光照/基础框架优化与 GT 混合矿脉整脉连锁；关闭 RenderLib OpenGL 调试输出并清理测试期脏配置 |
+| **优化 Mod 与连锁挖矿** | Nothirium `0.4.9-beta` + RenderLib `1.4.5`、OreExcavation `1.4.150` | 新增区块渲染优化与 GT 混合矿脉整脉连锁；关闭 RenderLib OpenGL 调试输出并清理测试期脏配置 |
 | **任务书 / 配方 / 文档** | BetterQuesting AE 章节 `49 页` / 全量 `669 JSON` | AE 章节任务书按 Supergiant 现状重构；Groovy 配方同步；`SHA256SUMS.txt` / `MOD-INVENTORY-1.2.0.md` 全量更新；新增专用服客户端排除清单 `SERVER-MOD-EXCLUSIONS.md` |
 
-本版共打包 **96 个顶层 `mods/*.jar` + 1 个子目录运行前置 Jar（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`）= 97 个 Jar**，与 `stage5/full/mods` 实际清单逐项一致（按打包规范排除 EnderIO 内部缓存目录 `mods/memory_repo/`）。
+本版共打包 **94 个顶层 `mods/*.jar` + 1 个子目录运行前置 Jar（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`）= 95 个 Jar**，与 `stage5/full/mods` 实际清单逐项一致（按打包规范排除 EnderIO 内部缓存目录 `mods/memory_repo/`）。
 
 ---
 
@@ -98,8 +98,6 @@
 |---|---|---|---|
 | **Nothirium** | `0.4.9-beta` / `Nothirium-1.12.2-0.4.9-beta.jar` | `CLIENT`（仅客户端） | 区块渲染性能优化；默认 `config/nothirium.cfg` 使用 `renderEngine=AUTOMATIC`，按 OpenGL 能力自动选择渲染后端 |
 | **RenderLib** | `1.4.5` / `RenderLib-1.12.2-1.4.5.jar` | `CLIENT`（仅客户端） | Nothirium 渲染库前置；`config/renderlib.cfg` 关闭 `opengldebugoutput.enabled`，保留 `crashOnError=false` |
-| **Alfheim** | `1.6` / `Alfheim-1.6.jar` | `BOTH`（双端可用） | 光照引擎替换与性能优化；已自带检测到 Nothirium 时跳过区块重建队列处理的兼容分支 |
-| **Red Core** | `0.6` / `!Red-Core-MC-1.8-1.12-0.6.jar` | `BOTH`（双端可用） | 性能优化基础框架（向量、日志与开发工具） |
 
 - 相应配置与冲突处理：
   - `Universal Tweaks - Bugfixes.cfg` 中 `B:"Banner Bounding Box"` 设为 `false`（该选项注释明确标注与 RenderLib 不兼容）；
@@ -138,13 +136,12 @@
 
 ### 3. 清单、校验和与专用服排除文档
 
-- `SHA256SUMS.txt`：逐项更新 97 个 Jar 与 6 个本地 RFB/ASM 运行库的 SHA256，并以本次重新构建的发布 zip 实际 SHA256 更新两条 zip 校验行。
-- `MOD-INVENTORY-1.2.0.md`：A 类 3 个 + B 类 4 个 + C 类 8 个 + D 类 76 个 + E 类 5 个 = 96 个顶层 Jar（另加子目录 1 个，共 97 个）；A 类补充 AE2S `2ba264551` / AC `3660610` 改动要点，E 类列出 5 个新增优化/连锁 Mod；Alfheim 与 Red Core 均按 Manifest 标注 `ModSide: BOTH`。
+- `SHA256SUMS.txt`：逐项更新 95 个 Jar 与 6 个本地 RFB/ASM 运行库的 SHA256，并以本次重新构建的发布 zip 实际 SHA256 更新两条 zip 校验行。
+- `MOD-INVENTORY-1.2.0.md`：A 类 3 个 + B 类 4 个 + C 类 8 个 + D 类 76 个 + E 类 3 个 = 94 个顶层 Jar（另加子目录 1 个，共 95 个）；A 类补充 AE2S `2ba264551` / AC `3660610` 改动要点，E 类列出 3 个新增优化/连锁 Mod。
 - `SERVER-MOD-EXCLUSIONS.md`：专用服部署清单——
   - 第 1 节列出 29 个必须移除的仅客户端 Mod（含 `Nothirium`、`RenderLib`、`IngameIME` 等）；
-  - 第 2 节单独标注双端可用 `ModSide: BOTH` 的 `Alfheim-1.6.jar` 与 `!Red-Core-MC-1.8-1.12-0.6.jar`，专用服可保留或按需评估；
-  - 第 3 节列出可选排除的客户端辅助 Mod；第 4 节列出专用服必须保留的核心 Mod；
-  - 第 5 节说明 `gtlite-minimal-test/stage3b/full` 仅为最小客户端调试子集（20 个 Jar、0 份 BQ 任务书、113 个 config 文件），**不能充当专用服**，专用服应从完整 `stage5/full` 按清单裁剪客户端 Mod。
+  - 第 2 节列出可选排除的客户端辅助 Mod；第 3 节列出专用服必须保留的核心 Mod；
+  - 第 4 节说明 `gtlite-minimal-test/stage3b/full` 仅为最小客户端调试子集（20 个 Jar、0 份 BQ 任务书、113 个 config 文件），**不能充当专用服**，专用服应从完整 `stage5/full` 按清单裁剪客户端 Mod。
 
 ---
 
@@ -165,7 +162,7 @@
    - PCL2：将 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip` 拖入 PCL2；
    - HMCL：拖入 `GTLite-AE2S-1.2.0-Prism-MultiMC.zip`，或解压 HMCL-PCL2 包后添加其中的 `.minecraft`；
    - Prism / MultiMC：从压缩包导入 `GTLite-AE2S-1.2.0-Prism-MultiMC.zip`。
-5. **专用服部署**：请从完整 `stage5/full` 出发，按 `SERVER-MOD-EXCLUSIONS.md` 第 1 节移除仅客户端 Mod（`Nothirium`、`RenderLib` 必须成对移除），`Alfheim` 与 `Red Core` 为 `ModSide: BOTH` 可保留或按需评估；不要把 `stage3b` 当作服务端包。
+5. **专用服部署**：请从完整 `stage5/full` 出发，按 `SERVER-MOD-EXCLUSIONS.md` 第 1 节移除仅客户端 Mod（`Nothirium`、`RenderLib` 必须成对移除）；不要把 `stage3b` 当作服务端包。
 
 ---
 
@@ -178,4 +175,4 @@
   - F9 区块边界只触发一次；EnderIO 普通/致密 ME 导管可正常联网；
   - IngameIME 中文输入与候选框、焦点切换正常（日志可出现 `Successfully obtained window handle` / `InputContext has created!`）；
   - 专用服加载 ME 输入/输出组装机无 I18n 崩溃，跨存档/断线重连无旧 IME 候选残留；
-  - Nothirium + RenderLib + Alfheim 启动无崩溃，进入世界后区块渲染与光照正常。
+  - Nothirium + RenderLib 启动无崩溃，进入世界后区块渲染正常。

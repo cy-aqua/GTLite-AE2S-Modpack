@@ -42,18 +42,7 @@
 > 说明：第 5、6 项（FancyMenu 与 Konkrete）必须成对移除；第 1、2 项（Nothirium 与 RenderLib）也必须成对移除。  
 > 以上仅客户端 Mod 对应的 `config\fancymenu`、`config\konkrete`、`config\customloadingscreen`、`config\smoothfont`、`config\scalingguis`、`config\ingameime`、`config\fpsreducer`、`config\obscuria`、`config\duradisplay`、`config\itemborders`、`config\itemzoom`、`config\keywizard`、`config\MoreOverlays`、`config\mousetweaks`、`config\pickupnotifier`、`config\betterchat`、`config\catalogue`、`config\HadEnoughCharacters`、`config\JustEnoughCharacters`、`config\fancyoutlines` 等客户端配置，以及 `fancymenu_setups\`、`fontfiles\`、`resourcepacks\`（客户端资源）在专用服均可省略。
 
-## 2. 双端可用 Mod（Manifest `ModSide: BOTH`，可保留或按需评估）
-
-以下 Mod 的 `META-INF/MANIFEST.MF` 声明 `ModSide: BOTH`，并非仅客户端 Mod，**不列入第 1 节必须移除清单**；专用服可按需保留或自行评估：
-
-| Jar 文件名 | modid | Manifest ModSide | 说明 |
-|---|---|---|---|
-| `Alfheim-1.6.jar` | `alfheim` | `BOTH` | 光照引擎替换/优化；双端可用，专用服可保留或按需评估（已从第 1 节仅客户端必须移除清单移出） |
-| `!Red-Core-MC-1.8-1.12-0.6.jar` | `redcore` | `BOTH` | 性能优化基础框架；双端可用，专用服可保留或按需评估 |
-
-> 对照：`Nothirium-1.12.2-0.4.9-beta.jar` 与 `RenderLib-1.12.2-1.4.5.jar` 的 Manifest 为 `ModSide: CLIENT`，仍保留在第 1 节必须移除清单中。
-
-## 3. 可选排除的客户端辅助 Mod（不影响服务端玩法）
+## 2. 可选排除的客户端辅助 Mod（不影响服务端玩法）
 
 以下 Mod 主要面向客户端界面/查询，也可从专用服 `mods\` 移除以减小服务端依赖面；若某些客户端整合包要求与服务器 Mod 列表严格一致，可按需保留（它们通常不会导致服务端启动失败）：
 
@@ -66,13 +55,13 @@
 | `shutupmodelloader-1.12.2-1.0.0.jar` | `shutupmodelloader` | 抑制客户端模型加载日志（客户端辅助） |
 | `CraftingTweaks_1.12.2-9.0.1.jar` | `craftingtweaks` | 合成界面按钮/整理（客户端辅助） |
 
-## 4. 专用服必须保留的核心 Mod（不得按客户端排除）
+## 3. 专用服必须保留的核心 Mod（不得按客户端排除）
 
 - 玩法与核心前置：`AppliedEnergistics2-Supergiant-*.jar`、`AppliedCompatibility.jar`、`ae2additions-*.jar`、`ae2gtaddon-*.jar`、`gtlitecore-*.jar`、`gregtech-*.jar`、`ymadditions-*.jar`、`gamefixerupper-*.jar`、`!mixinbooter-*.jar`、`!configanytime-*.jar`、`Forgelin-Continuous-*.jar`、`modularui-*.jar`、`groovyscript-*.jar`、`loliasm-*.jar`、`CodeChickenLib-*.jar` 以及 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`。
 - 玩法内容 Mod（GT/EIO/ProjectRed/任务/实用设备等）需按服务端玩法完整保留；`config\betterquesting\`、`config\gregtech\`、`config\ae2.cfg`、`groovy\`、`resources\` 等服务端/整合包玩法数据也不能因为“客户端清理”而删除。
-- 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 3 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
+- 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 2 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
 
-## 5. Stage3b 说明（重要）
+## 4. Stage3b 说明（重要）
 
 `gtlite-minimal-test\stage3b\full` **仅是最小客户端调试子集，不是服务端包，也不能直接充当专用服**：
 
@@ -82,8 +71,8 @@
 - 其中仍包含纯客户端 Mod（如 `HadEnoughItems_1.12.2-4.38.1.jar`、`scalingguis-1.12.2-1.0.3.1.jar`、`topaddons-1.12.2-1.13.0.jar` 等），并缺少完整整合包的其它玩法 Mod，因此不具备专用服运行条件。
 - 专用服请使用完整 `stage5\full` 并按本清单排除客户端 Mod；`stage3b` 仅保留作历史调试证据与最小客户端复现环境。
 
-## 6. 维护约定
+## 5. 维护约定
 
 - 本清单随 `stage5\full\mods` 变化人工维护；新增仅客户端 Mod 时请同步补充到第 1 节。
-- 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 在 Jar Manifest 中声明 `ModSide: CLIENT`（见第 1 节），`Alfheim` 与 `Red Core` 声明 `ModSide: BOTH`（见第 2 节）。
+- 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 在 Jar Manifest 中声明 `ModSide: CLIENT`（见第 1 节）。
 - 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `3660610` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.2.0.md` 与 `SHA256SUMS.txt`。
