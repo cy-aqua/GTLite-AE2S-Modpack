@@ -38,9 +38,15 @@
 | 27 | `chatcalculator-1.0.1.jar` | `chatcalculator` | 聊天框计算器 |
 | 28 | `catalogue-1.0.8-1.12.2.jar` | `catalogue` | Mod 列表界面（仅客户端） |
 | 29 | `journeymap-1.12.2-5.7.1p3.jar` | `journeymap` | JourneyMap 客户端包；专用服不需要客户端地图渲染。若需要服务端 WebMap/共享地图，请另行按 JourneyMap 官方服务端方式部署，不要直接把完整客户端包当作服务端必需 Mod |
+| 30 | `[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar` | `key_binding_patch` | 按键绑定补丁；仅含 `com.kbp.client.*` 客户端类与客户端 Mixin（`FMLCorePlugin: com.kbp.client.EarlyMixinInit`），实机专用服验证必须移除 |
 
 > 说明：第 5、6 项（FancyMenu 与 Konkrete）必须成对移除；第 1、2 项（Nothirium 与 RenderLib）也必须成对移除。  
-> 以上仅客户端 Mod 对应的 `config\fancymenu`、`config\konkrete`、`config\customloadingscreen`、`config\smoothfont`、`config\scalingguis`、`config\ingameime`、`config\fpsreducer`、`config\obscuria`、`config\duradisplay`、`config\itemborders`、`config\itemzoom`、`config\keywizard`、`config\MoreOverlays`、`config\mousetweaks`、`config\pickupnotifier`、`config\betterchat`、`config\catalogue`、`config\HadEnoughCharacters`、`config\JustEnoughCharacters`、`config\fancyoutlines` 等客户端配置，以及 `fancymenu_setups\`、`fontfiles\`、`resourcepacks\`（客户端资源）在专用服均可省略。
+> 以上仅客户端 Mod 对应的 `config\fancymenu`、`config\konkrete`、`config\customloadingscreen`、`config\smoothfont`、`config\scalingguis`、`config\ingameime`、`config\fpsreducer`、`config\obscuria`、`config\duradisplay`、`config\itemborders`、`config\itemzoom`、`config\keywizard`、`config\key_binding_patch.cfg`、`config\MoreOverlays`、`config\mousetweaks`、`config\pickupnotifier`、`config\betterchat`、`config\catalogue`、`config\HadEnoughCharacters`、`config\JustEnoughCharacters`、`config\fancyoutlines` 等客户端配置，以及 `fancymenu_setups\`、`fontfiles\`、`resourcepacks\`（客户端资源）在专用服均可省略。
+
+### 1.1 必须从专用服排除的仅客户端 GroovyScript 脚本（实机开服验证）
+
+- `groovy/event/TooltipEventHandler.groovy`：监听 Forge `ItemTooltipEvent` 并引用客户端专用类 `net.minecraft.client.util.ITooltipFlag`，在无头专用服 `preInit` 阶段会触发 `java.lang.NoClassDefFoundError: net/minecraft/client/util/ITooltipFlag`。搭建专用服时必须从服务端 `groovy/` 目录中移除该文件（客户端整合包保留不变）；其余 `groovy/event/MaterialEventHandler.groovy`、`groovy/loader/` 配方与矿辞脚本在专用服均 0 报错通过。
+- 本仓库已提供一键可复现服务端打包脚本 [`build-server-pack.ps1`](build-server-pack.ps1)，会自动应用上述全部仅客户端 Mod、配置与脚本排除规则。
 
 ## 2. 可选排除的客户端辅助 Mod（不影响服务端玩法）
 
