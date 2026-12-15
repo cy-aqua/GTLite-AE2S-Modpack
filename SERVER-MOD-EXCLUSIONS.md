@@ -1,7 +1,7 @@
 # 专用服 Mod 排除清单（仅客户端 Mod）
 
 > 适用范围：基于 `stage5\full` 搭建 **Minecraft 1.12.2 + Forge 14.23.5.2860 专用服务器** 时，从 `mods\` 目录中移除以下仅客户端 Mod。  
-> 本清单按当前 `stage5\full\mods\` 实际 Jar 文件名整理，只说明客户端/服务端部署边界；最终 mod 版本与 SHA256 仍以 [MOD-INVENTORY-1.1.0.md](MOD-INVENTORY-1.1.0.md) / `SHA256SUMS.txt` 统一更新结果为准。
+> 本清单按当前 `stage5\full\mods\` 实际 Jar 文件名整理，只说明客户端/服务端部署边界；最终 mod 版本与 SHA256 仍以 [MOD-INVENTORY-1.2.0.md](MOD-INVENTORY-1.2.0.md) / `SHA256SUMS.txt` 统一更新结果为准。
 
 ## 1. 必须从专用服 `mods\` 移除的仅客户端 Mod
 
@@ -86,4 +86,4 @@
 
 - 本清单随 `stage5\full\mods` 变化人工维护；新增仅客户端 Mod 时请同步补充到第 1 节。
 - 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 在 Jar Manifest 中声明 `ModSide: CLIENT`（见第 1 节），`Alfheim` 与 `Red Core` 声明 `ModSide: BOTH`（见第 2 节）。
-- 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `3660610` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.1.0.md` 与 `SHA256SUMS.txt`。
+- 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `3660610` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.2.0.md` 与 `SHA256SUMS.txt`。

@@ -15,7 +15,7 @@
 - **内存建议：** 分配 `6 GB ~ 8 GB`
 - **启动器：** 支持 **PCL2 / HMCL** 与 **Prism Launcher / MultiMC** 直装包（见 [Releases](https://github.com/cy-aqua/GTLite-AE2S-Modpack/releases)）
 
-详细安装与排错步骤请参阅 [README-玩家测试指南.md](README-玩家测试指南.md) 与 [README-启动说明.txt](README-启动说明.txt)；本版本更新内容见 [RELEASE-NOTES-1.1.0.md](RELEASE-NOTES-1.1.0.md)。
+详细安装与排错步骤请参阅 [README-玩家测试指南.md](README-玩家测试指南.md) 与 [README-启动说明.txt](README-启动说明.txt)；本版本更新内容见 [RELEASE-NOTES-1.2.0.md](RELEASE-NOTES-1.2.0.md)。
 
 ---
 
@@ -36,8 +36,8 @@
 - `resources/`：整合包自定义资源与贴图
 - `overrides/`：面向发行直装包的默认干净覆盖配置（窗口缩放与 FancyMenu 布局）
 - `build-modpack-a.ps1`：双格式直装包（HMCL/PCL2 & Prism/MultiMC）自动化打包脚本
-- `RELEASE-NOTES-1.1.0.md`：整合包 1.1.0 更新内容文档（四大模块更新、配置清理、升级与专用服提示）
-- `MOD-INVENTORY-1.1.0.md`：Mod 清单、版本、许可证与 SHA256 校验记录
+- `RELEASE-NOTES-1.2.0.md`：整合包 1.2.0 更新内容文档（四大模块更新、配置清理、升级与专用服提示）
+- `MOD-INVENTORY-1.2.0.md`：Mod 清单、版本、许可证与 SHA256 校验记录
 - `SERVER-MOD-EXCLUSIONS.md`：专用服部署时需排除的仅客户端 Mod 清单，以及 stage3b 最小客户端调试子集说明
 
 > 本仓库仅对文本配置、Groovy 脚本、资源与打包脚本做版本控制；不包含任何 `.jar`、`.zip`、个人存档或运行日志。完整成品压缩包请在 [Releases](https://github.com/cy-aqua/GTLite-AE2S-Modpack/releases) 下载。

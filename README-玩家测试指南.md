@@ -23,8 +23,8 @@
 ### 2. 导入启动器后的 3 个步骤
 
 1. **拖入整合包**
-   - **PCL2 / HMCL**：把 `GTLite-AE2S-1.1.0-HMCL-PCL2.zip` 直接拖进启动器导入。
-   - **Prism / MultiMC**：导入 `GTLite-AE2S-1.1.0-Prism-MultiMC.zip`。
+   - **PCL2 / HMCL**：把 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip` 直接拖进启动器导入。
+   - **Prism / MultiMC**：导入 `GTLite-AE2S-1.2.0-Prism-MultiMC.zip`。
 2. **手动指定 Java 21**
    - PCL2 等启动器遇到 1.12.2 会默认选 Java 8。**请进入「版本设置 → 游戏 Java」，手动选择电脑上的 Java 21（`javaw.exe`）。**
 3. **检查内存**
