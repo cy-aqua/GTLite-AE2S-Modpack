@@ -7,12 +7,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "给存储元件或存储总线安装粘滞卡，网络会优先把同类资源送到已有该资源的存储中，方便集中存放。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 61,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:sticky_card"
       },
       "name:8": "§a粘滞卡"
     }
@@ -24,8 +23,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 61,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:sticky_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

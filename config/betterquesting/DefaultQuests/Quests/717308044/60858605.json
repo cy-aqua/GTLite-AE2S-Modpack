@@ -4,16 +4,12 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "普通内存卡能复制配置，也能为P2P通道配对。使用高级内存卡可以查看绑定关系、指定输入端和输出端，或解除已有绑定。",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "betterp2p:advanced_memory_card",
-        "tag:10": {
-          "gui:1": 3,
-          "selectedIndex:10": {}
-        }
+        "id:8": "ae2:advanced_memory_card"
       },
-      "name:8": "§e更好的内存卡"
+      "name:8": "§e高级内存卡"
     }
   },
   "questID:3": 60858605,
@@ -24,11 +20,20 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "betterp2p:advanced_memory_card",
-          "tag:10": {
-            "gui:1": 3,
-            "selectedIndex:10": {}
-          }
+          "id:8": "ae2:advanced_memory_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:memory_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

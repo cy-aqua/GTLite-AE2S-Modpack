@@ -7,12 +7,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "红石卡让设备按红石信号工作。若想控制整段网络，可在线缆上安装触发总线。有信号时触发总线接通，反相触发总线断开。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 26,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:redstone_card"
       },
       "name:8": "§4红石卡"
     }
@@ -24,8 +23,24 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 26,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:redstone_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:toggle_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:inverted_toggle_bus"
         }
       },
       "taskID:8": "bq_standard:retrieval"

@@ -1,0 +1,82 @@
+{
+  "preRequisites:11": [
+    207922354
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "把各端接入同一个承载网络，用内存卡记录输入端的频率。主手持卡对同类型的另一端使用，即可将它设为输出端。§e使用副手内存卡可以绑定多个输入端§r。主手留空，用副手中的同一张卡逐一绑定其他输入端即可。\n\n§bME通道§r将ME网络延伸到远处，让不同生产线上的设备接入同一个网络。\n\n§b物品通道§r把送入输入端的物品转交给输出端连接的容器或机器。\n\n§b流体通道§r把泵入的流体送往远端储罐或机器的流体接口。\n\n§b红石通道§r把输入端的红石信号传到输出端，方便远程控制设备。\n\n§b光通道§r把输入端感受到的亮度传到输出端，用于远程照明。\n\n§bFE通道§r传输FE电能，输出端连接使用FE的设备。\n\n§bGTEU通道§r传输格雷能源，接入前请核对机器的电压等级。\n\n§b样板供应器通道§r可让多个样板供应器共用加工设备。在第一个供应器旁记录输入端频率，再按上面的副手绑定方法，把其他供应器旁的通道设为同频输入端。\n\n§e多对一§r时，用主手持卡绑定一台机器旁的输出端，多个供应器就能向这台机器投料。§e多对多§r时，再给其他机器绑定同频输出端，通道会依次尝试可接收原料的机器。",
+      "frame:8": "HEXAGON90",
+      "icon:10": {
+        "Count:3": 1,
+        "id:8": "ae2:item_p2p_tunnel"
+      },
+      "name:8": "点对点传输"
+    }
+  },
+  "questID:3": 1717308041,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:me_p2p_tunnel"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:item_p2p_tunnel"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:fluid_p2p_tunnel"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:redstone_p2p_tunnel"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:light_p2p_tunnel"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:fe_p2p_tunnel"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "id:8": "ae2:gteu_p2p_tunnel"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:pattern_provider_p2p_tunnel"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

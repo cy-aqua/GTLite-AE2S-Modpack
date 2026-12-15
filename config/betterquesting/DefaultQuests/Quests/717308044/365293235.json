@@ -9,12 +9,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "用样板编码终端把配方写入空白样板，再用样板管理终端查看并整理网络里的样板。样板编码管理终端把两项功能合在一起，也可选用扩展样板编码终端。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 340,
-        "id:8": "appliedenergistics2:part"
+        "id:8": "ae2:pattern_encoding_terminal"
       },
       "name:8": "§a样板与接口管理"
     }
@@ -26,8 +25,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 52,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:blank_pattern"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -38,18 +36,28 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 480,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:pattern_access_terminal"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:pattern_encoding_terminal"
         },
         "1:10": {
           "Count:3": 1,
-          "Damage:2": 521,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:pattern_encoding_access_terminal"
         },
         "2:10": {
           "Count:3": 1,
-          "Damage:2": 522,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2gtaddon:extended_encoding_terminal"
         }
       },
       "taskID:8": "bq_standard:retrieval"

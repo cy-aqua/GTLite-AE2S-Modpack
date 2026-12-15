@@ -4,11 +4,10 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "物品和流体分别使用对应的外壳和存储元件。可用元件工作台预先分区，再用均分卡为各类资源分配空间。§c溢出销毁卡会销毁溢出的资源§r，请先确认过滤设置。",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 39,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:item_cell_housing"
       },
       "name:8": "§a§l存储元件"
     }
@@ -25,8 +24,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 39,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:item_cell_housing"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -38,13 +36,34 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:storage_cell_64k",
+          "id:8": "ae2:item_storage_cell_64k",
           "tag:10": {}
         },
         "1:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:fluid_storage_cell_64k",
+          "id:8": "ae2:fluid_storage_cell_64k",
           "tag:10": {}
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:fluid_cell_housing"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:equal_distribution_card"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:void_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

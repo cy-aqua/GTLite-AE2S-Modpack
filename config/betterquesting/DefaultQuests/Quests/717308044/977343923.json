@@ -4,17 +4,13 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "§e无线连接器升级§r可以对已放置的§bME无线连接器§r使用，将其就地升级为§aME无线集线器§r，并保留原有的绑定与频道设置，让你能够更灵活地扩展无线网络。",
       "frame:8": "GEAR",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "ae2stuff:adv_wireless_kit",
-        "tag:10": {
-          "loc:10": {},
-          "mode:3": 0
-        }
+        "id:8": "ae2additions:wireless_connector_upgrade"
       },
-      "name:8": "§e队列无线设置"
+      "name:8": "§e无线连接器升级"
     }
   },
   "questID:3": 977343923,
@@ -24,11 +20,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "ae2stuff:adv_wireless_kit",
-          "tag:10": {
-            "loc:10": {},
-            "mode:3": 0
-          }
+          "id:8": "ae2additions:wireless_connector_upgrade"
         }
       },
       "taskID:8": "bq_standard:retrieval"

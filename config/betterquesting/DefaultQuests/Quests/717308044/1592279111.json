@@ -7,12 +7,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "想用一条规则匹配不同耐久度的工具时，装上模糊卡，再选择合适的匹配范围。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 29,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:fuzzy_card"
       },
       "name:8": "§2模糊卡"
     }
@@ -24,8 +23,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 29,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:fuzzy_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

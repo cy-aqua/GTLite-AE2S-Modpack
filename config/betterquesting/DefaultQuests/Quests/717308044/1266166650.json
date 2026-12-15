@@ -8,7 +8,7 @@
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:condenser"
+        "id:8": "ae2:condenser"
       },
       "name:8": "§c物质聚合器"
     }
@@ -20,7 +20,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:condenser"
+          "id:8": "ae2:condenser"
         }
       },
       "taskID:8": "bq_standard:retrieval"

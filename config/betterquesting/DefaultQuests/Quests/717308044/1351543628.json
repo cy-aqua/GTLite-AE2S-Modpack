@@ -8,7 +8,7 @@
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:quantum_ring"
+        "id:8": "ae2:quantum_ring"
       },
       "name:8": "§b量子环"
     }
@@ -21,11 +21,11 @@
       "rewards:9": {
         "0:10": {
           "Count:3": 8,
-          "id:8": "appliedenergistics2:quantum_ring"
+          "id:8": "ae2:quantum_ring"
         },
         "1:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:quantum_link"
+          "id:8": "ae2:quantum_link"
         }
       }
     }
@@ -36,11 +36,11 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 8,
-          "id:8": "appliedenergistics2:quantum_ring"
+          "id:8": "ae2:quantum_ring"
         },
         "1:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:quantum_link"
+          "id:8": "ae2:quantum_link"
         }
       },
       "taskID:8": "bq_standard:retrieval"

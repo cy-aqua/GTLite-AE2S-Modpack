@@ -8,7 +8,7 @@
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:io_port"
+        "id:8": "ae2:io_port"
       },
       "name:8": "§eME-IO端口"
     }
@@ -20,7 +20,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:io_port"
+          "id:8": "ae2:io_port"
         }
       },
       "taskID:8": "bq_standard:retrieval"

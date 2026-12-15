@@ -4,12 +4,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "在样板编码终端中放入空白样板，选好配方后编码。合成样板可交给分子装配室执行，加工样板则要按外部机器的实际配方填写输入和输出。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 52,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:blank_pattern"
       },
       "name:8": "§9编写样板"
     }
@@ -21,8 +20,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 16,
-          "Damage:2": 52,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:blank_pattern"
         }
       },
       "taskID:8": "bq_standard:retrieval"

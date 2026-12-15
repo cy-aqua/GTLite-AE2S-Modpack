@@ -10,3 +10,7 @@ libraries/
 *.lock
 .DS_Store
 Thumbs.db
+# Runtime-generated config state (never track in git; keep local copies for runtime)
+/config/splash.properties
+/config/customloadingscreen_timings.nbt
+/config/gregtech/persistent_data.dat

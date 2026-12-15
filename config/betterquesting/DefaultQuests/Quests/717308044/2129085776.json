@@ -4,11 +4,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "§bME无线连接器｜点对点传输§r：用ME无线配置工具依次选中同一维度内的两个端点，就能在有效距离内建立无线链路。要连接多个端点，可使用ME无线集线器。\n\n§bME无线收发器｜世界范围的频道传输§r：在一端创建无线网络，另一端选择并加入同一网络，即可在世界范围内传输ME频道。连接前请确认你有权加入该网络。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "ae2stuff:wireless"
+        "id:8": "ae2additions:wireless_connect"
       },
       "name:8": "§d§l超距离传输"
     }
@@ -20,7 +20,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 2,
-          "id:8": "ae2stuff:wireless"
+          "id:8": "ae2additions:wireless_connect"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -31,7 +31,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "ae2stuff:wireless_kit"
+          "id:8": "ae2additions:wireless_tool"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -42,7 +42,20 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "ae2stuff:wireless_hub"
+          "id:8": "ae2additions:wireless_hub"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ymadditions:network_hub"
         }
       },
       "taskID:8": "bq_standard:retrieval"

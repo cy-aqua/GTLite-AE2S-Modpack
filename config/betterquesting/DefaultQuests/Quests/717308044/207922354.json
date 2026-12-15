@@ -4,16 +4,62 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "把§bME存储总线§r贴在箱子或储罐上，再用线缆接入网络。打开终端，就能直接存取容器里的物资，无需先搬进存储元件。\n\n§b矿词存储总线§r按矿物词典筛选，适合把不同模组的同类材料放在一起。\n\n§b模组存储总线§r按来源模组筛选，方便为某个模组的物品分配专用仓库。\n\n§b精确存储总线§r按指定条目精确匹配，适合单独存放特定物资。\n\n装上§e粘滞卡§r后，网络会优先把同类物资送到已有这种物资的存储中。装上§e反相卡§r后，过滤列表改为排除列表，列出的物资会被挡在外面。",
       "frame:8": "JAGGED",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 469,
-        "id:8": "appliedenergistics2:part"
+        "id:8": "ae2:storage_bus"
       },
-      "name:8": "§a§l点对点传输"
+      "name:8": "存储网络的构建"
     }
   },
   "questID:3": 207922354,
-  "tasks:9": {}
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:storage_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:od_storage_bus"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:mod_storage_bus"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "id:8": "ae2:precise_storage_bus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:sticky_card"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:inverter_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
 }

@@ -7,37 +7,42 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "准备8张基础卡或8张高级卡，即可开始制作升级卡。不同机器能安装的卡不同。\n\n§b传输与筛选§r：加速卡提高速度，容量卡扩展过滤栏，模糊卡放宽匹配，反相卡排除选中项，红石卡控制工作时机。\n\n§b存储与合成§r：粘滞卡让已有资源优先归入同一存储，合成卡在缺货时请求合成，样板扩展卡增加样板位。格雷配方需要指定电路编号时，可使用电路卡。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 28,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:advanced_card"
       },
       "name:8": "§9为你的机器添加更多功能",
-      "tasklogic:8": "OR"
+      "tasklogic:8": "AND"
     }
   },
   "questID:3": 169088241,
   "tasks:9": {
     "0:10": {
+      "entryLogic:8": "OR",
       "index:3": 0,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 8,
-          "Damage:2": 25,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:basic_card"
+        },
+        "1:10": {
+          "Count:3": 8,
+          "id:8": "ae2:advanced_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"
     },
     "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
       "index:3": 1,
+      "optional:1": 1,
       "requiredItems:9": {
         "0:10": {
-          "Count:3": 8,
-          "Damage:2": 28,
-          "id:8": "appliedenergistics2:material"
+          "Count:3": 1,
+          "id:8": "ae2gtaddon:circuit_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

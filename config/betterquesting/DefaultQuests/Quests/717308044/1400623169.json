@@ -9,12 +9,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "样板扩展卡增加可放置的样板数量。并行卡让支持的机器并行处理配方。格雷机器有多种配方共用原料时，用电路卡指定所需的电路编号。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 58,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:pattern_expansion_card"
       },
       "name:8": "§b样板扩展卡"
     }
@@ -26,8 +25,24 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 58,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:pattern_expansion_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:parallel_card"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2gtaddon:circuit_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

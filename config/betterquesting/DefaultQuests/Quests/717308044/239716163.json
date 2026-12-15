@@ -9,12 +9,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "成型面板把网络中的资源放到面板前方，破坏面板把前方的资源收回网络。两种面板都能处理物品和流体。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 300,
-        "id:8": "appliedenergistics2:part"
+        "id:8": "ae2:annihilation_plane"
       },
       "name:8": "§e成型/破坏面板",
       "tasklogic:8": "OR"
@@ -27,8 +26,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 320,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:formation_plane"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -38,8 +36,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 300,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:annihilation_plane"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -50,13 +47,11 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 321,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:formation_plane"
         },
         "1:10": {
           "Count:3": 1,
-          "Damage:2": 302,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:annihilation_plane"
         }
       },
       "taskID:8": "bq_standard:retrieval"

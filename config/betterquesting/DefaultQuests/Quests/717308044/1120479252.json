@@ -6,12 +6,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "为了更好的传输与计算效率，AE2的机器需要§2更精细化的处理器§r作为核心。在你获得§6电路组装机§r与§6精密激光蚀刻机§r后，你可以将§a刻蚀好的宝石晶片§r勾勒出电路回路，然后制作成专用于AE2机器的处理器。默认使用§7基础电路板§r，使用更高级的§b优质电路板§r可以§e翻倍产出§r，同时需要将金螺栓替换为琥珀金螺栓。\n\n§3在原本的AE2中，你需要使用金，钻石与赛特斯石英制作晶片，然后与硅板和红石在压印机内制作它们，但我们希望有更高效的配方存在。",
+      "desc:8": "为了更好的传输与计算效率，AE2的机器需要§2更精细化的处理器§r作为核心。在你获得§6电路组装机§r与§6精密激光蚀刻机§r后，你可以将§a刻蚀好的宝石晶片§r勾勒出电路回路，然后制作成专用于AE2机器的处理器。默认使用§7基础电路板§r与金螺栓，使用更高级的§b优质电路板§r、§d塑料电路板§r或§5进阶电路板§r可以进一步提高产出，同时分别需要将金螺栓替换为琥珀金螺栓、铝螺栓或银螺栓。\n\n§3在原本的AE2中，你需要使用金，钻石与赛特斯石英制作晶片，然后与硅板和红石在压印机内制作它们，但我们希望有更高效的配方存在。",
       "frame:8": "CIRCLE",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 24,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:engineering_processor"
       },
       "name:8": "§b从晶片到处理器"
     }
@@ -22,18 +21,15 @@
       "choices:9": {
         "0:10": {
           "Count:3": 16,
-          "Damage:2": 24,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:engineering_processor"
         },
         "1:10": {
           "Count:3": 16,
-          "Damage:2": 22,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:logic_processor"
         },
         "2:10": {
           "Count:3": 16,
-          "Damage:2": 23,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:calculation_processor"
         }
       },
       "index:3": 0,
@@ -68,18 +64,15 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 8,
-          "Damage:2": 24,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:engineering_processor"
         },
         "1:10": {
           "Count:3": 8,
-          "Damage:2": 22,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:logic_processor"
         },
         "2:10": {
           "Count:3": 8,
-          "Damage:2": 23,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:calculation_processor"
         }
       },
       "taskID:8": "bq_standard:retrieval"

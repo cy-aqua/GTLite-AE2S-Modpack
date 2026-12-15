@@ -9,10 +9,10 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "把空间存储元件放入空间IO端口，再用红石信号触发转移。根据空间塔围出的区域选择合适尺寸的元件。",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:spatial_io_port"
+        "id:8": "ae2:spatial_io_port"
       },
       "name:8": "§3闪转腾挪"
     }
@@ -24,7 +24,28 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:spatial_io_port"
+          "id:8": "ae2:spatial_io_port"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:spatial_storage_cell_2"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:spatial_storage_cell_16"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:spatial_storage_cell_128"
         }
       },
       "taskID:8": "bq_standard:retrieval"

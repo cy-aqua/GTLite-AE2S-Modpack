@@ -1,26 +1,14 @@
 {
   "preRequisites:11": [
-    114232567,
-    626519854
+    114232567
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "无线存储管理终端用于管理存储，无线样板编码管理终端兼顾编写与管理样板，无线请求器终端用于管理自动请求。\n\n能源卡提高储能，磁铁卡吸取掉落物，量子桥卡用于远程连接。在支持的终端上，可用输入卡把背包物品送进网络，用输出卡从网络补货。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "ae2wut:wireless_universal_terminal",
-        "tag:10": {
-          "internalCurrentPower:6": 1600000.0,
-          "internalMaxPower:6": 1600000.0,
-          "modes:11": [
-            1,
-            2,
-            3,
-            10,
-            4
-          ]
-        }
+        "id:8": "ae2:wireless_universal_terminal"
       },
       "name:8": "§6§l无线终端",
       "questlogic:8": "OR"
@@ -35,48 +23,82 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:wireless_terminal",
-          "tag:10": {}
+          "id:8": "ae2:wireless_terminal"
         },
         "1:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:wireless_crafting_terminal",
-          "tag:10": {}
+          "id:8": "ae2:wireless_crafting_terminal"
         },
         "2:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:wireless_pattern_terminal",
-          "tag:10": {}
+          "id:8": "ae2:wireless_pattern_encoding_terminal"
         },
         "3:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:wireless_fluid_terminal",
-          "tag:10": {}
+          "id:8": "ae2:wireless_pattern_access_terminal"
         },
         "4:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:wireless_interface_terminal",
-          "tag:10": {}
+          "id:8": "ae2:wireless_cell_terminal"
         },
         "5:10": {
           "Count:3": 1,
-          "id:8": "ae2fc:wireless_fluid_pattern_terminal",
-          "tag:10": {}
-        },
-        "6:10": {
+          "id:8": "ae2:wireless_universal_terminal"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
           "Count:3": 1,
-          "id:8": "ae2wut:wireless_universal_terminal",
-          "tag:10": {
-            "internalCurrentPower:6": 0.0,
-            "internalMaxPower:6": 1600000.0,
-            "modes:11": [
-              1,
-              2,
-              3,
-              10,
-              4
-            ]
-          }
+          "id:8": "ae2:wireless_pattern_encoding_access_terminal"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:wireless_requester_terminal"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:energy_card"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:magnet_card"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:quantum_bridge_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:import_card"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:export_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

@@ -37,6 +37,7 @@
 - `overrides/`：面向发行直装包的默认干净覆盖配置（窗口缩放与 FancyMenu 布局）
 - `build-modpack-a.ps1`：双格式直装包（HMCL/PCL2 & Prism/MultiMC）自动化打包脚本
 - `MOD-INVENTORY-1.1.0.md`：Mod 清单、版本、许可证与 SHA256 校验记录
+- `SERVER-MOD-EXCLUSIONS.md`：专用服部署时需排除的仅客户端 Mod 清单，以及 stage3b 最小客户端调试子集说明
 
 > 本仓库仅对文本配置、Groovy 脚本、资源与打包脚本做版本控制；不包含任何 `.jar`、`.zip`、个人存档或运行日志。完整成品压缩包请在 [Releases](https://github.com/cy-aqua/GTLite-AE2S-Modpack/releases) 下载。
 

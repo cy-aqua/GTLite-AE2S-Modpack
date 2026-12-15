@@ -4,16 +4,130 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "§b以ME网络为参照§r，输入总线把物品或流体抽进网络，输出总线把它们送往机器。存储总线让网络直接读写外部库存。双向传输可选输入输出总线或高级IO总线。\n\n矿词、模组和精确型总线分别按矿物词典、所属模组和指定条目筛选。库存输出总线用于补货，阈值输出总线按设定的阈值控制输出。\n\n给存储元件装上均分卡，可以为不同类型的资源分配容量。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 240,
-        "id:8": "appliedenergistics2:part"
+        "id:8": "ae2:import_bus"
       },
       "name:8": "§2ME输入/输出总线"
     }
   },
   "questID:3": 2044505934,
-  "tasks:9": {}
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:import_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:export_bus"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:storage_bus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:import_export_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:advanced_io_bus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:od_export_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:mod_export_bus"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:precise_export_bus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "4:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 4,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:od_storage_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:mod_storage_bus"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2:precise_storage_bus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "5:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 5,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:stock_export_bus"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:threshold_export_bus"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "6:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 6,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:equal_distribution_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
 }

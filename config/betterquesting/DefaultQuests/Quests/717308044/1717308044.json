@@ -1,0 +1,63 @@
+{
+  "preRequisites:11": [],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "用§b装配矩阵框架§r搭出长方体的棱和角，各面用矩阵墙壁或玻璃封好。内部至少各放一个样板核心和合成核心。\n\n接入ME网络后，放入合成样板。每个样板核心提供36个槽位，合成核心提供并行，速度核心缩短合成时间。速度核心最多五个生效，多装仍会耗电。",
+      "frame:8": "SQUARE",
+      "icon:10": {
+        "Count:3": 1,
+        "id:8": "ae2additions:assembler_matrix_crafter"
+      },
+      "name:8": "一个超大的分子装配室？！"
+    }
+  },
+  "questID:3": 1717308044,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:assembler_matrix_frame"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:assembler_matrix_wall"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:assembler_matrix_glass"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:assembler_matrix_pattern"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:assembler_matrix_crafter"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:assembler_matrix_speed"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

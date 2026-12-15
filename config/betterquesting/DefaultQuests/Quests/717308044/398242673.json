@@ -7,12 +7,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "合成卡可以在库存不足时向网络请求合成，需要网络中已有对应样板和可用的合成CPU。\n\n§e伪合成卡§r让样板供应器发出样板后直接记为完成，不等待实际产物返回。只在确认后续步骤无需等待实物时使用。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 53,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:crafting_card"
       },
       "name:8": "§e合成卡"
     }
@@ -24,8 +23,20 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 53,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:crafting_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:pseudo_crafting_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

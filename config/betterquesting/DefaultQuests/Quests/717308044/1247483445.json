@@ -4,12 +4,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "各种终端用于§a可视化操作你的AE系统§r。",
+      "desc:8": "各种终端用于§a可视化操作你的AE系统§r。\n\n合成终端可以直接使用网络库存合成物品。存储管理终端用于管理存储元件，请求终端可以配置自动请求。",
       "frame:8": "SQUARE",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 380,
-        "id:8": "appliedenergistics2:part"
+        "id:8": "ae2:terminal"
       },
       "name:8": "§b终端"
     }
@@ -22,13 +21,11 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 160,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:monitor"
         },
         "1:10": {
           "Count:3": 1,
-          "Damage:2": 200,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:dark_monitor"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -38,8 +35,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 360,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:crafting_terminal"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -50,8 +46,24 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 520,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:terminal"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:cell_terminal"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:requester_terminal"
         }
       },
       "taskID:8": "bq_standard:retrieval"

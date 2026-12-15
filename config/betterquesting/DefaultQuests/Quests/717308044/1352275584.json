@@ -4,12 +4,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "玻璃线缆和包层线缆适合连接设备，主干可用致密线缆。本包启用了无限频道，选择线缆时无需考虑频道上限。石英纤维只传能量，可用来隔开两个网络。",
       "frame:8": "DIAMOND_ON_CIRCLE",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 22,
-        "id:8": "appliedenergistics2:part"
+        "id:8": "ae2:fluix_covered_cable"
       },
       "name:8": "§3AE2中的各种线缆"
     }
@@ -21,8 +20,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 16,
-          "Damage:2": 16,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:fluix_glass_cable"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -33,28 +31,23 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 140,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:quartz_fiber"
         },
         "1:10": {
           "Count:3": 1,
-          "Damage:2": 36,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:fluix_covered_cable"
         },
         "2:10": {
           "Count:3": 1,
-          "Damage:2": 56,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:fluix_smart_cable"
         },
         "3:10": {
           "Count:3": 1,
-          "Damage:2": 516,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:fluix_covered_dense_cable"
         },
         "4:10": {
           "Count:3": 1,
-          "Damage:2": 76,
-          "id:8": "appliedenergistics2:part"
+          "id:8": "ae2:fluix_smart_dense_cable"
         }
       },
       "taskID:8": "bq_standard:retrieval"

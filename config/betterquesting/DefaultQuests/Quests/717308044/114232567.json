@@ -4,16 +4,37 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "用物质聚合器将多余的物资压缩成§b奇点§r。搭建量子网络桥时，还需要把奇点制成一对量子缠绕态奇点，分别放在桥的两端。",
       "frame:8": "CIRCLE",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 47,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:singularity"
       },
       "name:8": "§9奇点"
     }
   },
   "questID:3": 114232567,
-  "tasks:9": {}
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:singularity"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:quantum_entangled_singularity"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
 }

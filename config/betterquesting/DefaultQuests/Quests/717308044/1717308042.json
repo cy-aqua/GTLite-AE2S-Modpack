@@ -1,0 +1,141 @@
+{
+  "preRequisites:11": [],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "§b大型量子物品存储阵列§r和§b大型量子流体存储阵列§r分别存放物品和流体。先按JEI结构图选择控制器，用计算机外壳、计算机散热口和聚变玻璃搭起外壳。\n\n内部可混用T1至T9量子存储单元，容量和种类数会累加。安装量子存储访问仓并接上ME线缆，即可从网络存取资源，还能在仓内设置优先级。",
+      "frame:8": "SQUARE",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 10143,
+        "id:8": "gtlitecore:mte"
+      },
+      "name:8": "一块超大的硬盘？！"
+    }
+  },
+  "questID:3": 1717308042,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 10143,
+          "id:8": "gtlitecore:mte"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 10144,
+          "id:8": "gtlitecore:mte"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 5069,
+          "id:8": "gtlitecore:mte"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "gregtech:computer_casing"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 1,
+          "id:8": "gregtech:computer_casing"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 1,
+          "id:8": "gregtech:transparent_casing"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 1,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 2,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "4:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 4,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 4,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 5,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "5:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 5,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 6,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 7,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 8,
+          "id:8": "gtlitecore:quantum_storage_unit"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

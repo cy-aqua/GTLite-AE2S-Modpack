@@ -7,14 +7,13 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "装上反相卡后，过滤列表中的条目会被排除。比如只想把圆石留在箱中，就把圆石列入输入总线的过滤栏。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 31,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:inverter_card"
       },
-      "name:8": "§9反相卡§9"
+      "name:8": "§9反相卡"
     }
   },
   "questID:3": 1353176853,
@@ -24,8 +23,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 31,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:inverter_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

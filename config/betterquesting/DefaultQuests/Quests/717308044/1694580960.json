@@ -7,12 +7,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "过滤栏不够时，安装容量卡就能配置更多条目。存储元件能装多少资源则取决于元件本身。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 27,
-        "id:8": "appliedenergistics2:material"
+        "id:8": "ae2:capacity_card"
       },
       "name:8": "§6容量卡"
     }
@@ -24,8 +23,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 27,
-          "id:8": "appliedenergistics2:material"
+          "id:8": "ae2:capacity_card"
         }
       },
       "taskID:8": "bq_standard:retrieval"

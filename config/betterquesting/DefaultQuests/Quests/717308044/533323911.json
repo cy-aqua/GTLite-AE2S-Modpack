@@ -5,7 +5,7 @@
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:spatial_pylon"
+        "id:8": "ae2:spatial_pylon"
       },
       "name:8": "§d空间魔术"
     }
@@ -17,7 +17,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:spatial_pylon"
+          "id:8": "ae2:spatial_pylon"
         }
       },
       "taskID:8": "bq_standard:retrieval"

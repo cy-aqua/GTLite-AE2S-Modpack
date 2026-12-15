@@ -11,7 +11,7 @@
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:energy_acceptor"
+        "id:8": "ae2:energy_acceptor"
       },
       "name:8": "§b能源接收器"
     }
@@ -23,7 +23,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:energy_acceptor"
+          "id:8": "ae2:energy_acceptor"
         }
       },
       "taskID:8": "bq_standard:retrieval"

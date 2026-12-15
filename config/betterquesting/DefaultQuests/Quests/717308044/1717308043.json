@@ -1,0 +1,76 @@
+{
+  "preRequisites:11": [],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "用§b量子计算机结构玻璃§r搭建一格厚的长方体外壳，内部放入且只放入一个量子计算机核心。\n\n用128M或256M合成存储器扩大任务容量，用加速器增加并行，再用多线程处理器提高总并行。剩余空间用量子合成单元填满，内部不要留空气。成型后接入ME网络即可承担合成任务。",
+      "frame:8": "SQUARE",
+      "icon:10": {
+        "Count:3": 1,
+        "id:8": "ae2additions:quantum_core"
+      },
+      "name:8": "一个超大的合成CPU？！"
+    }
+  },
+  "questID:3": 1717308043,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_core"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_structure"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_unit"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 2,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_storage_128"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_storage_256"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "3:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 3,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_accelerator"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2additions:quantum_multi_threader"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

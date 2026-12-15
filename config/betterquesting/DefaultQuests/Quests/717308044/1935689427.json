@@ -4,7 +4,7 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "ME库存输入总线和库存输入仓可直接使用网络库存。需要按样板投料时，可选样板输入总线或样板输入总成，用样板输入镜像复用配置。",
       "frame:8": "DIAGONAL_STAR4_ON_HEXAGON90",
       "icon:10": {
         "Count:3": 1,
@@ -12,7 +12,7 @@
         "id:8": "gregtech:mte"
       },
       "name:8": "§a§l高阶应用格雷",
-      "tasklogic:8": "OR"
+      "tasklogic:8": "AND"
     }
   },
   "questID:3": 1935689427,
@@ -30,25 +30,18 @@
           "Count:3": 1,
           "Damage:2": 11528,
           "id:8": "gregtech:mte"
-        }
-      },
-      "taskID:8": "bq_standard:retrieval"
-    },
-    "1:10": {
-      "entryLogic:8": "OR",
-      "index:3": 2,
-      "requiredItems:9": {
-        "0:10": {
+        },
+        "2:10": {
           "Count:3": 1,
           "Damage:2": 5070,
           "id:8": "gtlitecore:mte"
         },
-        "1:10": {
+        "3:10": {
           "Count:3": 1,
           "Damage:2": 5071,
           "id:8": "gtlitecore:mte"
         },
-        "2:10": {
+        "4:10": {
           "Count:3": 1,
           "Damage:2": 5072,
           "id:8": "gtlitecore:mte"

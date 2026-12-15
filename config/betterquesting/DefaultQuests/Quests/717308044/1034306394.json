@@ -9,7 +9,7 @@
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:drive"
+        "id:8": "ae2:drive"
       },
       "name:8": "§e驱动器"
     }
@@ -22,7 +22,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:chest"
+          "id:8": "ae2:chest"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -32,7 +32,7 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:drive"
+          "id:8": "ae2:drive"
         }
       },
       "taskID:8": "bq_standard:retrieval"

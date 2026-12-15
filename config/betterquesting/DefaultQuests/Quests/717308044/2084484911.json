@@ -4,21 +4,21 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "在§bHV组装机§r中制作任意一种元件即可。两种配方都需要1个64k存储组件、2个HV电路和288mB焊锡合金，耗时20秒。\n\n§6无限圆石元件§r（编程电路30）还需要物品存储元件外壳和HV碎岩机各1个。\n\n§b无限水元件§r（编程电路31）还需要流体存储元件外壳和无限水覆盖板各1个。",
       "frame:8": "EMPTY",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "extendedae:infinity_cell",
+        "id:8": "ae2additions:infinity_cell",
         "tag:10": {
-          "r:10": {
-            "Cnt:4": 1,
-            "Count:3": 1,
-            "Craft:1": 0,
-            "Damage:2": 0,
-            "Req:4": 0,
-            "id:8": "minecraft:cobblestone"
+          "InfinityKeys:9": {
+            "0:10": {
+              "#t:8": "ae2:i",
+              "Count:1": 1,
+              "Damage:2": 0,
+              "id:8": "minecraft:cobblestone"
+            }
           },
-          "t:8": "i"
+          "InfinityVariant:8": "infinity_cobblestone"
         }
       },
       "name:8": "§6无限存储元件",
@@ -32,17 +32,17 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "extendedae:infinity_cell",
+          "id:8": "ae2additions:infinity_cell",
           "tag:10": {
-            "r:10": {
-              "Cnt:4": 1,
-              "Count:3": 1,
-              "Craft:1": 0,
-              "Damage:2": 0,
-              "Req:4": 0,
-              "id:8": "minecraft:cobblestone"
+            "InfinityKeys:9": {
+              "0:10": {
+                "#t:8": "ae2:i",
+                "Count:1": 1,
+                "Damage:2": 0,
+                "id:8": "minecraft:cobblestone"
+              }
             },
-            "t:8": "i"
+            "InfinityVariant:8": "infinity_cobblestone"
           }
         }
       },
@@ -53,16 +53,16 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "extendedae:infinity_cell",
+          "id:8": "ae2additions:infinity_cell",
           "tag:10": {
-            "r:10": {
-              "Cnt:4": 1,
-              "Count:1": 0,
-              "Craft:1": 0,
-              "FluidName:8": "water",
-              "Req:4": 0
+            "InfinityKeys:9": {
+              "0:10": {
+                "#t:8": "ae2:f",
+                "Amount:3": 1,
+                "FluidName:8": "water"
+              }
             },
-            "t:8": "f"
+            "InfinityVariant:8": "infinity_water"
           }
         }
       },

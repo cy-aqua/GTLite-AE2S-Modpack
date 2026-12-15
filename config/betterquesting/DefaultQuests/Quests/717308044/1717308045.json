@@ -1,0 +1,36 @@
+{
+  "preRequisites:11": [
+    169088241
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "§b电路卡§r用来为格雷加工机器指定编程电路配置。遇到原料相同、产物不同的配方时，先在JEI中查看目标配方的电路编号，再按该编号设置加工样板。",
+      "frame:8": "EMPTY",
+      "icon:10": {
+        "Count:3": 1,
+        "id:8": "ae2gtaddon:circuit_card"
+      },
+      "name:8": "电路卡"
+    }
+  },
+  "questID:3": 1717308045,
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2gtaddon:circuit_card"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

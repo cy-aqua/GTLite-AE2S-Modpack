@@ -4,11 +4,11 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "将合成样板放入样板供应器，把分子装配室放在供应器旁。网络发出合成请求后，供应器分发原料，装配室执行合成。供应器有方块版和线缆版。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
-        "id:8": "appliedenergistics2:molecular_assembler"
+        "id:8": "ae2:molecular_assembler"
       },
       "name:8": "§d分子装配室"
     }
@@ -20,7 +20,24 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "id:8": "appliedenergistics2:molecular_assembler"
+          "id:8": "ae2:molecular_assembler"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "consume:1": 0,
+      "entryLogic:8": "OR",
+      "index:3": 1,
+      "optional:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "ae2:pattern_provider"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "ae2:cable_pattern_provider"
         }
       },
       "taskID:8": "bq_standard:retrieval"

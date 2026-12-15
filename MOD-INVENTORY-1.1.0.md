@@ -4,25 +4,26 @@
 
 ## 总体统计
 
-- **数据来源**：只读扫描 `stage5\full\mods\*.jar`（外加 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`）
+- **数据来源**：只读扫描 `stage5\full\mods\*.jar`（外加 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`；按打包规范排除 `mods\memory_repo\` 内部缓存目录）
 - **运行环境**：Minecraft `1.12.2` + Forge `14.23.5.2860` + Java `21`（RFB / GameFixerUpper）
-- **顶层 `mods/*.jar` 总数**：**91** 个（含 `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+02979b24b-all.jar`、`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`、`gtlitecore-1.0.0.jar` Nightly `086be96`）
-- **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **92** 个 jar）
-- **分类汇总**：A 类 **3** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 = **91** 个（与 `stage5\full\mods\*.jar` 严格一致，零遗漏）
+- **顶层 `mods/*.jar` 总数**：**96** 个（含 `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar`、`AppliedCompatibility.jar`（`1.0.0+3660610`）、`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`、`gtlitecore-1.0.0.jar` Nightly `086be96`，以及新增的 Red Core / Alfheim / Nothirium / RenderLib / OreExcavation 5 个优化/连锁 Mod）
+- **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **97** 个 jar）
+- **分类汇总**：A 类 **3** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 + E 类 **5** 个 = **96** 个顶层 Jar（另加子目录 1 个，共 **97** 个；与 `stage5\full\mods` 严格一致，零遗漏）
+- **相对上一版清单**：90 个 Jar（含子目录 `ChickenASM`）SHA256 完全一致；2 个替换更新（AE2S、AppliedCompatibility）；新增 5 个（Red Core、Alfheim、Nothirium、RenderLib、OreExcavation）
 - **许可证说明**：优先读取 `mcmod.info` 中的 `license` 字段；若 `mcmod.info` 未填写且 jar 根目录/`META-INF` 含标准许可证文件则附注 `(from LICENSE)`，均未提供则如实标为 `未标注`。
 
 ## A. 我方维护 / Fork 修改的 Mod（3 个）
 
 | 文件名 | 大小 | SHA256 | modid | 名称 | 版本 | 作者 | 许可证 |
 |---|---:|---|---|---|---|---|---|
-| `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+02979b24b-all.jar` | 30.68 MB (32,166,279 B) | `5CEDF934860DB1D207F1AD17EE92F089F42974DC10FDF61B9921C278599F0448` | `ae2` | Applied Energistics 2 Supergiant (Forge Edition) | 1.1.7-forge.1.0.0+02979b24b | AlgorithmX2, FormlessDragon, cy-aqua | LGPL-3.0 |
-| `AppliedCompatibility.jar` | 616.3 KB (631,055 B) | `9E0490A60D0C15EEC29CE571A161358D0D54ED2596C689886D957A2CC3E70531` | `appliedenergistics2` | AppliedCompatibility (Forge Edition) | 1.0.0+1f5d089 | FormlessDragon, cy-aqua | LGPL-3.0 |
+| `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar` | 30.68 MB (32,170,137 B) | `2EFA6BCCB91E9FE2DEC16192DA23FA390A48BBF111B28976D17ACE2E3EA0BCA6` | `ae2` | Applied Energistics 2 Supergiant (Forge Edition) | 1.1.7-forge.1.0.0+2ba264551 | AlgorithmX2, TeamAppliedEnergistics, FormlessDragon, Circulate233, cy-aqua | LGPL-3.0 |
+| `AppliedCompatibility.jar` | 747.1 KB (765,001 B) | `30901AAADF8FB901043D22836A1F3DAC5C3D8258D45EFE752E142599B0BF93D4` | `appcompat` | AppliedCompatibility (Forge Edition) | 1.0.0+3660610 | FormlessDragon, cy-aqua | LGPL-3.0 |
 | `ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar` | 528.8 KB (541,445 B) | `7500B935EAF24E88BD8AD8AD2498E4D6B1EF27DCDA0ED4709E29B3E85DCC7A9D` | `ae2additions` | Applied Additions (Forge Edition) | 1.0.2-forge.1.0.1+9f8dfcb | FormlessDragon, cy-aqua | LGPL-3.0 |
 
 ### A 类维护与改动要点
 
-- **`AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+02979b24b-all.jar`**：独立 Fork 仓库 `https://github.com/cy-aqua/Applied-Energistics-2-Supergiant-Forge`（commit `02979b24b`，tag `v1.1.7-forge.1.0.0`，**LGPL-3.0**）。核心改动：1) 合入上游 `FormlessDragon/Applied-Energistics-2-Supergiant` v1.1.4..v1.1.7（`da78ceb8b`），涵盖共享合成输入修复与不可用配方路径恢复、运行时热路径优化与扩展世界高度支持、AE 界面 HEI 功能修复（`#142`）、返回上一级 UI 修复（`#141`）及 WUT 界面修复，并保留 Forge 版 `Blitter.beginBatch()` GL 状态恢复与 Java 21 兼容；2) GTCEu EU P2P 隧道重做（保留 5% 固定整体损耗、按隧道去重防重入、动态电压/安培与双向能量网兼容）；3) 供应器选择弹窗 Z-level 渲染穿模修复、GT/样板仓名称与图标解析、石英切割刀改名与全终端中文 UTF-8 显示；4) 新增 `AEConfig.GENERAL.enableVanillaAeRecipes` 原版 AE 配方 A/B 隔离开关（默认 `true`，整合包 `config/ae2.cfg` 设为 `false` 走 GT 科技树，不取消注册物品防坏档）。
-- **`AppliedCompatibility.jar`**：我方自研桥接与无侵入增强模组（独立 Fork 仓库 `https://github.com/cy-aqua/AppliedCompatibility-Forge`，版本 `1.0.0+1f5d089` / `4a38c57`，**LGPL-3.0**）。核心功能：1) 旧版 AE2 API (`appeng.api.*`) 到 Supergiant (`ae2.*`) 兼容层与 GTCEu/GTLiteCore 样板输入仓/镜像仓桥接（含多机共用保护、MUI2 退回按钮 + 双 5×4 滞留材料浮窗、镜像只读遮罩与 9 秒穿透红框定位）；2) GTLiteCore 大型量子存储阵列 Phase 1–3 接入（4 态读写权限、粘性模式、Priority Tuner、10,000+ 品种 O(1) 增量同步与超 `Long.MAX_VALUE` 支持）；3) 可选 Mixin 模块 `appcompat.ymadditions.mixin.json`（YMA 跨维防崩守卫与 FML/JDK21 类加载桥接）；4) 可选 Mixin 模块 `appcompat.circuit-card.mixin.json`（`ae2gtaddon` Supergiant ABI/fastutil 适配、编码页红绿编程电路开关持久化、探测零副作用/投料失败回滚/无电路重置为 `NO_CONFIG(-1)`、3→2 越界修复，以及 `PendingSend / sendStacksOut` 补推严格先设电路再进料守卫）。
+- **`AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar`**：独立 Fork 仓库 `https://github.com/cy-aqua/Applied-Energistics-2-Supergiant-Forge`（commit `2ba264551`，**LGPL-3.0**）。核心改动：1) 合入上游 `FormlessDragon/Applied-Energistics-2-Supergiant` v1.1.4..v1.1.7（`da78ceb8b`），涵盖共享合成输入修复与不可用配方路径恢复、运行时热路径优化与扩展世界高度支持、AE 界面 HEI 功能修复（`#142`）、返回上一级 UI 修复（`#141`）及 WUT 界面修复，并保留 Forge 版 `Blitter.beginBatch()` GL 状态恢复与 Java 21 兼容；2) GTCEu EU P2P 隧道重做（保留 5% 固定整体损耗、按隧道去重防重入、动态电压/安培与双向能量网兼容）；3) 供应器选择弹窗 Z-level 渲染穿模修复、GT/样板仓名称与图标解析、石英切割刀改名与全终端中文 UTF-8 显示；4) 新增 `AEConfig.GENERAL.enableVanillaAeRecipes` 原版 AE 配方 A/B 隔离开关（默认 `true`，整合包 `config/ae2.cfg` 设为 `false` 走 GT 科技树，不取消注册物品防坏档）；5) P1 修复（`2ba264551`）修复样板高亮、输出预算、NBT 查询隔离与 GT 机器图标，并包含 `897653558` JEC 调用/字符扫描缓存优化与 `5fa7225a7` 可选拼音匹配支持。
+- **`AppliedCompatibility.jar`**：我方自研桥接与无侵入增强模组（独立 Fork 仓库 `https://github.com/cy-aqua/AppliedCompatibility-Forge`，版本 `1.0.0+3660610`，**LGPL-3.0**）。核心功能：1) 旧版 AE2 API (`appeng.api.*`) 到 Supergiant (`ae2.*`) 兼容层与 GTCEu/GTLiteCore 样板输入仓/镜像仓桥接（含多机共用保护、MUI2 退回按钮 + 双 5×4 滞留材料浮窗、镜像只读遮罩与 9 秒穿透红框定位）；2) GTLiteCore 大型量子存储阵列 Phase 1–3 接入（4 态读写权限、粘性模式、Priority Tuner、10,000+ 品种 O(1) 增量同步与超 `Long.MAX_VALUE` 支持）；3) 可选 Mixin 模块 `appcompat.ymadditions.mixin.json`（YMA 跨维防崩守卫与 FML/JDK21 类加载桥接）；4) 可选 Mixin 模块 `appcompat.circuit-card.mixin.json`（`ae2gtaddon` Supergiant ABI/fastutil 适配、编码页红绿编程电路开关持久化、探测零副作用/投料失败回滚/无电路重置为 `NO_CONFIG(-1)`、3→2 越界修复，以及 `PendingSend / sendStacksOut` 补推严格先设电路再进料守卫）；5) P1 修复（`3660610`）保证 ME 装配标签服务端安全并隔离跨会话 IngameIME 回调，另含 `84cb342`/`8132e49`/`cee4254` 的 IngameIME SDL/Win32 桥接与 `19d3b76` 的 RenderLib 键盘钩子到 lwjgl3ify 适配。
 
 - **`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`**：独立 Fork 仓库 `https://github.com/cy-aqua/Applied-Additions-Forge`（commit `9f8dfcb`，tag `v1.0.2-forge.1.0.1`，**LGPL-3.0**）。核心改动：1) Java 21（major 65.0）重编与 `ModType: FML`；2) 全部 `it.unimi.dsi.fastutil.*` 字节码引用统一重定位到 `ae2.shadow.fastutil.*`（与 `Supergiant-Forge` 共享 8.5.18 ABI，彻底根治装配矩阵 `collectRemainders` / 量子计算机 `breakCluster` / 输出卡 `findFuzzy` 的 `ClassCastException`）；3) `WindowsShellNotifier` 反射化兼容 LWJGL3/SDL；4) 补全 `Supergiant-Forge` 无线通用终端及全部无线终端的输入/输出卡插槽与全页签工具栏支持；5) 配套 `groovy/loader/recipe/AppliedAdditions.groovy` 补全 GTCEu 电压阶梯配方（保留无线连接器/集线器与 `YM-Additions` 共存）。
 
@@ -144,6 +145,17 @@
 | 75 | `trashcans-1.0.18-forge-mc1.12.jar` | 147.9 KB (151,409 B) | `776671B7E75EBB7B88E8E6B0B1540918B2F8624A7D4A12F37A3ED1A3B4AC47D5` | `trashcans` | Trash Cans | 1.0.18 | SuperMartijn642 | 未标注 |
 | 76 | `UniversalTweaks-1.12.2-1.21.0.jar` | 1.93 MB (2,021,938 B) | `9386ED5A00CC8B86AE5369A8C0D71AE8FA12711AD419767C2A7DA1977C7F7870` | `universaltweaks` | Universal Tweaks | 1.21.0 | ACGaming | 未标注 |
 
+## E. 新增优化 / 连锁功能 Mod（5 个）
+
+| # | 文件名 | 大小 | SHA256 | modid | 名称 | 版本 | 作者 | 许可证 | 说明 |
+|---:|---|---:|---|---|---|---|---|---|---|
+| 1 | `!Red-Core-MC-1.8-1.12-0.6.jar` | 147.6 KB (151,154 B) | `698A0E74F50E6FA44A34026D95894C2B6608998521BBCEE2A83447C5D208FDE4` | `redcore` | Red Core | 0.6 | Red Studio (credits: Desoroxxx) | 未标注 | 性能优化基础框架（向量、日志与开发工具；Manifest `ModSide: BOTH`，服务端可保留） |
+| 2 | `Alfheim-1.6.jar` | 68.9 KB (70,512 B) | `730BB0425C97D394C86712E27F71C93069D5B95877BD54F70FC56235EEEF33EF` | `alfheim` | Alfheim | 1.6 | Red Studio (credits: Desoroxxx, kappa-maintainer, embeddedt, Angeline (@jellysquid)) | 未标注 | 光照引擎替换与性能优化（客户端渲染/光照侧，专用服按排除清单移除） |
+| 3 | `Nothirium-1.12.2-0.4.9-beta.jar` | 203.4 KB (208,286 B) | `A86E5AA4FD09B6FD782DA9D797CA9E4AB32DE4453CF762E1AA3212DFB9E27D12` | `nothirium` | Nothirium | 0.4.9-beta | Meldexun | 未标注 | 区块渲染性能优化（Manifest `ModSide: CLIENT`） |
+| 4 | `RenderLib-1.12.2-1.4.5.jar` | 283.5 KB (290,334 B) | `EECA6DC4EF5ACF3069E4B8747E4DBFA253323CC44CD90C8DDB6D70587FE0D35F` | `renderlib` | RenderLib | 1.4.5 | Meldexun | 未标注 | Nothirium 渲染库前置（Manifest `ModSide: CLIENT`） |
+| 5 | `OreExcavation-1.4.150.jar` | 180.4 KB (184,743 B) | `535C5A8E2D708FA810687698425F982F16C326C0CC91FA5EEC08194D65EF2C28` | `oreexcavation` | OreExcavation | 1.4.150 | Funwayguy, Darkosto | 未标注 | 连锁挖矿/砍树功能（配合 `config/oreexcavation.cfg` 与 `groovy/loader/GtOreExcavation.groovy`） |
+
 ---
 
-- 核对公式：`A(3) + B(4) + C(8) + D(76) = 91` 个顶层 `mods/*.jar`（另附 1 个 `mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，总计 92 个 Jar）。
+- 核对公式：`A(3) + B(4) + C(8) + D(76) + E(5) = 96` 个顶层 `mods/*.jar`（另附 1 个 `mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，总计 **97** 个 Jar）。
+- 校验说明：本清单所有文件名、字节数与 SHA256 均由 `stage5\full\mods` 实际扫描生成；`mods/memory_repo/` 为 EnderIO 内部 memory repo，不纳入 Mod 清单与打包校验。
