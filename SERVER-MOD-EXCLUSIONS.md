@@ -11,39 +11,49 @@
 |---:|---|---|---|
 | 1 | `Nothirium-1.12.2-0.4.9-beta.jar` | `nothirium` | 区块渲染器；Manifest `ModSide: CLIENT`，仅客户端 |
 | 2 | `RenderLib-1.12.2-1.4.5.jar` | `renderlib` | 渲染工具库；Manifest `ModSide: CLIENT`，Nothirium 依赖 |
-| 3 | `Alfheim-1.6.jar` | `alfheim` | 客户端光照/渲染引擎替换 |
-| 4 | `Blur-1.0.4-14.jar` | `blur` | 主菜单/界面背景模糊 |
-| 5 | `SmoothFont-mc1.12.2-2.1.4.jar` | `smoothfont` | 字体渲染优化 |
-| 6 | `fancymenu_forge_2.14.9_MC_1.12-1.12.2.jar` | `fancymenu` | 主菜单与界面定制（仅客户端） |
-| 7 | `konkrete_forge_1.6.1_MC_1.12-1.12.2.jar` | `konkrete` | FancyMenu 的客户端前置库 |
-| 8 | `CustomLoadingScreen-1.12.2-1.5.9.jar` | `customloadingscreen` | 自定义加载画面 |
-| 9 | `FpsReducer-mc1.12.2-1.20.jar` | `fpsreducer` | 客户端帧率限制/降低 |
-| 10 | `ingameime-1.0.2.jar` | `ingameime` | 游戏内输入法（IME）支持 |
-| 11 | `ItemBorders-1.12.2-forge-1.2.0.jar` | `itemborders` | 物品稀有度边框提示 |
-| 12 | `itemzoom_1.12.2-1.11.jar` | `itemzoom` | JEI/物品栏缩放预览 |
-| 13 | `obscure_tooltips-forge-1.12.2-3.10.2.jar` | `obscure_tooltips` | 提示框外观定制 |
-| 14 | `DuraDisplay-1.7.jar` | `duradisplay` | 耐久显示 |
-| 15 | `minieffects-2.3.2.jar` | `minieffects` | 客户端视觉效果 |
-| 16 | `morfonica-in-minecraft-1.12.2-1.0.1.jar` | `morfonica` | 客户端音乐/界面表现 |
-| 17 | `Controlling-3.0.12.4.jar` | `controlling` | 按键冲突搜索界面 |
-| 18 | `keywizard-1.12.2-1.7.3.jar` | `keywizard` | 按键绑定向导 |
-| 19 | `modnametooltip_1.12.2-1.10.1.jar` | `modnametooltip` | 物品 Mod 名称提示 |
-| 20 | `moreoverlays-1.15.1-mc1.12.2.jar` | `moreoverlays` | 区块/光照等客户端叠加显示 |
-| 21 | `mousetweaks-1.12.2-3.1.5.jar` | `mousetweaks` | 鼠标拖拽/批量移动增强 |
-| 22 | `PickUpNotifier-v1.1.5-1.12.2.jar` | `pickupnotifier` | 拾取物品提示 |
-| 23 | `scalingguis-1.12.2-1.0.3.1.jar` | `scalingguis` | 界面缩放（客户端 HUD/GUI） |
-| 24 | `hecharacters-1.12.2-1.4.1.jar` | `hecharacters` | Had Enough Characters：中日韩字符渲染/拼音搜索客户端侧 |
-| 25 | `jecharacters-1.12.0-3.7.4.jar` | `jecharacters` | Just Enough Characters：JEI/HEI 拼音搜索客户端侧 |
-| 26 | `fancyoutlines-1.12.2-1.0.3.jar` | `fancyoutlines` | 方块轮廓渲染 |
-| 27 | `betterchat-1.4.jar` | `betterchat` | 聊天界面增强 |
-| 28 | `chatcalculator-1.0.1.jar` | `chatcalculator` | 聊天框计算器 |
-| 29 | `catalogue-1.0.8-1.12.2.jar` | `catalogue` | Mod 列表界面（仅客户端） |
-| 30 | `journeymap-1.12.2-5.7.1p3.jar` | `journeymap` | JourneyMap 客户端包；专用服不需要客户端地图渲染。若需要服务端 WebMap/共享地图，请另行按 JourneyMap 官方服务端方式部署，不要直接把完整客户端包当作服务端必需 Mod |
+| 3 | `Blur-1.0.4-14.jar` | `blur` | 主菜单/界面背景模糊 |
+| 4 | `SmoothFont-mc1.12.2-2.1.4.jar` | `smoothfont` | 字体渲染优化 |
+| 5 | `fancymenu_forge_2.14.9_MC_1.12-1.12.2.jar` | `fancymenu` | 主菜单与界面定制（仅客户端） |
+| 6 | `konkrete_forge_1.6.1_MC_1.12-1.12.2.jar` | `konkrete` | FancyMenu 的客户端前置库 |
+| 7 | `CustomLoadingScreen-1.12.2-1.5.9.jar` | `customloadingscreen` | 自定义加载画面 |
+| 8 | `FpsReducer-mc1.12.2-1.20.jar` | `fpsreducer` | 客户端帧率限制/降低 |
+| 9 | `ingameime-1.0.2.jar` | `ingameime` | 游戏内输入法（IME）支持 |
+| 10 | `ItemBorders-1.12.2-forge-1.2.0.jar` | `itemborders` | 物品稀有度边框提示 |
+| 11 | `itemzoom_1.12.2-1.11.jar` | `itemzoom` | JEI/物品栏缩放预览 |
+| 12 | `obscure_tooltips-forge-1.12.2-3.10.2.jar` | `obscure_tooltips` | 提示框外观定制 |
+| 13 | `DuraDisplay-1.7.jar` | `duradisplay` | 耐久显示 |
+| 14 | `minieffects-2.3.2.jar` | `minieffects` | 客户端视觉效果 |
+| 15 | `morfonica-in-minecraft-1.12.2-1.0.1.jar` | `morfonica` | 客户端音乐/界面表现 |
+| 16 | `Controlling-3.0.12.4.jar` | `controlling` | 按键冲突搜索界面 |
+| 17 | `keywizard-1.12.2-1.7.3.jar` | `keywizard` | 按键绑定向导 |
+| 18 | `modnametooltip_1.12.2-1.10.1.jar` | `modnametooltip` | 物品 Mod 名称提示 |
+| 19 | `moreoverlays-1.15.1-mc1.12.2.jar` | `moreoverlays` | 区块/光照等客户端叠加显示 |
+| 20 | `mousetweaks-1.12.2-3.1.5.jar` | `mousetweaks` | 鼠标拖拽/批量移动增强 |
+| 21 | `PickUpNotifier-v1.1.5-1.12.2.jar` | `pickupnotifier` | 拾取物品提示 |
+| 22 | `scalingguis-1.12.2-1.0.3.1.jar` | `scalingguis` | 界面缩放（客户端 HUD/GUI） |
+| 23 | `hecharacters-1.12.2-1.4.1.jar` | `hecharacters` | Had Enough Characters：中日韩字符渲染/拼音搜索客户端侧 |
+| 24 | `jecharacters-1.12.0-3.7.4.jar` | `jecharacters` | Just Enough Characters：JEI/HEI 拼音搜索客户端侧 |
+| 25 | `fancyoutlines-1.12.2-1.0.3.jar` | `fancyoutlines` | 方块轮廓渲染 |
+| 26 | `betterchat-1.4.jar` | `betterchat` | 聊天界面增强 |
+| 27 | `chatcalculator-1.0.1.jar` | `chatcalculator` | 聊天框计算器 |
+| 28 | `catalogue-1.0.8-1.12.2.jar` | `catalogue` | Mod 列表界面（仅客户端） |
+| 29 | `journeymap-1.12.2-5.7.1p3.jar` | `journeymap` | JourneyMap 客户端包；专用服不需要客户端地图渲染。若需要服务端 WebMap/共享地图，请另行按 JourneyMap 官方服务端方式部署，不要直接把完整客户端包当作服务端必需 Mod |
 
-> 说明：第 6、7 项（FancyMenu 与 Konkrete）必须成对移除；第 1、2 项（Nothirium 与 RenderLib）也必须成对移除。  
+> 说明：第 5、6 项（FancyMenu 与 Konkrete）必须成对移除；第 1、2 项（Nothirium 与 RenderLib）也必须成对移除。  
 > 以上仅客户端 Mod 对应的 `config\fancymenu`、`config\konkrete`、`config\customloadingscreen`、`config\smoothfont`、`config\scalingguis`、`config\ingameime`、`config\fpsreducer`、`config\obscuria`、`config\duradisplay`、`config\itemborders`、`config\itemzoom`、`config\keywizard`、`config\MoreOverlays`、`config\mousetweaks`、`config\pickupnotifier`、`config\betterchat`、`config\catalogue`、`config\HadEnoughCharacters`、`config\JustEnoughCharacters`、`config\fancyoutlines` 等客户端配置，以及 `fancymenu_setups\`、`fontfiles\`、`resourcepacks\`（客户端资源）在专用服均可省略。
 
-## 2. 可选排除的客户端辅助 Mod（不影响服务端玩法）
+## 2. 双端可用 Mod（Manifest `ModSide: BOTH`，可保留或按需评估）
+
+以下 Mod 的 `META-INF/MANIFEST.MF` 声明 `ModSide: BOTH`，并非仅客户端 Mod，**不列入第 1 节必须移除清单**；专用服可按需保留或自行评估：
+
+| Jar 文件名 | modid | Manifest ModSide | 说明 |
+|---|---|---|---|
+| `Alfheim-1.6.jar` | `alfheim` | `BOTH` | 光照引擎替换/优化；双端可用，专用服可保留或按需评估（已从第 1 节仅客户端必须移除清单移出） |
+| `!Red-Core-MC-1.8-1.12-0.6.jar` | `redcore` | `BOTH` | 性能优化基础框架；双端可用，专用服可保留或按需评估 |
+
+> 对照：`Nothirium-1.12.2-0.4.9-beta.jar` 与 `RenderLib-1.12.2-1.4.5.jar` 的 Manifest 为 `ModSide: CLIENT`，仍保留在第 1 节必须移除清单中。
+
+## 3. 可选排除的客户端辅助 Mod（不影响服务端玩法）
 
 以下 Mod 主要面向客户端界面/查询，也可从专用服 `mods\` 移除以减小服务端依赖面；若某些客户端整合包要求与服务器 Mod 列表严格一致，可按需保留（它们通常不会导致服务端启动失败）：
 
@@ -56,22 +66,24 @@
 | `shutupmodelloader-1.12.2-1.0.0.jar` | `shutupmodelloader` | 抑制客户端模型加载日志（客户端辅助） |
 | `CraftingTweaks_1.12.2-9.0.1.jar` | `craftingtweaks` | 合成界面按钮/整理（客户端辅助） |
 
-## 3. 专用服必须保留的核心 Mod（不得按客户端排除）
+## 4. 专用服必须保留的核心 Mod（不得按客户端排除）
 
 - 玩法与核心前置：`AppliedEnergistics2-Supergiant-*.jar`、`AppliedCompatibility.jar`、`ae2additions-*.jar`、`ae2gtaddon-*.jar`、`gtlitecore-*.jar`、`gregtech-*.jar`、`ymadditions-*.jar`、`gamefixerupper-*.jar`、`!mixinbooter-*.jar`、`!configanytime-*.jar`、`Forgelin-Continuous-*.jar`、`modularui-*.jar`、`groovyscript-*.jar`、`loliasm-*.jar`、`CodeChickenLib-*.jar` 以及 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`。
 - 玩法内容 Mod（GT/EIO/ProjectRed/任务/实用设备等）需按服务端玩法完整保留；`config\betterquesting\`、`config\gregtech\`、`config\ae2.cfg`、`groovy\`、`resources\` 等服务端/整合包玩法数据也不能因为“客户端清理”而删除。
-- 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 2 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
+- 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 3 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
 
-## 4. Stage3b 说明（重要）
+## 5. Stage3b 说明（重要）
 
 `gtlite-minimal-test\stage3b\full` **仅是最小客户端调试子集，不是服务端包，也不能直接充当专用服**：
 
-- 它只保留了 AE2 Supergiant、AppliedCompatibility、AppliedAdditions、AE2GTAddon、YM-Additions、GregTech、GTLiteCore、HEI、ScalingGUIs、The One Probe、TOP Addons、Universal Tweaks、MorphismLib、GroovyScript、ModularUI、Forgelin、CodeChickenLib、ConfigAnytime、MixinBooter 与 GameFixerUpper 等约 20 个 Jar，仅用于早期 AE2S/AC 客户端兼容性调试。
-- 其中仍包含纯客户端 Mod（如 `HadEnoughItems_1.12.2-4.38.1.jar`、`scalingguis-1.12.2-1.0.3.1.jar`、`topaddons-1.12.2-1.13.0.jar` 等），并且缺少完整整合包的其它玩法 Mod、完整 `config\`、BQ 任务书与 Groovy 配方脚本，因此不具备专用服运行条件。
+- 实际内容为 **20 个 Jar**（`mods\` 下另有 1 个非 Jar 的 `BRIDGE-PLACEMENT.txt` 说明文件）：AE2 Supergiant、AppliedCompatibility、AppliedAdditions、AE2GTAddon、YM-Additions、GregTech、GTLiteCore、HEI、ScalingGUIs、The One Probe、TOP Addons、Universal Tweaks、MorphismLib、GroovyScript、ModularUI、Forgelin、CodeChickenLib、ConfigAnytime、MixinBooter 与 GameFixerUpper，仅用于早期 AE2S/AC 客户端兼容性调试。
+- **0 份 BQ 任务书**（`config\` 下无 `betterquesting\` 目录）、**113 个 config 文件**（仅含最小调试所需配置：`gregtech\`、`gtlitecore\`、`jei\`、`ScalingGUIs\` 与 `ae2.cfg`、`appcompat.cfg`、`forge.cfg`、`Universal Tweaks` 等，缺少完整整合包的大量玩法配置）。
+- `groovy\` 仅 4 个文件：`postInit\ACMEAssemblyRecipes.groovy`、`postInit\main.groovy`、`runConfig.json` 与 `sideOnlyGenerated.json`，即仅含最小调试所需脚本（已包含 `ACMEAssemblyRecipes.groovy`），缺少完整整合包的其余 Groovy 配方与隐藏脚本。
+- 其中仍包含纯客户端 Mod（如 `HadEnoughItems_1.12.2-4.38.1.jar`、`scalingguis-1.12.2-1.0.3.1.jar`、`topaddons-1.12.2-1.13.0.jar` 等），并缺少完整整合包的其它玩法 Mod，因此不具备专用服运行条件。
 - 专用服请使用完整 `stage5\full` 并按本清单排除客户端 Mod；`stage3b` 仅保留作历史调试证据与最小客户端复现环境。
 
-## 5. 维护约定
+## 6. 维护约定
 
 - 本清单随 `stage5\full\mods` 变化人工维护；新增仅客户端 Mod 时请同步补充到第 1 节。
-- 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 已在 Jar Manifest 中明确声明 `ModSide: CLIENT`。
+- 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 在 Jar Manifest 中声明 `ModSide: CLIENT`（见第 1 节），`Alfheim` 与 `Red Core` 声明 `ModSide: BOTH`（见第 2 节）。
 - 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `3660610` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.1.0.md` 与 `SHA256SUMS.txt`。
