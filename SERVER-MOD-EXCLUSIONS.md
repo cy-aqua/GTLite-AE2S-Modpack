@@ -39,6 +39,7 @@
 | 28 | `catalogue-1.0.8-1.12.2.jar` | `catalogue` | Mod 列表界面（仅客户端） |
 | 29 | `journeymap-1.12.2-5.7.1p3.jar` | `journeymap` | JourneyMap 客户端包；专用服不需要客户端地图渲染。若需要服务端 WebMap/共享地图，请另行按 JourneyMap 官方服务端方式部署，不要直接把完整客户端包当作服务端必需 Mod |
 | 30 | `[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar` | `key_binding_patch` | 按键绑定补丁；仅含 `com.kbp.client.*` 客户端类与客户端 Mixin（`FMLCorePlugin: com.kbp.client.EarlyMixinInit`），实机专用服验证必须移除 |
+| 31 | `shutupmodelloader-1.12.2-1.0.0.jar` | `shutupmodelloader` | 抑制客户端模型加载日志；`@Mod` 未声明 `clientSideOnly=true` 且在 `preInit` 直接引用客户端专用类 `net.minecraftforge.client.model.ModelLoaderRegistry$LoaderException`，专用服加载会触发启动崩溃，必须移除 |
 
 > 说明：第 5、6 项（FancyMenu 与 Konkrete）必须成对移除；第 1、2 项（Nothirium 与 RenderLib）也必须成对移除。  
 > 以上仅客户端 Mod 对应的 `config\fancymenu`、`config\konkrete`、`config\customloadingscreen`、`config\smoothfont`、`config\scalingguis`、`config\ingameime`、`config\fpsreducer`、`config\obscuria`、`config\duradisplay`、`config\itemborders`、`config\itemzoom`、`config\keywizard`、`config\key_binding_patch.cfg`、`config\MoreOverlays`、`config\mousetweaks`、`config\pickupnotifier`、`config\betterchat`、`config\catalogue`、`config\HadEnoughCharacters`、`config\JustEnoughCharacters`、`config\fancyoutlines` 等客户端配置，以及 `fancymenu_setups\`、`fontfiles\`、`resourcepacks\`（客户端资源）在专用服均可省略。
@@ -58,7 +59,6 @@
 | `JustEnoughCalculation-1.12.2-3.2.7.jar` | `jecalculation` | 配方计算器界面（客户端辅助） |
 | `ResourceLoader-MC1.12.1-1.5.3.jar` | `resourceloader` | 客户端 GUI 资源包加载器（客户端辅助） |
 | `CTM-MC1.12.2-1.0.2.31.jar` | `ctm` | 连接纹理渲染（客户端辅助） |
-| `shutupmodelloader-1.12.2-1.0.0.jar` | `shutupmodelloader` | 抑制客户端模型加载日志（客户端辅助） |
 | `CraftingTweaks_1.12.2-9.0.1.jar` | `craftingtweaks` | 合成界面按钮/整理（客户端辅助） |
 
 ## 3. 专用服必须保留的核心 Mod（不得按客户端排除）

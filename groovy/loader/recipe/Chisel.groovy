@@ -1,3 +1,5 @@
+import team.chisel.api.carving.CarvingUtils
+
 import static gregtech.api.GTValues.*
 
 import static util.GroovyUtil.*
@@ -15,7 +17,7 @@ def light_weighted_pressure_plate_group = 'light_weighted_pressure_plate'
 def dark_steel_pressure_plate_group = 'dark_steel_pressure_plate'
 def block_detector_group = 'block_detector'
 def p2p_tunnels_group = 'p2p_tunnels'
-def ae2_certus_quartz_block_group = 'ae2_certus_quartz_block'
+def certus_group = 'certus'
 /* -------------------------------------------------------------------------- */
 
 // Redstone Torch Group
@@ -95,10 +97,19 @@ mods.chisel.carving.addVariation(p2p_tunnels_group, item('ae2:fe_p2p_tunnel')) /
 mods.chisel.carving.addVariation(p2p_tunnels_group, item('ae2:gteu_p2p_tunnel')) // GTEU
 mods.chisel.carving.addVariation(p2p_tunnels_group, item('ae2:pattern_provider_p2p_tunnel')) // Pattern Provider
 
-// AE2 Certus Quartz Block Group
-mods.chisel.carving.addGroup(ae2_certus_quartz_block_group)
-mods.chisel.carving.addVariation(ae2_certus_quartz_block_group, item('ae2:quartz_block'))
-mods.chisel.carving.addVariation(ae2_certus_quartz_block_group, item('ae2:quartz_pillar'))
-mods.chisel.carving.addVariation(ae2_certus_quartz_block_group, item('ae2:chiseled_quartz_block'))
-mods.chisel.carving.addVariation(ae2_certus_quartz_block_group, item('ae2:cut_quartz_block'))
-mods.chisel.carving.addVariation(ae2_certus_quartz_block_group, item('ae2:quartz_bricks'))
+// AE2 Certus Quartz Block Group (clean bogus minecraft:air from Chisel's legacy appliedenergistics2:* lookup, then register AE2S blocks into built-in 'certus' group)
+def chiselRegistry = CarvingUtils.getChiselRegistry()
+def certusGroup = chiselRegistry?.getGroup(certus_group)
+if (certusGroup != null) {
+    chiselRegistry.removeGroup(certus_group)
+    certusGroup.removeVariation(CarvingUtils.variationFor(blockstate('minecraft:air'), 0))
+    chiselRegistry.addGroup(certusGroup)
+} else {
+    mods.chisel.carving.addGroup(certus_group)
+}
+mods.chisel.carving.addVariation(certus_group, item('ae2:quartz_block'))
+mods.chisel.carving.addVariation(certus_group, item('ae2:quartz_pillar'))
+mods.chisel.carving.addVariation(certus_group, item('ae2:chiseled_quartz_block'))
+mods.chisel.carving.addVariation(certus_group, item('ae2:cut_quartz_block'))
+mods.chisel.carving.addVariation(certus_group, item('ae2:quartz_bricks'))
+mods.chisel.carving.addVariation(certus_group, item('ae2:smooth_quartz_block'))

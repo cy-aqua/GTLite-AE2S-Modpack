@@ -201,7 +201,7 @@ $classpathEntries.Add('minecraft_server.1.12.2.jar')
 # ---------------------------------------------------------------------------
 $excludedMods = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::OrdinalIgnoreCase)
 foreach ($m in @(
-    # 29 client-only mods from SERVER-MOD-EXCLUSIONS.md Section 1
+    # 31 mandatory client-only mods from SERVER-MOD-EXCLUSIONS.md Section 1
     'Nothirium-1.12.2-0.4.9-beta.jar',
     'RenderLib-1.12.2-1.4.5.jar',
     'Blur-1.0.4-14.jar',
@@ -231,16 +231,15 @@ foreach ($m in @(
     'chatcalculator-1.0.1.jar',
     'catalogue-1.0.8-1.12.2.jar',
     'journeymap-1.12.2-5.7.1p3.jar',
+    '[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar',
+    'shutupmodelloader-1.12.2-1.0.0.jar',
     # Explicitly excluded lighting / core / optional client-helper mods (HEI retained)
     'Alfheim-1.6.jar',
     '!Red-Core-MC-1.8-1.12-0.6.jar',
     'CraftingTweaks_1.12.2-9.0.1.jar',
     'JustEnoughCalculation-1.12.2-3.2.7.jar',
     'CTM-MC1.12.2-1.0.2.31.jar',
-    'ResourceLoader-MC1.12.1-1.5.3.jar',
-    'shutupmodelloader-1.12.2-1.0.0.jar',
-    # Additional pure-client mod discovered in stage5/full/mods (com.kbp.client.* mixins only)
-    '[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar'
+    'ResourceLoader-MC1.12.1-1.5.3.jar'
 )) {
     [void]$excludedMods.Add($m)
 }
@@ -532,7 +531,7 @@ $serverReadme = @(
     '【服务端 Mod 与脚本说明】',
     ('- 本包包含 {0} 个服务端/双端 Mod Jar（含 mods/1.12.2/ChickenASM 与 {1} 个仅服务端附加运维 Mod：{2}），保留 HEI 以确保 GroovyScript JEI 兼容脚本无报错。' -f $keptMods.Count, $serverExtraMods.Count, ($serverExtraMods -join ', ')),
     '- 仅服务端性能诊断 Mod：已内置官方 Spark（acceptableRemoteVersions=*，客户端无需安装），可在控制台或 OP 聊天执行 spark tps / spark health / spark profiler 等命令排查卡顿。',
-    '- 已排除全部仅客户端渲染/界面/按键 Mod（含 29 项仅客户端 Mod、Key Binding Patch、Alfheim/Red-Core 与 5 项客户端辅助 Mod）。',
+    '- 已排除全部仅客户端渲染/界面/按键 Mod（含 31 项必排仅客户端 Mod、Alfheim/Red-Core 与 4 项客户端辅助 Mod）。',
     '- 已排除仅客户端的 groovy/event/TooltipEventHandler.groovy（引用客户端 ITooltipFlag），其余全部配方与矿辞 Groovy 脚本完整保留。',
     '- 原版 AE2 配方开关位于 config/ae2.cfg（默认 B:enableVanillaAeRecipes=false，与客户端整合包保持一致）。',
     ''

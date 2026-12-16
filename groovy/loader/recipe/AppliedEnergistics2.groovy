@@ -64,7 +64,7 @@ def wiremill = recipemap('wiremill')
 
 /* -------------------------- Applied Energistics 2 ------------------------- */
 
-// Certus Quartz Block & Slab (use Assembler with circuit 4 to avoid GT Compressor conflict with blockCertusQuartz; variants handled via Chisel ae2_certus_quartz_block group)
+// Certus Quartz Block & Slab (use Assembler with circuit 4 to avoid GT Compressor conflict with blockCertusQuartz; variants handled via Chisel certus group)
 assembler.recipeBuilder()
     .circuitMeta(4)
     .inputs(ore('gemCertusQuartz') * 4)
