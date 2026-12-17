@@ -2,7 +2,7 @@
 
 > 适用版本：`GTLite-AE2S 1.2.0`（HMCL/PCL2 与 Prism/MultiMC 双格式直装包）
 > 运行环境：Minecraft `1.12.2` + Forge `14.23.5.2860` + 64 位 **Java 21**（GameFixerUpper / RFB + LWJGL 3.4.3）
-> 发布内容：`GTLite-AE2S-1.2.0-HMCL-PCL2.zip`、`GTLite-AE2S-1.2.0-Prism-MultiMC.zip`
+> 发布内容：`GTLite-AE2S-1.2.0-HMCL-PCL2.zip`、`GTLite-AE2S-1.2.0-Prism-MultiMC.zip`、`GTLite-AE2S-1.2.0-Server.zip`
 > 同目录随附文档：`README-启动说明.txt`、`README-玩家测试指南.md`、`MOD-INVENTORY-1.2.0.md`、`SERVER-MOD-EXCLUSIONS.md`、`SHA256SUMS.txt`
 
 本次 1.2.0 是整合包的一次大版本更新，围绕 **AE2 Supergiant（AE2S）**、**AppliedCompatibility（AC）**、**性能优化与连锁挖矿**、**任务书与配方/文档校验体系** 四条主线完成收口。完整 Mod 文件名、大小、SHA256、许可证与来源见 `MOD-INVENTORY-1.2.0.md`；整包与逐 Mod 校验值见 `SHA256SUMS.txt`。
@@ -14,7 +14,7 @@
 | 模块 | 版本 / 标识 | 核心变化 |
 |---|---|---|
 | **AE2 Supergiant Forge（AE2S）** | `1.1.7-forge.1.0.0+2ba264551` | 全终端拼音搜索及快路径优化；P1 修复（样板终端高亮、模糊输出总线 0 搬运不扣额度、NetworkAmount 精确查询与去 NBT 缓存分离、PatternContainerGroup GT 机器图标 NPE 修复） |
-| **AppliedCompatibility（AC）** | `1.0.0+3660610` | F9 区块边界按键双触发修复；EnderIO 普通/致密 ME 导管适配；IngameIME 1.0.2 适配（SDL3 HWND 桥接、主线程派发、textBuffer 吞字修复）；RenderLib 1.4.5 启动崩溃兼容；专服 ME 组装机 I18n 崩溃修复与 IME 回调隔离清理 |
+| **AppliedCompatibility（AC）** | `1.0.0+4c4cd07` | F9 区块边界按键双触发修复；EnderIO 普通/致密 ME 导管适配；IngameIME 1.0.2 适配（SDL3 HWND 桥接、主线程派发、textBuffer 吞字修复）；RenderLib 1.4.5 启动崩溃兼容；专服 ME 组装机 I18n 崩溃修复与 IME 回调隔离清理；`item:140-145`（`4c4cd07`）FunctionalStorageLegacy/CraftingStation/GT 终端与工作台/ScalingGUIs 等兼容修复 |
 | **优化 Mod 与连锁挖矿** | Nothirium `0.4.9-beta` + RenderLib `1.4.5`、OreExcavation `1.4.150` | 新增区块渲染优化与 GT 混合矿脉整脉连锁；关闭 RenderLib OpenGL 调试输出并清理测试期脏配置 |
 | **任务书 / 配方 / 文档** | BetterQuesting AE 章节 `49 页` / 全量 `669 JSON` | AE 章节任务书按 Supergiant 现状重构；Groovy 配方同步；`SHA256SUMS.txt` / `MOD-INVENTORY-1.2.0.md` 全量更新；新增专用服客户端排除清单 `SERVER-MOD-EXCLUSIONS.md` |
 
@@ -46,10 +46,10 @@
 
 ---
 
-## 三、模块二：AppliedCompatibility（`1.0.0+3660610`）
+## 三、模块二：AppliedCompatibility（`1.0.0+4c4cd07`）
 
-- Jar：`AppliedCompatibility.jar`（765,001 B，SHA256 `30901AAADF8FB901043D22836A1F3DAC5C3D8258D45EFE752E142599B0BF93D4`）
-- 说明：本版 AC 在 `1.0.0+3660610` 中收口了本轮全部客户端交互与服务端安全修复（含 `49a552e`、`7579c2f`、`f84918f`、`e1606c4`、`a305d62`、`cee4254`、`8132e49`、`84cb342`、`19d3b76`、`3660610` 等提交）。
+- Jar：`AppliedCompatibility.jar`（914,001 B，SHA256 `3184DE1C0196B2E6C3CDB54BB024E7F2818D3C6CB9153367BCFFEB3A0F0E4F14`）
+- 说明：本版 AC 在 `1.0.0+3660610`（含 `49a552e`、`7579c2f`、`f84918f`、`e1606c4`、`a305d62`、`cee4254`、`8132e49`、`84cb342`、`19d3b76`、`3660610` 等提交）基础上进一步合入 `item:140-145` 兼容修复（`4c4cd07`）。
 
 ### 1. F9 区块边界按键双触发修复
 
@@ -87,6 +87,14 @@
 - **IME 回调隔离清理**：
   - `ImeThreadBridge.drainCallbacks()` 对单个回调的普通异常捕获并记录警告后继续处理后续回调（致命 `VirtualMachineError`/`ThreadDeath` 照常抛出），避免一个坏回调中断整个客户端 tick；
   - 新增客户端事件订阅 `ImeCallbackCleanup`：在断开服务器连接（`ClientDisconnectionFromServerEvent`）与客户端世界卸载（`WorldEvent.Unload`）时清空待处理回调，并保留 `destroyInputCtx` 返回时的清理，防止旧会话候选文本串入新会话/新世界。
+
+### 6. `item:140-145` 兼容修复与整合包配置/脚本/专服排除收口（`4c4cd07` & `096339e`）
+
+- **AppliedCompatibility（`4c4cd07`）**：新增/完善 FunctionalStorageLegacy、CraftingStation、GT 终端/工作台/工具转移与 ScalingGUIs 等兼容 Mixin 与防崩守卫，并补充样板诊断支持。
+- **配置与 Groovy 修复（`096339e`）**：
+  - `config/functionalstoragelegacy.cfg` 关闭旧版 `B:enableAE2Compatibility=false`，避免旧版 AE2-EL 兼容路径与 Supergiant 冲突；
+  - `groovy/loader/recipe/Chisel.groovy` 与 `groovy/loader/recipe/AppliedEnergistics2.groovy` 清理 Chisel 内置 `certus` 组中残留的无效 `minecraft:air` 变体，并将 AE2S 赛特斯石英系列方块（含 `ae2:smooth_quartz_block`）注册至内置 `certus` 组；
+  - `SERVER-MOD-EXCLUSIONS.md` 与 `build-server-pack.ps1` 将 `shutupmodelloader-1.12.2-1.0.0.jar` 归入专用服必排仅客户端 Mod（必排清单更新至 31 项）。
 
 ---
 
@@ -136,10 +144,10 @@
 
 ### 3. 清单、校验和与专用服排除文档
 
-- `SHA256SUMS.txt`：逐项更新 95 个 Jar 与 6 个本地 RFB/ASM 运行库的 SHA256，并以本次重新构建的发布 zip 实际 SHA256 更新两条 zip 校验行。
-- `MOD-INVENTORY-1.2.0.md`：A 类 3 个 + B 类 4 个 + C 类 8 个 + D 类 76 个 + E 类 3 个 = 94 个顶层 Jar（另加子目录 1 个，共 95 个）；A 类补充 AE2S `2ba264551` / AC `3660610` 改动要点，E 类列出 3 个新增优化/连锁 Mod。
+- `SHA256SUMS.txt`：逐项更新 95 个客户端/双端 Jar、仅服务端 `spark-1.5.2-forge-1.12.2.jar` 与 6 个本地 RFB/ASM 运行库的 SHA256，并以本次重新构建的客户端/服务端发布 zip 实际 SHA256 更新三条 zip 校验行。
+- `MOD-INVENTORY-1.2.0.md`：A 类 3 个 + B 类 4 个 + C 类 8 个 + D 类 76 个 + E 类 3 个 = 94 个顶层 Jar（另加子目录 1 个，共 95 个）；A 类补充 AE2S `2ba264551` / AC `4c4cd07` 改动要点，E 类列出 3 个新增优化/连锁 Mod。
 - `SERVER-MOD-EXCLUSIONS.md`：专用服部署清单——
-  - 第 1 节列出 29 个必须移除的仅客户端 Mod（含 `Nothirium`、`RenderLib`、`IngameIME` 等）；
+  - 第 1 节列出 31 个必须移除的仅客户端 Mod（含 `Nothirium`、`RenderLib`、`IngameIME`、`Key Binding Patch`、`shutupmodelloader` 等）；
   - 第 2 节列出可选排除的客户端辅助 Mod；第 3 节列出专用服必须保留的核心 Mod；
   - 第 4 节说明 `gtlite-minimal-test/stage3b/full` 仅为最小客户端调试子集（20 个 Jar、0 份 BQ 任务书、113 个 config 文件），**不能充当专用服**，专用服应从完整 `stage5/full` 按清单裁剪客户端 Mod。
 

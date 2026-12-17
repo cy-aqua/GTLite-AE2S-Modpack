@@ -8,15 +8,16 @@
 - 在 `1.1.7-forge.1.0.0+02979b24b` 基础上合入拼音搜索与 P1 修复（`5fa7225a7` / `897653558` / `2ba264551`），Jar：`mods/AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar`（32,170,137 B，SHA256 `2EFA6BCCB91E9FE2DEC16192DA23FA390A48BBF111B28976D17ACE2E3EA0BCA6`）。
 - 各 AE 终端/样板/星图/JEI 界面支持可选 JEC 拼音搜索并优化快路径（跳过无用 JEC 调用、缓存字符扫描）；P1 修复样板终端高亮、模糊输出总线 0 搬运不扣额度、`NetworkAmount` 精确与去 NBT 缓存分离、`PatternContainerGroup` GT 机器图标 NPE。
 
-### AppliedCompatibility 升级至 `1.0.0+3660610`
-- `mods/AppliedCompatibility.jar`（765,001 B，SHA256 `30901AAADF8FB901043D22836A1F3DAC5C3D8258D45EFE752E142599B0BF93D4`）：修复 F9 区块边界按键双触发；适配 EnderIO 普通/致密 ME 导管；完成 IngameIME 1.0.2 适配（SDL3 HWND 桥接、MainThreadExec 主线程派发、GameFixerUpper textBuffer 吞字修复）；兼容 RenderLib 1.4.5 启动崩溃；修复专用服 ME 组装机 I18n 崩溃并隔离清理跨会话 IME 回调。
+### AppliedCompatibility 升级至 `1.0.0+4c4cd07`
+- `mods/AppliedCompatibility.jar`（914,001 B，SHA256 `3184DE1C0196B2E6C3CDB54BB024E7F2818D3C6CB9153367BCFFEB3A0F0E4F14`）：在 `1.0.0+3660610`（F9 区块边界按键双触发修复、EnderIO 普通/致密 ME 导管适配、IngameIME 1.0.2 适配、RenderLib 1.4.5 启动崩溃兼容、专用服 ME 组装机 I18n 崩溃修复与 IME 回调隔离清理）基础上，合入 `item:140-145`（`4c4cd07`）FunctionalStorageLegacy、CraftingStation、GT 终端/工作台/工具转移与 ScalingGUIs 等兼容修复与防崩守卫。
 
 ### 优化 Mod 与连锁挖矿
 - 新增 `Nothirium 0.4.9-beta` + `RenderLib 1.4.5`（仅客户端）与 `OreExcavation 1.4.150`（配合 `GtOreExcavation.groovy` 实现 GT 混合矿脉整脉连锁）；关闭 RenderLib OpenGL 调试输出（`crashOnError=false`）并清理测试期脏配置、解除三个运行时文件跟踪。
 
-### 任务书、配方与发布文档
+### 任务书、配方、配置与发布文档
 - BetterQuesting AE 章节（49 页 / 全量 669 JSON）按 AE2 Supergiant 物品与命名空间重构，同步 `ACMEAssemblyRecipes.groovy` 与 `AppliedAdditions.groovy` 等 Groovy 配方；新增 `SERVER-MOD-EXCLUSIONS.md` 专用服客户端排除清单，新增 `MOD-INVENTORY-1.2.0.md`（94 顶层 + 1 子目录 = 95 个 Jar）并全量刷新 `SHA256SUMS.txt`。
-- `build-modpack-a.ps1` 升级至 `1.2.0`（输出至 `dist/release-1.2.0/`，产出 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip` 与 `GTLite-AE2S-1.2.0-Prism-MultiMC.zip`），发布包附带 `RELEASE-NOTES-1.2.0.md`、`MOD-INVENTORY-1.2.0.md`、`SERVER-MOD-EXCLUSIONS.md` 并排除运行时脏文件；同步更新 `README.md`、`README-玩家测试指南.md` 与 `README-启动说明.txt`。
+- `item:140-145` 配置/脚本/专服排除修复（`096339e`）：`config/functionalstoragelegacy.cfg` 关闭旧版 `enableAE2Compatibility`；`groovy/loader/recipe/Chisel.groovy` 与 `AppliedEnergistics2.groovy` 清理 Chisel `certus` 组无效 `minecraft:air` 并注册 AE2S 赛特斯石英方块至内置 `certus` 组；`SERVER-MOD-EXCLUSIONS.md` 与 `build-server-pack.ps1` 将 `shutupmodelloader-1.12.2-1.0.0.jar` 归为专用服必排仅客户端 Mod（必排清单共 31 项）。
+- `build-modpack-a.ps1` 与 `build-server-pack.ps1` 产出 `dist/release-1.2.0/` 下 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip`、`GTLite-AE2S-1.2.0-Prism-MultiMC.zip` 与 `GTLite-AE2S-1.2.0-Server.zip`（专用服附带仅服务端 Spark 1.5.2），客户端包随附 `RELEASE-NOTES-1.2.0.md`、`MOD-INVENTORY-1.2.0.md`、`SERVER-MOD-EXCLUSIONS.md` 并排除运行时脏文件；同步更新 `README.md`、`README-玩家测试指南.md` 与 `README-启动说明.txt`。
 
 ---
 
