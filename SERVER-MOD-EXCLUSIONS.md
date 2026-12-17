@@ -89,4 +89,4 @@
 
 - 本清单随 `stage5\full\mods` 变化人工维护；新增仅客户端 Mod 时请同步补充到第 1 节。
 - 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 在 Jar Manifest 中声明 `ModSide: CLIENT`（见第 1 节）。
-- 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `3660610` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.2.0.md` 与 `SHA256SUMS.txt`。
+- 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `4c4cd07` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.2.0.md` 与 `SHA256SUMS.txt`。

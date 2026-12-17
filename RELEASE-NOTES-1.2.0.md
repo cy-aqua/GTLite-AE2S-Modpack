@@ -90,10 +90,16 @@
 
 ### 6. `item:140-145` 兼容修复与整合包配置/脚本/专服排除收口（`4c4cd07` & `096339e`）
 
-- **AppliedCompatibility（`4c4cd07`）**：新增/完善 FunctionalStorageLegacy、CraftingStation、GT 终端/工作台/工具转移与 ScalingGUIs 等兼容 Mixin 与防崩守卫，并补充样板诊断支持。
+- **AppliedCompatibility（`00f82f3..4c4cd07`）**：
+  - `item:140`（`00f82f3`）：补齐预标注 `@ObjectHolder` 字段注解并增加客户端空声音播放防崩守卫；
+  - `item:141`（`642a5f5`）：配对 ScalingGUIs 提示框矩阵 `push/pop`，修复 GL 矩阵栈下溢；
+  - `item:142`（`7e8d928`）：桥接旧版 `BlockTinyTNT` 并重定向 GTLite `FlintAndSteelToolBehavior`；
+  - `item:143`（`4247cba`）：扩展 AE2S 配方转移中的多材质 GregTech 工具候选匹配；
+  - `item:144`（`d9c1957` / `4c4cd07`）：修复 GregTech 工作台与 Crafting Station 审计缺陷，并消除运行期 `@Mixin` 引用与 mixin 包内部类；
+  - `item:145`（`9e9470b`）：修复 7 项模组兼容问题（FunctionalStorageLegacy AE2 兼容守卫、AE2Additions `WindowsShellNotifier`、GTLite AE 物品源桥接、GT 终端搜索引擎、CircuitCard 扩展供应器选择与 `appeng.api` 兼容补齐）。
 - **配置与 Groovy 修复（`096339e`）**：
   - `config/functionalstoragelegacy.cfg` 关闭旧版 `B:enableAE2Compatibility=false`，避免旧版 AE2-EL 兼容路径与 Supergiant 冲突；
-  - `groovy/loader/recipe/Chisel.groovy` 与 `groovy/loader/recipe/AppliedEnergistics2.groovy` 清理 Chisel 内置 `certus` 组中残留的无效 `minecraft:air` 变体，并将 AE2S 赛特斯石英系列方块（含 `ae2:smooth_quartz_block`）注册至内置 `certus` 组；
+  - `groovy/loader/recipe/Chisel.groovy` 清理 Chisel 内置 `certus` 组中残留的无效 `minecraft:air` 变体，并将 6 个 AE2S 赛特斯石英系列方块（含 `ae2:smooth_quartz_block`）注册至内置 `certus` 组（`groovy/loader/recipe/AppliedEnergistics2.groovy` 仅同步更新注释）；
   - `SERVER-MOD-EXCLUSIONS.md` 与 `build-server-pack.ps1` 将 `shutupmodelloader-1.12.2-1.0.0.jar` 归入专用服必排仅客户端 Mod（必排清单更新至 31 项）。
 
 ---

@@ -9,7 +9,7 @@
 - **顶层 `mods/*.jar` 总数**：**94** 个（含 `AppliedEnergistics2-Supergiant-1.1.7-forge.1.0.0+2ba264551-all.jar`、`AppliedCompatibility.jar`（`1.0.0+4c4cd07`）、`ae2additions-1.0.2-forge.1.0.1+9f8dfcb.jar`、`gtlitecore-1.0.0.jar` Nightly `086be96`，以及新增的 Nothirium / RenderLib / OreExcavation 3 个优化/连锁 Mod）
 - **子目录运行前置 Jar**：**1** 个（`mods/1.12.2/ChickenASM-1.12-1.0.2.7.jar`，打包总计 **95** 个 jar）
 - **分类汇总**：A 类 **3** 个 + B 类 **4** 个 + C 类 **8** 个 + D 类 **76** 个 + E 类 **3** 个 = **94** 个顶层 Jar（另加子目录 1 个，共 **95** 个；与 `stage5\full\mods` 严格一致，零遗漏）
-- **相对上一版清单**：90 个 Jar（含子目录 `ChickenASM`）SHA256 完全一致；2 个替换更新（AE2S、AppliedCompatibility）；新增 3 个（Nothirium、RenderLib、OreExcavation）
+- **相对上一版清单（1.1.0，97 Jar）**：94 个 Jar（含子目录 `ChickenASM`）SHA256 完全一致；仅 1 个替换更新（`AppliedCompatibility.jar` 升级至 `1.0.0+4c4cd07`，914,001 B，SHA256 `3184DE1C0196B2E6C3CDB54BB024E7F2818D3C6CB9153367BCFFEB3A0F0E4F14`）；移除 2 个（`Alfheim-1.6.jar`、`!Red-Core-MC-1.8-1.12-0.6.jar`）；另于专用服包 `GTLite-AE2S-1.2.0-Server.zip` 附带仅服务端运维 Mod `spark-1.5.2-forge-1.12.2.jar`（不计入客户端清单）
 - **许可证说明**：优先读取 `mcmod.info` 中的 `license` 字段；若 `mcmod.info` 未填写且 jar 根目录/`META-INF` 含标准许可证文件则附注 `(from LICENSE)`，均未提供则如实标为 `未标注`。
 
 ## A. 我方维护 / Fork 修改的 Mod（3 个）

@@ -16,7 +16,7 @@
 
 ### 任务书、配方、配置与发布文档
 - BetterQuesting AE 章节（49 页 / 全量 669 JSON）按 AE2 Supergiant 物品与命名空间重构，同步 `ACMEAssemblyRecipes.groovy` 与 `AppliedAdditions.groovy` 等 Groovy 配方；新增 `SERVER-MOD-EXCLUSIONS.md` 专用服客户端排除清单，新增 `MOD-INVENTORY-1.2.0.md`（94 顶层 + 1 子目录 = 95 个 Jar）并全量刷新 `SHA256SUMS.txt`。
-- `item:140-145` 配置/脚本/专服排除修复（`096339e`）：`config/functionalstoragelegacy.cfg` 关闭旧版 `enableAE2Compatibility`；`groovy/loader/recipe/Chisel.groovy` 与 `AppliedEnergistics2.groovy` 清理 Chisel `certus` 组无效 `minecraft:air` 并注册 AE2S 赛特斯石英方块至内置 `certus` 组；`SERVER-MOD-EXCLUSIONS.md` 与 `build-server-pack.ps1` 将 `shutupmodelloader-1.12.2-1.0.0.jar` 归为专用服必排仅客户端 Mod（必排清单共 31 项）。
+- `item:140-145` 配置/脚本/专服排除修复（`096339e`）：`config/functionalstoragelegacy.cfg` 关闭旧版 `enableAE2Compatibility`；`groovy/loader/recipe/Chisel.groovy` 清理 Chisel `certus` 组无效 `minecraft:air` 并将 6 个 AE2S 赛特斯石英方块注册至内置 `certus` 组（`groovy/loader/recipe/AppliedEnergistics2.groovy` 仅同步更新注释）；`SERVER-MOD-EXCLUSIONS.md` 与 `build-server-pack.ps1` 将 `shutupmodelloader-1.12.2-1.0.0.jar` 归为专用服必排仅客户端 Mod（必排清单共 31 项）。
 - `build-modpack-a.ps1` 与 `build-server-pack.ps1` 产出 `dist/release-1.2.0/` 下 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip`、`GTLite-AE2S-1.2.0-Prism-MultiMC.zip` 与 `GTLite-AE2S-1.2.0-Server.zip`（专用服附带仅服务端 Spark 1.5.2），客户端包随附 `RELEASE-NOTES-1.2.0.md`、`MOD-INVENTORY-1.2.0.md`、`SERVER-MOD-EXCLUSIONS.md` 并排除运行时脏文件；同步更新 `README.md`、`README-玩家测试指南.md` 与 `README-启动说明.txt`。
 
 ---
