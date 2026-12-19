@@ -201,7 +201,9 @@ $classpathEntries.Add('minecraft_server.1.12.2.jar')
 # ---------------------------------------------------------------------------
 $excludedMods = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::OrdinalIgnoreCase)
 foreach ($m in @(
-    # 31 mandatory client-only mods from SERVER-MOD-EXCLUSIONS.md Section 1
+    # 30 mandatory client-only mods from SERVER-MOD-EXCLUSIONS.md Section 1
+    # (morfonica, chatcalculator and CraftingTweaks verified server-relevant and retained;
+    #  ftbq verified pure-client CustomClickEvent GUI mod and excluded)
     'Nothirium-1.12.2-0.4.9-beta.jar',
     'RenderLib-1.12.2-1.4.5.jar',
     'Blur-1.0.4-14.jar',
@@ -216,7 +218,6 @@ foreach ($m in @(
     'obscure_tooltips-forge-1.12.2-3.10.2.jar',
     'DuraDisplay-1.7.jar',
     'minieffects-2.3.2.jar',
-    'morfonica-in-minecraft-1.12.2-1.0.1.jar',
     'Controlling-3.0.12.4.jar',
     'keywizard-1.12.2-1.7.3.jar',
     'modnametooltip_1.12.2-1.10.1.jar',
@@ -228,16 +229,12 @@ foreach ($m in @(
     'jecharacters-1.12.0-3.7.4.jar',
     'fancyoutlines-1.12.2-1.0.3.jar',
     'betterchat-1.4.jar',
-    'chatcalculator-1.0.1.jar',
     'catalogue-1.0.8-1.12.2.jar',
     'journeymap-1.12.2-5.7.1p3.jar',
     '[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar',
     'shutupmodelloader-1.12.2-1.0.0.jar',
-    # Explicitly excluded lighting / core / optional client-helper mods (HEI retained)
-    'Alfheim-1.6.jar',
-    '!Red-Core-MC-1.8-1.12-0.6.jar',
-    'CraftingTweaks_1.12.2-9.0.1.jar',
-    'JustEnoughCalculation-1.12.2-3.2.7.jar',
+    'ftbq-1.0.1.jar',
+    # Optional client-helper exclusions (HEI, JustEnoughCalculation and CraftingTweaks retained for SP/DS parity)
     'CTM-MC1.12.2-1.0.2.31.jar',
     'ResourceLoader-MC1.12.1-1.5.3.jar'
 )) {
@@ -253,8 +250,7 @@ foreach ($d in @(
     'ScalingGUIs',
     'ingameime',
     'fpsreducer',
-    'obscuria',
-    'JustEnoughCalculation'
+    'obscuria'
 )) {
     [void]$excludedConfigDirs.Add($d)
 }
@@ -272,7 +268,6 @@ foreach ($p in @(
     'config/blur.cfg',
     'config/catalogue.cfg',
     'config/catalogue_favourites.txt',
-    'config/craftingtweaks.cfg',
     'config/ctm.cfg',
     'config/customloadingscreen.cfg',
     'config/customloadingscreen_tips.txt',
@@ -289,7 +284,6 @@ foreach ($p in @(
     'config/minieffects.cfg',
     'config/modnametooltip.cfg',
     'config/MoreOverlays.cfg',
-    'config/morfonica.cfg',
     'config/mousetweaks.cfg',
     'config/nothirium.cfg',
     'config/pickupnotifier.cfg',
@@ -529,9 +523,9 @@ $serverReadme = @(
     '- 命令行已附带 nogui，完全支持无桌面环境/SSH/Docker 容器运行。',
     '',
     '【服务端 Mod 与脚本说明】',
-    ('- 本包包含 {0} 个服务端/双端 Mod Jar（含 mods/1.12.2/ChickenASM 与 {1} 个仅服务端附加运维 Mod：{2}），保留 HEI 以确保 GroovyScript JEI 兼容脚本无报错。' -f $keptMods.Count, $serverExtraMods.Count, ($serverExtraMods -join ', ')),
+    ('- 本包包含 {0} 个服务端/双端 Mod Jar（含 mods/1.12.2/ChickenASM 与 {1} 个仅服务端附加运维 Mod：{2}），保留 HEI、JustEnoughCalculation、CraftingTweaks 与 morfonica，以确保 GroovyScript JEI 兼容脚本无报错且单人/专用服玩法一致。' -f $keptMods.Count, $serverExtraMods.Count, ($serverExtraMods -join ', ')),
     '- 仅服务端性能诊断 Mod：已内置官方 Spark（acceptableRemoteVersions=*，客户端无需安装），可在控制台或 OP 聊天执行 spark tps / spark health / spark profiler 等命令排查卡顿。',
-    '- 已排除全部仅客户端渲染/界面/按键 Mod（含 31 项必排仅客户端 Mod、Alfheim/Red-Core 与 4 项客户端辅助 Mod）。',
+    '- 已排除全部仅客户端渲染/界面/按键 Mod（含 30 项必排仅客户端 Mod 与 CTM/ResourceLoader 2 项客户端辅助 Mod）。',
     '- 已排除仅客户端的 groovy/event/TooltipEventHandler.groovy（引用客户端 ITooltipFlag），其余全部配方与矿辞 Groovy 脚本完整保留。',
     '- 原版 AE2 配方开关位于 config/ae2.cfg（默认 B:enableVanillaAeRecipes=false，与客户端整合包保持一致）。',
     ''

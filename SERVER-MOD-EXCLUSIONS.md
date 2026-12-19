@@ -23,25 +23,25 @@
 | 12 | `obscure_tooltips-forge-1.12.2-3.10.2.jar` | `obscure_tooltips` | 提示框外观定制 |
 | 13 | `DuraDisplay-1.7.jar` | `duradisplay` | 耐久显示 |
 | 14 | `minieffects-2.3.2.jar` | `minieffects` | 客户端视觉效果 |
-| 15 | `morfonica-in-minecraft-1.12.2-1.0.1.jar` | `morfonica` | 客户端音乐/界面表现 |
-| 16 | `Controlling-3.0.12.4.jar` | `controlling` | 按键冲突搜索界面 |
-| 17 | `keywizard-1.12.2-1.7.3.jar` | `keywizard` | 按键绑定向导 |
-| 18 | `modnametooltip_1.12.2-1.10.1.jar` | `modnametooltip` | 物品 Mod 名称提示 |
-| 19 | `moreoverlays-1.15.1-mc1.12.2.jar` | `moreoverlays` | 区块/光照等客户端叠加显示 |
-| 20 | `mousetweaks-1.12.2-3.1.5.jar` | `mousetweaks` | 鼠标拖拽/批量移动增强 |
-| 21 | `PickUpNotifier-v1.1.5-1.12.2.jar` | `pickupnotifier` | 拾取物品提示 |
-| 22 | `scalingguis-1.12.2-1.0.3.1.jar` | `scalingguis` | 界面缩放（客户端 HUD/GUI） |
-| 23 | `hecharacters-1.12.2-1.4.1.jar` | `hecharacters` | Had Enough Characters：中日韩字符渲染/拼音搜索客户端侧 |
-| 24 | `jecharacters-1.12.0-3.7.4.jar` | `jecharacters` | Just Enough Characters：JEI/HEI 拼音搜索客户端侧 |
-| 25 | `fancyoutlines-1.12.2-1.0.3.jar` | `fancyoutlines` | 方块轮廓渲染 |
-| 26 | `betterchat-1.4.jar` | `betterchat` | 聊天界面增强 |
-| 27 | `chatcalculator-1.0.1.jar` | `chatcalculator` | 聊天框计算器 |
-| 28 | `catalogue-1.0.8-1.12.2.jar` | `catalogue` | Mod 列表界面（仅客户端） |
-| 29 | `journeymap-1.12.2-5.7.1p3.jar` | `journeymap` | JourneyMap 客户端包；专用服不需要客户端地图渲染。若需要服务端 WebMap/共享地图，请另行按 JourneyMap 官方服务端方式部署，不要直接把完整客户端包当作服务端必需 Mod |
-| 30 | `[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar` | `key_binding_patch` | 按键绑定补丁；仅含 `com.kbp.client.*` 客户端类与客户端 Mixin（`FMLCorePlugin: com.kbp.client.EarlyMixinInit`），实机专用服验证必须移除 |
-| 31 | `shutupmodelloader-1.12.2-1.0.0.jar` | `shutupmodelloader` | 抑制客户端模型加载日志；`@Mod` 未声明 `clientSideOnly=true` 且在 `preInit` 直接引用客户端专用类 `net.minecraftforge.client.model.ModelLoaderRegistry$LoaderException`，专用服加载会触发启动崩溃，必须移除 |
+| 15 | `Controlling-3.0.12.4.jar` | `controlling` | 按键冲突搜索界面 |
+| 16 | `keywizard-1.12.2-1.7.3.jar` | `keywizard` | 按键绑定向导 |
+| 17 | `modnametooltip_1.12.2-1.10.1.jar` | `modnametooltip` | 物品 Mod 名称提示 |
+| 18 | `moreoverlays-1.15.1-mc1.12.2.jar` | `moreoverlays` | 区块/光照等客户端叠加显示 |
+| 19 | `mousetweaks-1.12.2-3.1.5.jar` | `mousetweaks` | 鼠标拖拽/批量移动增强 |
+| 20 | `PickUpNotifier-v1.1.5-1.12.2.jar` | `pickupnotifier` | 拾取物品提示 |
+| 21 | `scalingguis-1.12.2-1.0.3.1.jar` | `scalingguis` | 界面缩放（客户端 HUD/GUI） |
+| 22 | `hecharacters-1.12.2-1.4.1.jar` | `hecharacters` | Had Enough Characters：中日韩字符渲染/拼音搜索客户端侧 |
+| 23 | `jecharacters-1.12.0-3.7.4.jar` | `jecharacters` | Just Enough Characters：JEI/HEI 拼音搜索客户端侧 |
+| 24 | `fancyoutlines-1.12.2-1.0.3.jar` | `fancyoutlines` | 方块轮廓渲染 |
+| 25 | `betterchat-1.4.jar` | `betterchat` | 聊天界面增强 |
+| 26 | `catalogue-1.0.8-1.12.2.jar` | `catalogue` | Mod 列表界面（仅客户端） |
+| 27 | `journeymap-1.12.2-5.7.1p3.jar` | `journeymap` | JourneyMap 客户端包；专用服不需要客户端地图渲染。若需要服务端 WebMap/共享地图，请另行按 JourneyMap 官方服务端方式部署，不要直接把完整客户端包当作服务端必需 Mod |
+| 28 | `[MC-1.12.2] Key Binding Patch v1.3.3.3 - 2024-12-1.jar` | `key_binding_patch` | 按键绑定补丁；仅含 `com.kbp.client.*` 客户端类与客户端 Mixin（`FMLCorePlugin: com.kbp.client.EarlyMixinInit`），实机专用服验证必须移除 |
+| 29 | `shutupmodelloader-1.12.2-1.0.0.jar` | `shutupmodelloader` | 抑制客户端模型加载日志；`@Mod` 未声明 `clientSideOnly=true` 且在 `preInit` 直接引用客户端专用类 `net.minecraftforge.client.model.ModelLoaderRegistry$LoaderException`，专用服加载会触发启动崩溃，必须移除 |
+| 30 | `ftbq-1.0.1.jar` | `ftbq` | 纯客户端任务书快捷按钮；仅含 `FTBQ` 与 `@EventBusSubscriber(Side.CLIENT)` 的 `FTBQ$EventHandler`，监听 FTBLib `CustomClickEvent` 打开 BetterQuesting `GuiScreen`，零服务端逻辑 |
 
 > 说明：第 5、6 项（FancyMenu 与 Konkrete）必须成对移除；第 1、2 项（Nothirium 与 RenderLib）也必须成对移除。  
+> 字节码核验补充：`morfonica-in-minecraft-1.12.2-1.0.1.jar`（注册 5 个玩偶方块/物品与合成配方，且 `@SidedProxy` 正确分离客户端代理）、`chatcalculator-1.0.1.jar`（仅订阅 `ServerChatEvent`，无任何 `net.minecraft.client.*` 引用）与 `CraftingTweaks_1.12.2-9.0.1.jar`（注册 6 个 `Side.SERVER` 数据包及服务端网格提供器）均含真实服务端玩法逻辑，已从必排清单移出并保留在专用服包中；`ftbq-1.0.1.jar` 为纯客户端 GUI 按钮 Mod，已补入本清单强制排除。  
 > 以上仅客户端 Mod 对应的 `config\fancymenu`、`config\konkrete`、`config\customloadingscreen`、`config\smoothfont`、`config\scalingguis`、`config\ingameime`、`config\fpsreducer`、`config\obscuria`、`config\duradisplay`、`config\itemborders`、`config\itemzoom`、`config\keywizard`、`config\key_binding_patch.cfg`、`config\MoreOverlays`、`config\mousetweaks`、`config\pickupnotifier`、`config\betterchat`、`config\catalogue`、`config\HadEnoughCharacters`、`config\JustEnoughCharacters`、`config\fancyoutlines` 等客户端配置，以及 `fancymenu_setups\`、`fontfiles\`、`resourcepacks\`（客户端资源）在专用服均可省略。
 
 ### 1.1 必须从专用服排除的仅客户端 GroovyScript 脚本（实机开服验证）
@@ -55,16 +55,17 @@
 
 | Jar 文件名 | modid | 说明 |
 |---|---|---|
-| `HadEnoughItems_1.12.2-4.38.1.jar` | `jei` | HEI/JEI 物品与配方查询界面（客户端辅助，服务端通常不需要） |
-| `JustEnoughCalculation-1.12.2-3.2.7.jar` | `jecalculation` | 配方计算器界面（客户端辅助） |
-| `ResourceLoader-MC1.12.1-1.5.3.jar` | `resourceloader` | 客户端 GUI 资源包加载器（客户端辅助） |
-| `CTM-MC1.12.2-1.0.2.31.jar` | `ctm` | 连接纹理渲染（客户端辅助） |
-| `CraftingTweaks_1.12.2-9.0.1.jar` | `craftingtweaks` | 合成界面按钮/整理（客户端辅助） |
+| `HadEnoughItems_1.12.2-4.38.1.jar` | `jei` | HEI/JEI 物品与配方查询界面（客户端辅助；服务端包为 GroovyScript JEI 兼容脚本保留） |
+| `ResourceLoader-MC1.12.1-1.5.3.jar` | `resourceloader` | 客户端 GUI 资源包加载器（客户端辅助，`build-server-pack.ps1` 默认排除） |
+| `CTM-MC1.12.2-1.0.2.31.jar` | `ctm` | 连接纹理渲染（客户端辅助，`build-server-pack.ps1` 默认排除） |
+
+> 注：`JustEnoughCalculation-1.12.2-3.2.7.jar` 与 `CraftingTweaks_1.12.2-9.0.1.jar` 经字节码核验分别注册了服务端物品 `jecalculation:item_calculator`/玩家能力/`Side.SERVER` 数据包和 6 个 `Side.SERVER` 合成网格数据包，已不再列为可选排除项，改为与第 3 节核心玩法 Mod 一起保留在专用服包中；`config\JustEnoughCalculation\` 与 `config\craftingtweaks.cfg` 也一并保留。
 
 ## 3. 专用服必须保留的核心 Mod（不得按客户端排除）
 
 - 玩法与核心前置：`AppliedEnergistics2-Supergiant-*.jar`、`AppliedCompatibility.jar`、`ae2additions-*.jar`、`ae2gtaddon-*.jar`、`gtlitecore-*.jar`、`gregtech-*.jar`、`ymadditions-*.jar`、`gamefixerupper-*.jar`、`!mixinbooter-*.jar`、`!configanytime-*.jar`、`Forgelin-Continuous-*.jar`、`modularui-*.jar`、`groovyscript-*.jar`、`loliasm-*.jar`、`CodeChickenLib-*.jar` 以及 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`。
 - 玩法内容 Mod（GT/EIO/ProjectRed/任务/实用设备等）需按服务端玩法完整保留；`config\betterquesting\`、`config\gregtech\`、`config\ae2.cfg`、`groovy\`、`resources\` 等服务端/整合包玩法数据也不能因为“客户端清理”而删除。
+- 经字节码核验含服务端玩法逻辑而必须保留的 Mod：`morfonica-in-minecraft-1.12.2-1.0.1.jar`（5 个玩偶方块/物品与配方）、`chatcalculator-1.0.1.jar`（`ServerChatEvent` 聊天计算器）、`CraftingTweaks_1.12.2-9.0.1.jar`（6 个服务端合成网格数据包）、`JustEnoughCalculation-1.12.2-3.2.7.jar`（计算器物品、玩家能力与 `Side.SERVER` 数据包）。
 - 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 2 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
 
 ### 3.1 仅服务端运维 Mod（不放入 `stage5\full\mods` 与客户端整合包）
