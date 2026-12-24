@@ -23,8 +23,8 @@
 ### 2. 导入启动器后的 3 个步骤
 
 1. **拖入整合包**
-   - **PCL2 / HMCL**：把 `GTLite-AE2S-1.2.0-HMCL-PCL2.zip` 直接拖进启动器导入。
-   - **Prism / MultiMC**：导入 `GTLite-AE2S-1.2.0-Prism-MultiMC.zip`。
+   - **PCL2 / HMCL**：把 `GTLite-AE2S-1.3.0-HMCL-PCL2.zip` 直接拖进启动器导入。
+   - **Prism / MultiMC**：导入 `GTLite-AE2S-1.3.0-Prism-MultiMC.zip`。
 2. **手动指定 Java 21**
    - PCL2 等启动器遇到 1.12.2 会默认选 Java 8。**请进入「版本设置 → 游戏 Java」，手动选择电脑上的 Java 21（`javaw.exe`）。**
 3. **检查内存**
@@ -118,14 +118,14 @@
 不需要重新下载整个包，替换对应文件即可：
 
 1. 在启动器里点击当前版本的 **「打开版本文件夹」**（Prism 中叫「打开实例文件夹」，然后进入 `.minecraft`）。
-2. **如果补丁是新的 mod jar**（例如 `AppliedCompatibility.jar` 或 `AppliedEnergistics2-Supergiant-*.jar`）：
-   - 打开 `mods/` 文件夹，**先删除同名的旧版 jar**，再放入新 jar。
+2. **如果补丁是新的 mod jar**（例如 `AppliedCompatibility-*.jar` / 旧版 `AppliedCompatibility.jar` 或 `AppliedEnergistics2-Supergiant-*.jar`）：
+   - 打开 `mods/` 文件夹，**先删除同模组的旧版 jar**（注意 `1.3.0` 起 AppliedCompatibility 文件名为 `AppliedCompatibility-1.0.0+<hash>-all.jar`，务必一并删除旧版 `AppliedCompatibility.jar`），再放入新 jar。
    - ⚠️ **千万不要让新旧两个 jar 同时留在里面**，否则启动必定崩溃。
 3. **如果补丁是 `config/` 或 `groovy/` 文件**：
    - 把补丁里的 `config` 或 `groovy` 文件夹解压，覆盖到游戏目录下的同名文件夹即可。
 4. 更新完直接启动游戏。**`saves/`（存档）完全不受影响。**
 
-### 情况 2：发布了新版完整整合包（例如 `1.0.1`）
+### 情况 2：发布了新版完整整合包（例如 `1.3.0`）
 
 最稳妥的做法是 **「安装新版本 + 迁移旧存档」**：
 
@@ -133,7 +133,7 @@
    - `journeymap/`（小地图与路径点）
    - `options.txt`（按键与画面设置）
    - `hei_bookmarks.ini`（HEI 书签）
-2. **导入新版整合包**：像第一次安装一样，把新版 zip 拖进 PCL2 / HMCL / Prism，起一个新的版本名（比如 `GTLite-AE2S-1.0.1`），再按 **第一部分** 选好 **Java 21** 和内存。
+2. **导入新版整合包**：像第一次安装一样，把新版 zip 拖进 PCL2 / HMCL / Prism，起一个新的版本名（比如 `GTLite-AE2S-1.3.0`），再按 **第一部分** 选好 **Java 21** 和内存。
 3. **迁回存档**：打开新版本的 `.minecraft/`，把刚才备份的 `saves/`（以及 `journeymap/` 等）粘贴进去覆盖，就能继续游戏了。
 
 ### ⚠️ 更新前的两个好习惯

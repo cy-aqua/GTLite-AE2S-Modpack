@@ -1,15 +1,15 @@
 ﻿<#
 .SYNOPSIS
-    GTLite-AE2S 1.2.0 一键可复现打包与校验脚本（含完整 RFB + LWJGL 3.4.3 + ASM 9.9.1 + forgePatches 启动底座）。
+    GTLite-AE2S 1.3.0 一键可复现打包与校验脚本（含完整 RFB + LWJGL 3.4.3 + ASM 9.9.1 + forgePatches 启动底座）。
 
 .DESCRIPTION
     只读读取 stage5\full 与 stage5\libraries（及 gtlite-minimal-test\libraries 下的 Windows natives），
     一次运行同时生成两套可直接启动的 Java 21 + RFB 直装整合包：
-      1. GTLite-AE2S-1.2.0-HMCL-PCL2.zip
-         标准便携 .minecraft/ 结构（.minecraft/versions/GTLite-AE2S-1.2.0/GTLite-AE2S-1.2.0.json + .jar + PCL/Setup.ini + hmclversion.cfg + .minecraft/libraries/）。
+      1. GTLite-AE2S-1.3.0-HMCL-PCL2.zip
+         标准便携 .minecraft/ 结构（.minecraft/versions/GTLite-AE2S-1.3.0/GTLite-AE2S-1.3.0.json + .jar + PCL/Setup.ini + hmclversion.cfg + .minecraft/libraries/）。
          - PCL2：直接拖入窗口，PCL2 按标准客户端压缩包（InstallPackCompress）识别解压并保留完整自定义 RFB version.json 与全部本地 libraries，不覆写为原版 Forge/LaunchWrapper！
          - HMCL：解压后「版本列表 -> 添加游戏目录」选择 .minecraft 即可；或直接拖入下方的 Prism-MultiMC.zip（HMCL 原生支持 MultiMC patches/ + local libraries）。
-      2. GTLite-AE2S-1.2.0-Prism-MultiMC.zip
+      2. GTLite-AE2S-1.3.0-Prism-MultiMC.zip
          完整 MultiMC / Prism / HMCL 兼容实例（instance.cfg + mmc-pack.json + patches/*.json + libraries/ + .minecraft/）。
          包含本地补丁：net.morphismmc.gamefixerupper（ASM 9.9.1/9.8 + forgePatches.jar + MainStartOnFirstThread + 36 项 JVM 参数）、org.lwjgl3（3.4.3）、net.minecraft（1.12.2，剔除 LWJGL2/Gson2.8）、net.minecraftforge（14.23.5.2860，剔除 ASM 5.2）。
       3. README-启动说明.txt
@@ -25,8 +25,8 @@ param(
     [string]$Stage5LibDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\stage5\libraries',
     [string]$BaseLibDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\libraries',
     [string]$OverridesDir = '',
-    [string]$OutDir = 'D:\project\Applied-Rediscovered-Work\dist\release-1.2.0',
-    [string]$PackVersion = '1.2.0'
+    [string]$OutDir = 'D:\project\Applied-Rediscovered-Work\dist\release-1.3.0',
+    [string]$PackVersion = '1.3.0'
 )
 
 Set-StrictMode -Version Latest

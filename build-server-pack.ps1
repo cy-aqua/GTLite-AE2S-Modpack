@@ -1,11 +1,11 @@
 ﻿<#
 .SYNOPSIS
-    GTLite-AE2S 1.2.0 专用服务端可复现组装与打包脚本（Java 21 + RFB + Forge 14.23.5.2860）。
+    GTLite-AE2S 1.3.0 专用服务端可复现组装与打包脚本（Java 21 + RFB + Forge 14.23.5.2860）。
 
 .DESCRIPTION
     只读读取 stage5\full 与 stage5\libraries（严禁修改 stage5\full 或仓库），
     在指定工作目录组装完整无头专用服务端，清理全部测试运行产物后打包生成：
-      D:\project\Applied-Rediscovered-Work\dist\release-1.2.0\GTLite-AE2S-1.2.0-Server.zip
+      D:\project\Applied-Rediscovered-Work\dist\release-1.3.0\GTLite-AE2S-1.3.0-Server.zip
     并附带 README-开服说明.txt，输出 SHA256 与文件清单摘要。
 
 .EXAMPLE
@@ -19,9 +19,9 @@ param(
     [string]$SourceDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\stage5\full',
     [string]$Stage5LibDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\stage5\libraries',
     [string]$ServerExtrasDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\server-extras',
-    [string]$ServerWorkDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\server-test-1.2.0',
-    [string]$OutDir = 'D:\project\Applied-Rediscovered-Work\dist\release-1.2.0',
-    [string]$PackVersion = '1.2.0',
+    [string]$ServerWorkDir = 'D:\project\Applied-Rediscovered-Work\gtlite-minimal-test\server-test-1.3.0',
+    [string]$OutDir = 'D:\project\Applied-Rediscovered-Work\dist\release-1.3.0',
+    [string]$PackVersion = '1.3.0',
     [switch]$AcceptEulaForTest,
     [switch]$SkipZip
 )

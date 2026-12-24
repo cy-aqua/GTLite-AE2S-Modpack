@@ -1,7 +1,7 @@
 # 专用服 Mod 排除清单（仅客户端 Mod）
 
 > 适用范围：基于 `stage5\full` 搭建 **Minecraft 1.12.2 + Forge 14.23.5.2860 专用服务器** 时，从 `mods\` 目录中移除以下仅客户端 Mod。  
-> 本清单按当前 `stage5\full\mods\` 实际 Jar 文件名整理，只说明客户端/服务端部署边界；最终 mod 版本与 SHA256 仍以 [MOD-INVENTORY-1.2.0.md](MOD-INVENTORY-1.2.0.md) / `SHA256SUMS.txt` 统一更新结果为准。
+> 本清单按当前 `stage5\full\mods\` 实际 Jar 文件名整理，只说明客户端/服务端部署边界；最终 mod 版本与 SHA256 仍以 [MOD-INVENTORY-1.3.0.md](MOD-INVENTORY-1.3.0.md) / `SHA256SUMS.txt` 统一更新结果为准。
 
 ## 1. 必须从专用服 `mods\` 移除的仅客户端 Mod
 
@@ -63,14 +63,14 @@
 
 ## 3. 专用服必须保留的核心 Mod（不得按客户端排除）
 
-- 玩法与核心前置：`AppliedEnergistics2-Supergiant-*.jar`、`AppliedCompatibility.jar`、`ae2additions-*.jar`、`ae2gtaddon-*.jar`、`gtlitecore-*.jar`、`gregtech-*.jar`、`ymadditions-*.jar`、`gamefixerupper-*.jar`、`!mixinbooter-*.jar`、`!configanytime-*.jar`、`Forgelin-Continuous-*.jar`、`modularui-*.jar`、`groovyscript-*.jar`、`loliasm-*.jar`、`CodeChickenLib-*.jar` 以及 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`。
+- 玩法与核心前置：`AppliedEnergistics2-Supergiant-*.jar`、`AppliedCompatibility-*.jar`、`ae2additions-*.jar`、`ae2gtaddon-*.jar`、`gtlitecore-*.jar`、`gregtech-*.jar`、`ymadditions-*.jar`、`gamefixerupper-*.jar`、`!mixinbooter-*.jar`、`!configanytime-*.jar`、`Forgelin-Continuous-*.jar`、`modularui-*.jar`、`groovyscript-*.jar`、`loliasm-*.jar`、`CodeChickenLib-*.jar` 以及 `mods\1.12.2\ChickenASM-1.12-1.0.2.7.jar`。
 - 玩法内容 Mod（GT/EIO/ProjectRed/任务/实用设备等）需按服务端玩法完整保留；`config\betterquesting\`、`config\gregtech\`、`config\ae2.cfg`、`groovy\`、`resources\` 等服务端/整合包玩法数据也不能因为“客户端清理”而删除。
 - 经字节码核验含服务端玩法逻辑而必须保留的 Mod：`morfonica-in-minecraft-1.12.2-1.0.1.jar`（5 个玩偶方块/物品与配方）、`chatcalculator-1.0.1.jar`（`ServerChatEvent` 聊天计算器）、`CraftingTweaks_1.12.2-9.0.1.jar`（6 个服务端合成网格数据包）、`JustEnoughCalculation-1.12.2-3.2.7.jar`（计算器物品、玩家能力与 `Side.SERVER` 数据包）。
 - 专用服部署时应从完整 `stage5\full` 出发，仅按第 1 节（以及按需第 2 节）移除客户端 Jar；不要把客户端 `options.txt`、`saves\`、`logs\`、`screenshots\` 等运行目录复制到服务端。
 
 ### 3.1 仅服务端运维 Mod（不放入 `stage5\full\mods` 与客户端整合包）
 
-以下 Mod 仅面向专用服运维与卡顿诊断，由 `build-server-pack.ps1` 从 `gtlite-minimal-test\server-extras\mods\` 自动并入 `GTLite-AE2S-1.2.0-Server.zip` 的 `mods\` 目录，**不放入 `stage5\full\mods` 或任何客户端发布包**：
+以下 Mod 仅面向专用服运维与卡顿诊断，由 `build-server-pack.ps1` 从 `gtlite-minimal-test\server-extras\mods\` 自动并入 `GTLite-AE2S-1.3.0-Server.zip` 的 `mods\` 目录，**不放入 `stage5\full\mods` 或任何客户端发布包**：
 
 | Jar 文件名 | modid | 版本 | 官方来源 / 服务端兼容性说明 |
 |---|---|---|---|
@@ -90,4 +90,4 @@
 
 - 本清单随 `stage5\full\mods` 变化人工维护；新增仅客户端 Mod 时请同步补充到第 1 节。
 - 仅服务端/通用 Mod 与客户端 Mod 的归属以 Mod 实际 `ModSide`/功能为准；`Nothirium` 与 `RenderLib` 在 Jar Manifest 中声明 `ModSide: CLIENT`（见第 1 节）。
-- 本清单已按 AE2S `2ba264551` 与 AppliedCompatibility `4c4cd07` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.2.0.md` 与 `SHA256SUMS.txt`。
+- 本清单已按 AE2S `663349d47` 与 AppliedCompatibility `c390797` 更新后的 `stage5\full\mods` 实际文件名核对；后续新增/移除 Mod 时，请同步更新本清单、`MOD-INVENTORY-1.3.0.md` 与 `SHA256SUMS.txt`。
